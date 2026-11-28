@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T19:15:28.445633+00:00",
+  "updated_at": "2026-11-28T19:28:43.182236+00:00",
   "period": "24h",
   "period_hours": 24,
   "total": 11,
@@ -54,13 +54,13 @@
       "published": "2026-11-28T17:42:57+00:00",
       "published_raw": "Sat, 28 Nov 2026 17:42:57 GMT",
       "snippet": "Homem sai a pé de carro após batida e morre atropelado na Washington Luís em Rio Preto G1",
-      "term": "\"Ecovias Noroeste\" acidente | \"SP-310\" \"Ecovias Noroeste\"",
+      "term": "\"SP-310\" \"Ecovias Noroeste\"",
       "category": "acidente/risco",
       "image_url": "",
       "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20acidente%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "search_url": "https://news.google.com/rss/search?q=%22SP-310%22%20%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-11-28T19:15:23.454402+00:00"
+      "collected_at": "2026-11-28T19:28:40.586219+00:00"
     },
     {
       "id": "2da2fbbfffc4dacbe3af34fd016d5fd0a0cbde474d88ab222edcdf6614e1e532",
@@ -77,7 +77,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-11-28T19:15:11.406283+00:00"
+      "collected_at": "2026-11-28T19:28:26.647129+00:00"
     },
     {
       "id": "b128758172f4ad330d8c982fcab8e1450c17db5d017d708bbd9810d2c979bfa5",
@@ -94,7 +94,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-11-28T19:15:11.406010+00:00"
+      "collected_at": "2026-11-28T19:28:26.646969+00:00"
     },
     {
       "id": "7af3032af17fa79dc22b959fe239e5dd56adf73ec8ad7e3e937df5f7b627462f",
@@ -111,7 +111,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-11-28T19:15:11.405773+00:00"
+      "collected_at": "2026-11-28T19:28:26.646836+00:00"
     },
     {
       "id": "60d4eceb8d4a3076424cf64bd658a9ad11c4d9dbb8a7f5631d83df936b919654",
@@ -128,7 +128,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-11-28T19:15:11.405687+00:00"
+      "collected_at": "2026-11-28T19:28:26.646779+00:00"
     },
     {
       "id": "ae30712a108a85d28c1bf994fc2a17dc4c5359377289ce9db62ddcbbb2c2f575",
@@ -145,7 +145,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-11-28T19:15:11.405847+00:00"
+      "collected_at": "2026-11-28T19:28:26.646884+00:00"
     },
     {
       "id": "b6cf2e6ae66860dc0ac806c87147017792e928ce216dd70e5e30822e175d91a9",
@@ -162,7 +162,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22SP-310%22%20%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-11-28T19:15:25.815240+00:00"
+      "collected_at": "2026-11-28T19:28:40.586541+00:00"
     },
     {
       "id": "e005b321ae46abe5c25c86371146c8f28355d58dcc74607e40acbc5bcbb8b49a",
@@ -179,7 +179,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-11-28T19:15:11.406084+00:00"
+      "collected_at": "2026-11-28T19:28:26.647007+00:00"
     },
     {
       "id": "ef65bae71ba7710f287fda0c1304e3bd1c5a5d11979d57558783414e6ae78c1a",
@@ -196,7 +196,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-11-28T19:15:11.406220+00:00"
+      "collected_at": "2026-11-28T19:28:26.647089+00:00"
     },
     {
       "id": "a59bca180562fdff56be058d6d14a6674346f3ee1cbf15fb5b17e56aa2aed0d7",
@@ -213,7 +213,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-11-28T19:15:11.406152+00:00"
+      "collected_at": "2026-11-28T19:28:26.647047+00:00"
     },
     {
       "id": "c7cc50cd87085163a2691eba1a4c2a06c2d76f3a3d9e30dd3e4bddb3eb0aff90",
@@ -230,7 +230,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-11-28T19:15:11.405916+00:00"
+      "collected_at": "2026-11-28T19:28:26.646925+00:00"
     }
   ]
 }
