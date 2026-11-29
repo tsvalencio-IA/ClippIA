@@ -1,11 +1,28 @@
 {
-  "updated_at": "2026-11-29T01:49:26.351689+00:00",
+  "updated_at": "2026-11-29T11:11:17.466456+00:00",
   "period": "24h",
   "period_hours": 24,
-  "total": 10,
+  "total": 12,
   "total_images": 0,
-  "new_items": 10,
-  "errors": [],
+  "new_items": 12,
+  "errors": [
+    {
+      "termo": "\"Ecovias Noroeste\" DUF",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"Ecovias Noroeste\" reclamação",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"Ecovias Noroeste\" interdição",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"SP-310\" \"Ecovias Noroeste\"",
+      "erro": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "terms": [
     "\"Ecovias Noroeste Paulista\"",
     "\"EcoNoroeste\"",
@@ -46,21 +63,72 @@
   ],
   "items": [
     {
-      "id": "71dd51bd3a0ad6553b3a7dc02c6bba6efe623f70b8d0f6572ede71eb194882d1",
-      "title": "Pedágio eletrônico de Colina começa em 1º de dezembro - www.guairanews.com",
-      "source": "www.guairanews.com",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONkYtQnNEVjc1MExBa2Z0Y3h0Z1hLM3ozUzlvRDNBU3VzdlVKYmU5VHJ6eVFMU0VLRnlKNzFHc3R2N2pHRWlMY1VJb1FrU1o1b2tJUzhDWldWR3lDUndZc3VOanBwSGZpdk9WQ1owRnJhb0tqR3hJN2lIcHl2RE5YTmxPSUxnRjJ6R2wyeVBzc1REWVU?oc=5",
+      "id": "3b357acb6e071de0e7ddacf1567f49ed3f48c1d973eeed8eb7914f647291cb40",
+      "title": "Pedestre morre atropelado por caminhão na Rodovia Washington Luís - São Carlos em Rede - São Carlos em Rede",
+      "source": "São Carlos em Rede",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSjE3M0RSTzNzWHYwMmtKelNnaTZmTkR0QmQ1XzRlZTQ1akE5dm9rZmRER1JNZV9qYTl1NVJSaWFia010cEdVMDNJRUUzZzNyTVNFTjE2YkYxZ2dhclY2d1V2Z0Nhc2lmOExVRFFnNkVzRE8yYzZVeWNnbzJyUGVIdGhfdHVHUW9TMVJiclk5R3A3MVJpbkRSVExMQnlNd9IBowFBVV95cUxNVU1rRk92dGczXzlmN2xhUkxyR1NDOUZMNlFQdHZOOTZvYUoydHlKbzFuU1o0c3NGMHUybE43QWRjM25tcTI2M2pHTFNKbmdlMHQ1ekpfVEZMM2owVENta2M3SUdnOEdHNUViU0M4alg1aDJQeDZLRkVRaVlVaHBiLXB5Z1hkOU5IcDJ2blNlLXhqcm54UkdISm45b3JXYV83RnNn?oc=5",
       "resolved_link": "",
-      "published": "2026-11-28T23:22:34+00:00",
-      "published_raw": "Sat, 28 Nov 2026 23:22:34 GMT",
-      "snippet": "Pedágio eletrônico de Colina começa em 1º de dezembro www.guairanews.com",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" TAG | \"Ecovias Noroeste\" tarifa | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\" | \"SP-323\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\" | \"pedágio eletrônico\" \"Ecovias Noroeste\" | \"pórtico\" \"Ecovias Noroeste\"",
+      "published": "2026-11-29T10:31:10+00:00",
+      "published_raw": "Sun, 29 Nov 2026 10:31:10 GMT",
+      "snippet": "Pedestre morre atropelado por caminhão na Rodovia Washington Luís - São Carlos em Rede São Carlos em Rede",
+      "term": "\"Ecovias Noroeste\" | \"Ecovias Noroeste\" ARTESP | \"Ecovias Noroeste\" acidente",
+      "category": "acidente/risco",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-11-29T11:11:02.854027+00:00"
+    },
+    {
+      "id": "b80aeac55e6b0aa2508f22aed4e31022516b174d8a8fb798814cc7004817af4e",
+      "title": "“Vá Seguro, Caminhoneiro” acontecerá, nesta segunda-feira, em São Carlos - Radio Sanca Web TV",
+      "source": "Radio Sanca Web TV",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdDZQbDRsZldkR0E1d0pzSTUyQVp3aHBUck5zSkg0ZmVNV2NWaHphX0tqY0Nlbnd4TkpjcHhtQnpIV0hBdDFldV9ORi1fb2h6WHJEM2FuamR4YldSLTlJSlRaa3NPQWpGYWhwUFdtWTliTzRkRVBGLTNGN21GYWlCcXliZzczNDJkMlJLRkFmd2RFRm1zQkZMU2RsMzN0dFpMUlAzZGJnOWZFekV5VkxMeHN0aFBUSEl5?oc=5",
+      "resolved_link": "",
+      "published": "2026-11-29T03:57:13+00:00",
+      "published_raw": "Sun, 29 Nov 2026 03:57:13 GMT",
+      "snippet": "“Vá Seguro, Caminhoneiro” acontecerá, nesta segunda-feira, em São Carlos Radio Sanca Web TV",
+      "term": "\"Ecovias Noroeste\" trânsito",
+      "category": "geral",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20tr%C3%A2nsito%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-11-29T11:11:13.075687+00:00"
+    },
+    {
+      "id": "2a3b3d313e0ab4093152e65ff62f99b901ca899ab907a220485b7dc8177a694f",
+      "title": "Pedágio eletrônico entra em operação em Colinas(SP), na Rod. Brigadeiro Faria Lima - Estradas",
+      "source": "Estradas",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORUpMektFa2ZaSHFwRURLNVJPRXN1bENJSEttdkZKS2kxbmNGQmhfNmxjMVQ0WElOblpja1ZVcEswVURMWk9XVWZkTEttcWJCM0VYWWpwOWdfSE5ia1FCc1pkRDhORWw0aldlMS1nYWRUU3g0bTlxM0c1N1NXMTV3MkREZlg3UGFHd1dWbVJTMXlQbkVFTEo4dlE5eTM0dDMtMHYxTEtn?oc=5",
+      "resolved_link": "",
+      "published": "2026-11-29T03:05:28+00:00",
+      "published_raw": "Sun, 29 Nov 2026 03:05:28 GMT",
+      "snippet": "Pedágio eletrônico entra em operação em Colinas(SP), na Rod. Brigadeiro Faria Lima Estradas",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste Paulista\" \"Free Flow\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" TAG | \"Ecovias Noroeste\" tarifa | \"Ecovias Noroeste\" trânsito | \"Free Flow\" \"Ecovias Noroeste\" | \"SP-323\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\" | \"pedágio eletrônico\" \"Ecovias Noroeste\" | \"pórtico\" \"Ecovias Noroeste\"",
       "category": "free flow",
       "image_url": "",
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-11-29T01:49:08.972267+00:00"
+      "collected_at": "2026-11-29T11:11:01.027398+00:00"
+    },
+    {
+      "id": "e3f613e9035a4949695adc2a2958cd0a72aef01bb16b677a2a28212e058bf8f9",
+      "title": "Pedágio eletrônico de Colina começa em 1º de dezembro - GuairaNews",
+      "source": "GuairaNews",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONkYtQnNEVjc1MExBa2Z0Y3h0Z1hLM3ozUzlvRDNBU3VzdlVKYmU5VHJ6eVFMU0VLRnlKNzFHc3R2N2pHRWlMY1VJb1FrU1o1b2tJUzhDWldWR3lDUndZc3VOanBwSGZpdk9WQ1owRnJhb0tqR3hJN2lIcHl2RE5YTmxPSUxnRjJ6R2wyeVBzc1REWVU?oc=5",
+      "resolved_link": "",
+      "published": "2026-11-28T23:22:34+00:00",
+      "published_raw": "Sat, 28 Nov 2026 23:22:34 GMT",
+      "snippet": "Pedágio eletrônico de Colina começa em 1º de dezembro GuairaNews",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" TAG | \"Ecovias Noroeste\" tarifa | \"Ecovias Noroeste\" trânsito | \"SP-323\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\" | \"pedágio eletrônico\" \"Ecovias Noroeste\" | \"pórtico\" \"Ecovias Noroeste\"",
+      "category": "free flow",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-11-29T11:11:01.027318+00:00"
     },
     {
       "id": "1878a8e30d90a7cba19ab0e5f70aecd4c2f5854a96ed86afca10253e782d29d2",
@@ -71,13 +139,13 @@
       "published": "2026-11-28T21:51:50+00:00",
       "published_raw": "Sat, 28 Nov 2026 21:51:50 GMT",
       "snippet": "Homem sai a pé após colisão e morre atropelado na Washington Luís em Rio Preto Tanabi Noticias",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"SP-310\" \"Ecovias Noroeste\"",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente",
       "category": "acidente/risco",
       "image_url": "",
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-11-29T01:49:08.972714+00:00"
+      "collected_at": "2026-11-29T11:11:01.027687+00:00"
     },
     {
       "id": "cca2ba93a119776b44db82f6bcf13a3ac8f1c0ac8a954dc98d2351cb865d3e4e",
@@ -88,13 +156,13 @@
       "published": "2026-11-28T19:57:04+00:00",
       "published_raw": "Sat, 28 Nov 2026 19:57:04 GMT",
       "snippet": "Jovem morre atropelado após batida na Washington Luís Correio do Povo Penedo",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\"",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" trânsito",
       "category": "acidente/risco",
       "image_url": "",
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-11-29T01:49:08.972375+00:00"
+      "collected_at": "2026-11-29T11:11:01.027487+00:00"
     },
     {
       "id": "c02be98bea2e42e58e1030a8db65fb91ec3d92bfc7cceba1623c57ffed933e9f",
@@ -105,13 +173,13 @@
       "published": "2026-11-28T17:42:57+00:00",
       "published_raw": "Sat, 28 Nov 2026 17:42:57 GMT",
       "snippet": "Homem sai a pé de carro após batida e morre atropelado na Washington Luís em Rio Preto G1",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"SP-310\" \"Ecovias Noroeste\"",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente",
       "category": "acidente/risco",
       "image_url": "",
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-11-29T01:49:08.972512+00:00"
+      "collected_at": "2026-11-29T11:11:01.027556+00:00"
     },
     {
       "id": "2da2fbbfffc4dacbe3af34fd016d5fd0a0cbde474d88ab222edcdf6614e1e532",
@@ -128,7 +196,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20acidente%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-11-29T01:49:21.232935+00:00"
+      "collected_at": "2026-11-29T11:11:12.483187+00:00"
     },
     {
       "id": "b128758172f4ad330d8c982fcab8e1450c17db5d017d708bbd9810d2c979bfa5",
@@ -145,7 +213,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20acidente%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-11-29T01:49:21.232882+00:00"
+      "collected_at": "2026-11-29T11:11:12.482992+00:00"
     },
     {
       "id": "7af3032af17fa79dc22b959fe239e5dd56adf73ec8ad7e3e937df5f7b627462f",
@@ -156,13 +224,13 @@
       "published": "2026-11-28T14:55:30+00:00",
       "published_raw": "Sat, 28 Nov 2026 14:55:30 GMT",
       "snippet": "O Diário Interativo Online O Diário Interativo",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" TAG | \"SP-326\" \"Ecovias Noroeste\" | \"pórtico\" \"Ecovias Noroeste\"",
-      "category": "geral",
+      "term": "\"Ecovias Noroeste\" TAG | \"SP-326\" \"Ecovias Noroeste\" | \"pórtico\" \"Ecovias Noroeste\"",
+      "category": "free flow",
       "image_url": "",
       "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "search_url": "https://news.google.com/rss/search?q=%22p%C3%B3rtico%22%20%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-11-29T01:49:08.972602+00:00"
+      "collected_at": "2026-11-29T11:11:07.395342+00:00"
     },
     {
       "id": "60d4eceb8d4a3076424cf64bd658a9ad11c4d9dbb8a7f5631d83df936b919654",
@@ -179,7 +247,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-11-29T01:49:08.972148+00:00"
+      "collected_at": "2026-11-29T11:11:01.027182+00:00"
     },
     {
       "id": "ae30712a108a85d28c1bf994fc2a17dc4c5359377289ce9db62ddcbbb2c2f575",
@@ -190,30 +258,13 @@
       "published": "2026-11-28T13:43:00+00:00",
       "published_raw": "Sat, 28 Nov 2026 13:43:00 GMT",
       "snippet": "Motorista foge após acidente entre carros e morre atropelado na SP-310 Dhoje Interior",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"SP-310\" \"Ecovias Noroeste\"",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente",
       "category": "acidente/risco",
       "image_url": "",
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-11-29T01:49:08.972810+00:00"
-    },
-    {
-      "id": "ef65bae71ba7710f287fda0c1304e3bd1c5a5d11979d57558783414e6ae78c1a",
-      "title": "Econoroeste abre vaga de engenheiro de projetos sênior em Matão - Araraquara Agora",
-      "source": "Araraquara Agora",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY3BtcmtnQ3B4U0Z0T1gwZUxrdFd0RmY1LTZ1ZEZLelNZd0Q2SWJCU1VITXdDQ0R5YllpLW1JQ2o2LUxmR2hpQUw5VUpHUkdTWEFxTDUzck9yY2FFeDJoM1hNMnJ1czJUSXNwZDdjSXN4WWM4bzFQT2xBN3Bvd01nQ3B2M2E3cWtkUkVmVWxuSnN4Z0YwWTNtZWpZS25mZWIyVjI1cXg0VWI?oc=5",
-      "resolved_link": "",
-      "published": "2026-11-28T10:22:26+00:00",
-      "published_raw": "Sat, 28 Nov 2026 10:22:26 GMT",
-      "snippet": "Econoroeste abre vaga de engenheiro de projetos sênior em Matão Araraquara Agora",
-      "term": "\"EcoNoroeste\" | \"Econoroeste\"",
-      "category": "geral",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22EcoNoroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-11-29T01:49:09.554608+00:00"
+      "collected_at": "2026-11-29T11:11:01.027620+00:00"
     }
   ]
 }
