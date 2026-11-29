@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-11-29T11:24:53.803628+00:00",
+  "updated_at": "2026-11-29T19:40:19.824088+00:00",
   "period": "24h",
   "period_hours": 24,
-  "total": 12,
+  "total": 7,
   "total_images": 0,
-  "new_items": 12,
+  "new_items": 7,
   "errors": [],
   "terms": [
     "\"Ecovias Noroeste Paulista\"",
@@ -46,10 +46,27 @@
   ],
   "items": [
     {
+      "id": "dd2e99d59c665982e008446a5c0a3485be56e4e33b485e8ba8c3145239db91e7",
+      "title": "Colina terá cobrança de pedágio por pórtico eletrônico a partir de 1º de dezembro na SP-326 - Diário do Transporte",
+      "source": "Diário do Transporte",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbzNvYkNsWU9naHZFZFpYSGxvS014QWF2QkkzY0dRMWNYLVdXX240SDFmbDF4dHg1c3RKS01JbF9DSTVGclNtVVBSaU5Bckp5WFEzeXRnc3BZNmsyRDktZ0ExZVRyTzZiX3Rxa000bWtqblJWQUZjWTR0MjgyOFF4aVpoYXJBcm9WVVllanNBTHlGWDZjVHh6a0xIWVdfM0JmTml0WFBacGgya2QxTVI2ZVJ2eERlX0hfSXZiVjdRUE5Cdm5oVHppd3pwMFpfYjJnRVV3bmlTaXXSAdgBQVVfeXFMTW8zb2JDbFlPZ2h2RWRaWEhsb0tNeEFhdkJJM2NHUTFjWC1XV19uNEgxZmwxeHR4NXN0SktNSWxfQ0k1RnJTbVVQUmlOQXJKeVhRM3l0Z3NwWTZrMkQ5LWdBMWVUck82Yl90cWtNNG1ram5SVkFGY1k0dDI4MjhReGlaaGFyQXJvVlVZZWpzQUx5Rlg2Y1R4emtMSFlXXzNCZk5pdFhQWnBoMmtkMU1SNmVSdnhEZV9IX0l2YlY3UVBOQnZuaFR6aXd6cDBaX2IyZ0VVd25pU2l1?oc=5",
+      "resolved_link": "",
+      "published": "2026-11-29T13:00:14+00:00",
+      "published_raw": "Sun, 29 Nov 2026 13:00:14 GMT",
+      "snippet": "Colina terá cobrança de pedágio por pórtico eletrônico a partir de 1º de dezembro na SP-326 Diário do Transporte",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" DUF | \"Ecovias Noroeste\" TAG | \"Ecovias Noroeste\" tarifa | \"SP-323\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\" | \"pórtico\" \"Ecovias Noroeste\"",
+      "category": "free flow",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-11-29T19:40:03.952087+00:00"
+    },
+    {
       "id": "3b357acb6e071de0e7ddacf1567f49ed3f48c1d973eeed8eb7914f647291cb40",
       "title": "Pedestre morre atropelado por caminhão na Rodovia Washington Luís - São Carlos em Rede - São Carlos em Rede",
       "source": "São Carlos em Rede",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSjE3M0RSTzNzWHYwMmtKelNnaTZmTkR0QmQ1XzRlZTQ1akE5dm9rZmRER1JNZV9qYTl1NVJSaWFia010cEdVMDNJRUUzZzNyTVNFTjE2YkYxZ2dhclY2d1V2Z0Nhc2lmOExVRFFnNkVzRE8yYzZVeWNnbzJyUGVIdGhfdHVHUW9TMVJiclk5R3A3MVJpbkRSVExMQnlNd9IBowFBVV95cUxNVU1rRk92dGczXzlmN2xhUkxyR1NDOUZMNlFQdHZOOTZvYUoydHlKbzFuU1o0c3NGMHUybE43QWRjM25tcTI2M2pHTFNKbmdlMHQ1ekpfVEZMM2owVENta2M3SUdnOEdHNUViU0M4alg1aDJQeDZLRkVRaVlVaHBiLXB5Z1hkOU5IcDJ2blNlLXhqcm54UkdISm45b3JXYV83RnNn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVU1rRk92dGczXzlmN2xhUkxyR1NDOUZMNlFQdHZOOTZvYUoydHlKbzFuU1o0c3NGMHUybE43QWRjM25tcTI2M2pHTFNKbmdlMHQ1ekpfVEZMM2owVENta2M3SUdnOEdHNUViU0M4alg1aDJQeDZLRkVRaVlVaHBiLXB5Z1hkOU5IcDJ2blNlLXhqcm54UkdISm45b3JXYV83RnNn0gGjAUFVX3lxTE1VTWtGT3Z0ZzNfOWY3bGFSTHJHU0M5Rkw2UVB0dk45Nm9hSjJ0eUpvMW5TWjRzc0YwdTJsTjdBZGMzbm1xMjYzakdMU0puZ2UwdDV6Sl9URkwzajBUQ21rYzdJR2c4R0c1RWJTQzhqWDVoMlB4NktGRVFpWVVocGItcHlnWGQ5TkhwMnZuU2UteGpybnhSR0hKbjlvcldhXzdGc2c?oc=5",
       "resolved_link": "",
       "published": "2026-11-29T10:31:10+00:00",
       "published_raw": "Sun, 29 Nov 2026 10:31:10 GMT",
@@ -60,7 +77,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-11-29T11:24:39.914051+00:00"
+      "collected_at": "2026-11-29T19:40:05.534907+00:00"
     },
     {
       "id": "b80aeac55e6b0aa2508f22aed4e31022516b174d8a8fb798814cc7004817af4e",
@@ -71,13 +88,13 @@
       "published": "2026-11-29T03:57:13+00:00",
       "published_raw": "Sun, 29 Nov 2026 03:57:13 GMT",
       "snippet": "“Vá Seguro, Caminhoneiro” acontecerá, nesta segunda-feira, em São Carlos Radio Sanca Web TV",
-      "term": "\"Ecovias Noroeste\" trânsito",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\"",
       "category": "geral",
       "image_url": "",
       "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20tr%C3%A2nsito%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-11-29T11:24:49.739233+00:00"
+      "collected_at": "2026-11-29T19:40:03.951997+00:00"
     },
     {
       "id": "2a3b3d313e0ab4093152e65ff62f99b901ca899ab907a220485b7dc8177a694f",
@@ -94,7 +111,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-11-29T11:24:38.359392+00:00"
+      "collected_at": "2026-11-29T19:40:03.951878+00:00"
     },
     {
       "id": "e3f613e9035a4949695adc2a2958cd0a72aef01bb16b677a2a28212e058bf8f9",
@@ -111,7 +128,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-11-29T11:24:38.359296+00:00"
+      "collected_at": "2026-11-29T19:40:03.951821+00:00"
     },
     {
       "id": "1878a8e30d90a7cba19ab0e5f70aecd4c2f5854a96ed86afca10253e782d29d2",
@@ -128,7 +145,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-11-29T11:24:38.359699+00:00"
+      "collected_at": "2026-11-29T19:40:03.952043+00:00"
     },
     {
       "id": "cca2ba93a119776b44db82f6bcf13a3ac8f1c0ac8a954dc98d2351cb865d3e4e",
@@ -145,109 +162,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-11-29T11:24:38.359477+00:00"
-    },
-    {
-      "id": "c02be98bea2e42e58e1030a8db65fb91ec3d92bfc7cceba1623c57ffed933e9f",
-      "title": "Homem sai a pé de carro após batida e morre atropelado na Washington Luís em Rio Preto - G1",
-      "source": "G1",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPUW5acHVtd0pfN2xnb3FETTRzYXJmSVo2dzY0ODVwckllZzc0a0QybDRjTWR1bGFNZ0xrRWhIOTZsWkZlX212RWdYc0xsTjdjMGp2U1lqclRxTEF4MG1qaGlQVmRUQ1N5RzR3MDFpNXhFby1PSm1aSVQ3aUxfRjlNWWNPc1hiYml4UzlsbnZ1ZkVOYWlIR3MyczBLb1ZkZ3hzeWtuNi1QQmRnVXVZMkRnRDdJRXpDLVZEdEY4UU44MDZ1Vy1GaE5pNFBUTmNTRzBZUzEwRWRyTFdNMzRZTUNzRUVnTDVZbm9fOWN6UzkzcEYyaXdPZ2l1RkVIXzJmS2V2d0FJd1hfcnhBZ9IBigJBVV95cUxPUW5acHVtd0pfN2xnb3FETTRzYXJmSVo2dzY0ODVwckllZzc0a0QybDRjTWR1bGFNZ0xrRWhIOTZsWkZlX212RWdYc0xsTjdjMGp2U1lqclRxTEF4MG1qaGlQVmRUQ1N5RzR3MDFpNXhFby1PSm1aSVQ3aUxfRjlNWWNPc1hiYml4UzlsbnZ1ZkVOYWlIR3MyczBLb1ZkZ3hzeWtuNi1QQmRnVXVZMkRnRDdJRXpDLVZEdEY4UU44MDZ1Vy1GaE5pNFBUTmNTRzBZUzEwRWRyTFdNMzRZTUNzRUVnTDVZbm9fOWN6UzkzcEYyaXdPZ2l1RkVIXzJmS2V2d0FJd1hfcnhBZw?oc=5",
-      "resolved_link": "",
-      "published": "2026-11-28T17:42:57+00:00",
-      "published_raw": "Sat, 28 Nov 2026 17:42:57 GMT",
-      "snippet": "Homem sai a pé de carro após batida e morre atropelado na Washington Luís em Rio Preto G1",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"SP-310\" \"Ecovias Noroeste\"",
-      "category": "acidente/risco",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-11-29T11:24:38.359562+00:00"
-    },
-    {
-      "id": "2da2fbbfffc4dacbe3af34fd016d5fd0a0cbde474d88ab222edcdf6614e1e532",
-      "title": "Após colisão, motorista sai do carro e morre atropelado em rodovia da região - RP10",
-      "source": "RP10",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPLTZWejZxLWFBY1RxYU0yUmw5ZHg1dEhkYmpwUG1WSVVXalQySzdock9NYzAtQUpaTWpZaERRMEE3SnJEc1R5ZGl1U0xDR05yeXdQeEg3OTNJQ29ZRmhmN29PcGMxcFFQYzhwY19kSU9WSEZneXRKT0FkSnVyU0dVVFE2ZTFNcDZaNnJhLWJkLWpiQ0JhY3VMWEtQLXNJQk5qdDh6Q2wzdGpuZUM0?oc=5",
-      "resolved_link": "",
-      "published": "2026-11-28T16:16:23+00:00",
-      "published_raw": "Sat, 28 Nov 2026 16:16:23 GMT",
-      "snippet": "Após colisão, motorista sai do carro e morre atropelado em rodovia da região RP10",
-      "term": "\"Ecovias Noroeste\" acidente",
-      "category": "acidente/risco",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20acidente%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-11-29T11:24:49.206998+00:00"
-    },
-    {
-      "id": "b128758172f4ad330d8c982fcab8e1450c17db5d017d708bbd9810d2c979bfa5",
-      "title": "Jovem de 27 anos morre atropelado após bater o carro em rodovia da região - Jornal CidadãoNET",
-      "source": "Jornal CidadãoNET",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON2ZaN0czaE45RVhXM0VVdlA1UTVhYXViSlFCWGJoRnRyLUpQN3RZOGprYzZ5M1RTeXF2NkZOcVJ4NnhHYjROcjJWNUgwTUU5akEtNGwyVjJnaVBjQWV2M2FodVgwMnI1SXFmMzFUT29nVU41OHBCQXlaa21fY0dleWxfYVpCNlRpTHVFYW1lYVJxSlRHTjhOc1ktc0ZGZmstbncwN1M1RklHZVBsdDJ4bS1COA?oc=5",
-      "resolved_link": "",
-      "published": "2026-11-28T16:12:28+00:00",
-      "published_raw": "Sat, 28 Nov 2026 16:12:28 GMT",
-      "snippet": "Jovem de 27 anos morre atropelado após bater o carro em rodovia da região Jornal CidadãoNET",
-      "term": "\"Ecovias Noroeste\" acidente",
-      "category": "acidente/risco",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20acidente%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-11-29T11:24:49.206747+00:00"
-    },
-    {
-      "id": "7af3032af17fa79dc22b959fe239e5dd56adf73ec8ad7e3e937df5f7b627462f",
-      "title": "O Diário Interativo Online - O Diário Interativo",
-      "source": "O Diário Interativo",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMUZMdGd3V3BNODNNTDUtMFZOOFZxYWpDakc1anhvcjJlT2dCUUh1aVhZV0tQanRjbHEzbk1KWXVjLVBPb05aclFVMm5QaGtpcjh1cWNCVVlKMHN3NkJkcHVmTjhVdWhJRXhsLWZka1dXQnNRSzd0ZExrVl9BdWotMUVwWTFuM0tfdzhodnlfUmpUNWxRUU52SzZ1cGd0ZnRpbnZkRg?oc=5",
-      "resolved_link": "",
-      "published": "2026-11-28T14:55:30+00:00",
-      "published_raw": "Sat, 28 Nov 2026 14:55:30 GMT",
-      "snippet": "O Diário Interativo Online O Diário Interativo",
-      "term": "\"Ecovias Noroeste\" TAG | \"SP-326\" \"Ecovias Noroeste\" | \"pórtico\" \"Ecovias Noroeste\"",
-      "category": "free flow",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22p%C3%B3rtico%22%20%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-11-29T11:24:44.057636+00:00"
-    },
-    {
-      "id": "60d4eceb8d4a3076424cf64bd658a9ad11c4d9dbb8a7f5631d83df936b919654",
-      "title": "Notícias - Jornal de Barretos",
-      "source": "Jornal de Barretos",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPanh3MmFYam9yVkpIN0ZwSjJDaEMwYnZqcGNsLTZ0YUxOM0I1RC1xTVdGREE1Zkg1a3QyamhLQk1SMjBvUHp2anI4N0E3LUhtNVNjREZTSGdVUGFGaE1nWjRCQS0tbmFCTFhNZ2FWT1JCZHNVeWpIbzRjZ2VsRXhxZXMwY2ZMdWc2TjFyMkFXZmNUekJiOWF1dHFjQk4xZDNMRXdkcS1CTWk5U1hGSUR3WGRnS0lMMl9zUVRJYkhuQktGUQ?oc=5",
-      "resolved_link": "",
-      "published": "2026-11-28T14:30:55+00:00",
-      "published_raw": "Sat, 28 Nov 2026 14:30:55 GMT",
-      "snippet": "Notícias Jornal de Barretos",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" TAG | \"Ecovias Noroeste\" trânsito | \"SP-326\" \"Ecovias Noroeste\" | \"pórtico\" \"Ecovias Noroeste\"",
-      "category": "geral",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-11-29T11:24:38.359156+00:00"
-    },
-    {
-      "id": "ae30712a108a85d28c1bf994fc2a17dc4c5359377289ce9db62ddcbbb2c2f575",
-      "title": "Motorista foge após acidente entre carros e morre atropelado na SP-310 - Dhoje Interior",
-      "source": "Dhoje Interior",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVUs1QUZzZERFZHhTR3UwNS1BT2NTMTdNM2VEVVNkMUl2Y1lsa0lRUWFtYUlhRkRPU2xqdE1ZbzBlT0xUZ3RRN2paVmo2eXpGejZJOUF3RDQwN3J3dHlHTUVpdk80X0RhTDB4VVVENHg0d2lhalJhbG16Rk5TTkdmdUo0ZUF4TmRjUlo5dFlIdWFOUVBYTEE4RGg1eTlOR3kyeDh0SDB4N25IekpMaUJr?oc=5",
-      "resolved_link": "",
-      "published": "2026-11-28T13:43:00+00:00",
-      "published_raw": "Sat, 28 Nov 2026 13:43:00 GMT",
-      "snippet": "Motorista foge após acidente entre carros e morre atropelado na SP-310 Dhoje Interior",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"SP-310\" \"Ecovias Noroeste\"",
-      "category": "acidente/risco",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-11-29T11:24:38.359631+00:00"
+      "collected_at": "2026-11-29T19:40:03.951932+00:00"
     }
   ]
 }
