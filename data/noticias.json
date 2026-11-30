@@ -1,20 +1,11 @@
 {
-  "updated_at": "2026-11-30T02:18:13.181357+00:00",
+  "updated_at": "2026-11-30T02:23:36.715759+00:00",
   "period": "24h",
   "period_hours": 24,
   "total": 6,
   "total_images": 0,
   "new_items": 6,
-  "errors": [
-    {
-      "termo": "\"pórtico\" \"Ecovias Noroeste\"",
-      "erro": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "termo": "\"Ecovias Noroeste\" TAG",
-      "erro": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "errors": [],
   "terms": [
     "\"Ecovias Noroeste Paulista\"",
     "\"EcoNoroeste\"",
@@ -69,7 +60,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-11-30T02:17:57.131456+00:00"
+      "collected_at": "2026-11-30T02:23:19.527727+00:00"
     },
     {
       "id": "dd2e99d59c665982e008446a5c0a3485be56e4e33b485e8ba8c3145239db91e7",
@@ -80,13 +71,13 @@
       "published": "2026-11-29T13:00:14+00:00",
       "published_raw": "Sun, 29 Nov 2026 13:00:14 GMT",
       "snippet": "Colina terá cobrança de pedágio por pórtico eletrônico a partir de 1º de dezembro na SP-326 Diário do Transporte",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" DUF | \"Ecovias Noroeste\" tarifa | \"SP-323\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\"",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" DUF | \"Ecovias Noroeste\" TAG | \"Ecovias Noroeste\" tarifa | \"SP-323\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\" | \"pórtico\" \"Ecovias Noroeste\"",
       "category": "free flow",
       "image_url": "",
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-11-30T02:17:57.131384+00:00"
+      "collected_at": "2026-11-30T02:23:19.527649+00:00"
     },
     {
       "id": "3b357acb6e071de0e7ddacf1567f49ed3f48c1d973eeed8eb7914f647291cb40",
@@ -103,7 +94,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-11-30T02:17:58.773652+00:00"
+      "collected_at": "2026-11-30T02:23:21.231861+00:00"
     },
     {
       "id": "b80aeac55e6b0aa2508f22aed4e31022516b174d8a8fb798814cc7004817af4e",
@@ -120,7 +111,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20tr%C3%A2nsito%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-11-30T02:18:08.923208+00:00"
+      "collected_at": "2026-11-30T02:23:32.235806+00:00"
     },
     {
       "id": "f1e801d4d60c40b37ff655720dc294be6c2deac7bfd5a3cb0aca754ed52c7899",
@@ -137,7 +128,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-11-30T02:17:57.131216+00:00"
+      "collected_at": "2026-11-30T02:23:19.527480+00:00"
     },
     {
       "id": "2a3b3d313e0ab4093152e65ff62f99b901ca899ab907a220485b7dc8177a694f",
@@ -148,13 +139,13 @@
       "published": "2026-11-29T03:05:28+00:00",
       "published_raw": "Sun, 29 Nov 2026 03:05:28 GMT",
       "snippet": "Pedágio eletrônico entra em operação em Colinas(SP), na Rod. Brigadeiro Faria Lima Estradas",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste Paulista\" \"Free Flow\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" DUF | \"Ecovias Noroeste\" tarifa | \"Ecovias Noroeste\" trânsito | \"Free Flow\" \"Ecovias Noroeste\" | \"SP-323\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\" | \"pedágio eletrônico\" \"Ecovias Noroeste\"",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste Paulista\" \"Free Flow\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" DUF | \"Ecovias Noroeste\" TAG | \"Ecovias Noroeste\" tarifa | \"Ecovias Noroeste\" trânsito | \"Free Flow\" \"Ecovias Noroeste\" | \"SP-323\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\" | \"pedágio eletrônico\" \"Ecovias Noroeste\" | \"pórtico\" \"Ecovias Noroeste\"",
       "category": "free flow",
       "image_url": "",
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-11-30T02:17:57.131304+00:00"
+      "collected_at": "2026-11-30T02:23:19.527569+00:00"
     }
   ]
 }
