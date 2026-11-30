@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-11-30T02:23:36.715759+00:00",
+  "updated_at": "2026-11-30T12:34:51.063956+00:00",
   "period": "24h",
   "period_hours": 24,
-  "total": 6,
+  "total": 3,
   "total_images": 0,
-  "new_items": 6,
+  "new_items": 3,
   "errors": [],
   "terms": [
     "\"Ecovias Noroeste Paulista\"",
@@ -46,6 +46,23 @@
   ],
   "items": [
     {
+      "id": "47a240fe8ecb6f8d05f8cb1f9ae369fbe2e82f1da45c6eec2dd30e9ab5009a15",
+      "title": "Motorista é preso com revólver escondido em caminhão em Rio Preto - Gazeta de Rio Preto",
+      "source": "Gazeta de Rio Preto",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUmNpMEpIT2xEUjJwQm5FeWltMXdqVXpzd19id05PRmpEWURTak9SRmtRTHhGWm1Ta1BYWFR5M08xdG9pSmVEd2lfcERXdkNMejZWMjgzVlVsVmpINEV0NzhaQXhiZnQzcTR2dm9wSVdmYXd6OS0zcHd6WEI0Nmx2T1NSQ1AwOU5abmc5MXdubkgwNnJPdU5kNnVudE9vU2dPMllHUg?oc=5",
+      "resolved_link": "",
+      "published": "2026-11-30T11:28:21+00:00",
+      "published_raw": "Mon, 30 Nov 2026 11:28:21 GMT",
+      "snippet": "Motorista é preso com revólver escondido em caminhão em Rio Preto Gazeta de Rio Preto",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"SP-310\" \"Ecovias Noroeste\"",
+      "category": "geral",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-11-30T12:34:35.314585+00:00"
+    },
+    {
       "id": "ecd26ab7fd51c5e76b4564e576c94f54a07053a39f0eeba3db7ff36b7faf0ec3",
       "title": "Homem sai de carro após colisão e morre atropelado na Rodovia Washington Luís - Região Noroeste",
       "source": "Região Noroeste",
@@ -60,7 +77,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-11-30T02:23:19.527727+00:00"
+      "collected_at": "2026-11-30T12:34:35.314497+00:00"
     },
     {
       "id": "dd2e99d59c665982e008446a5c0a3485be56e4e33b485e8ba8c3145239db91e7",
@@ -77,75 +94,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-11-30T02:23:19.527649+00:00"
-    },
-    {
-      "id": "3b357acb6e071de0e7ddacf1567f49ed3f48c1d973eeed8eb7914f647291cb40",
-      "title": "Pedestre morre atropelado por caminhão na Rodovia Washington Luís - São Carlos em Rede - São Carlos em Rede",
-      "source": "São Carlos em Rede",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVU1rRk92dGczXzlmN2xhUkxyR1NDOUZMNlFQdHZOOTZvYUoydHlKbzFuU1o0c3NGMHUybE43QWRjM25tcTI2M2pHTFNKbmdlMHQ1ekpfVEZMM2owVENta2M3SUdnOEdHNUViU0M4alg1aDJQeDZLRkVRaVlVaHBiLXB5Z1hkOU5IcDJ2blNlLXhqcm54UkdISm45b3JXYV83RnNn0gGjAUFVX3lxTE1VTWtGT3Z0ZzNfOWY3bGFSTHJHU0M5Rkw2UVB0dk45Nm9hSjJ0eUpvMW5TWjRzc0YwdTJsTjdBZGMzbm1xMjYzakdMU0puZ2UwdDV6Sl9URkwzajBUQ21rYzdJR2c4R0c1RWJTQzhqWDVoMlB4NktGRVFpWVVocGItcHlnWGQ5TkhwMnZuU2UteGpybnhSR0hKbjlvcldhXzdGc2c?oc=5",
-      "resolved_link": "",
-      "published": "2026-11-29T10:31:10+00:00",
-      "published_raw": "Sun, 29 Nov 2026 10:31:10 GMT",
-      "snippet": "Pedestre morre atropelado por caminhão na Rodovia Washington Luís - São Carlos em Rede São Carlos em Rede",
-      "term": "\"Ecovias Noroeste\" | \"Ecovias Noroeste\" ARTESP | \"Ecovias Noroeste\" acidente | \"SP-310\" \"Ecovias Noroeste\"",
-      "category": "acidente/risco",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-11-30T02:23:21.231861+00:00"
-    },
-    {
-      "id": "b80aeac55e6b0aa2508f22aed4e31022516b174d8a8fb798814cc7004817af4e",
-      "title": "“Vá Seguro, Caminhoneiro” acontecerá, nesta segunda-feira, em São Carlos - Radio Sanca Web TV",
-      "source": "Radio Sanca Web TV",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdDZQbDRsZldkR0E1d0pzSTUyQVp3aHBUck5zSkg0ZmVNV2NWaHphX0tqY0Nlbnd4TkpjcHhtQnpIV0hBdDFldV9ORi1fb2h6WHJEM2FuamR4YldSLTlJSlRaa3NPQWpGYWhwUFdtWTliTzRkRVBGLTNGN21GYWlCcXliZzczNDJkMlJLRkFmd2RFRm1zQkZMU2RsMzN0dFpMUlAzZGJnOWZFekV5VkxMeHN0aFBUSEl5?oc=5",
-      "resolved_link": "",
-      "published": "2026-11-29T03:57:13+00:00",
-      "published_raw": "Sun, 29 Nov 2026 03:57:13 GMT",
-      "snippet": "“Vá Seguro, Caminhoneiro” acontecerá, nesta segunda-feira, em São Carlos Radio Sanca Web TV",
-      "term": "\"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\"",
-      "category": "geral",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20tr%C3%A2nsito%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-11-30T02:23:32.235806+00:00"
-    },
-    {
-      "id": "f1e801d4d60c40b37ff655720dc294be6c2deac7bfd5a3cb0aca754ed52c7899",
-      "title": "“Vá Seguro, Caminhoneiro” acontecerá, nesta segunda-feira, em São Carlos - São Carlos no Toque - São Carlos no Toque",
-      "source": "São Carlos no Toque",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSG1jWjc1OVg2empKSmJDenZ2MGoydW5ORWNtWjM3NzBKWHhvS2tkN3pUX2ZKRmYwUUNmQTk5clhyR1BHdndMVFdyS2hKTlhDeDJRZXE3T19HMXlvc2I3SDc3XzRJZ1dvOFVnbTFvN3RIeUYtNFRBMm9EQ1BpZ3NXRG51YmhNMTNtUVY0MjZjdURyMU9MQWYxNEZLMWNiZ9IBowFBVV95cUxPUEpiNnc4Vm1fb3dNQmlobXAtY0dObDhlaThteHVpbDBqR2pwMGNCRndoM29YLWlfT2RIMEJLT2dBVlUwMGFTSElCUks1RTdqU09rdDVNXy12dWVkanJZbnJLaUVBZm5HaXB1bnlhQk1SS0VnN3B6QW1WbGgtY3F1Wm9OaWdONnJjOHlja1FKTElVTHdnRS1CdmJFZVdYa0tMX0dR?oc=5",
-      "resolved_link": "",
-      "published": "2026-11-29T03:57:00+00:00",
-      "published_raw": "Sun, 29 Nov 2026 03:57:00 GMT",
-      "snippet": "“Vá Seguro, Caminhoneiro” acontecerá, nesta segunda-feira, em São Carlos - São Carlos no Toque São Carlos no Toque",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\"",
-      "category": "geral",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-11-30T02:23:19.527480+00:00"
-    },
-    {
-      "id": "2a3b3d313e0ab4093152e65ff62f99b901ca899ab907a220485b7dc8177a694f",
-      "title": "Pedágio eletrônico entra em operação em Colinas(SP), na Rod. Brigadeiro Faria Lima - Estradas",
-      "source": "Estradas",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORUpMektFa2ZaSHFwRURLNVJPRXN1bENJSEttdkZKS2kxbmNGQmhfNmxjMVQ0WElOblpja1ZVcEswVURMWk9XVWZkTEttcWJCM0VYWWpwOWdfSE5ia1FCc1pkRDhORWw0aldlMS1nYWRUU3g0bTlxM0c1N1NXMTV3MkREZlg3UGFHd1dWbVJTMXlQbkVFTEo4dlE5eTM0dDMtMHYxTEtn?oc=5",
-      "resolved_link": "",
-      "published": "2026-11-29T03:05:28+00:00",
-      "published_raw": "Sun, 29 Nov 2026 03:05:28 GMT",
-      "snippet": "Pedágio eletrônico entra em operação em Colinas(SP), na Rod. Brigadeiro Faria Lima Estradas",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste Paulista\" \"Free Flow\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" DUF | \"Ecovias Noroeste\" TAG | \"Ecovias Noroeste\" tarifa | \"Ecovias Noroeste\" trânsito | \"Free Flow\" \"Ecovias Noroeste\" | \"SP-323\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\" | \"pedágio eletrônico\" \"Ecovias Noroeste\" | \"pórtico\" \"Ecovias Noroeste\"",
-      "category": "free flow",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-11-30T02:23:19.527569+00:00"
+      "collected_at": "2026-11-30T12:34:35.314386+00:00"
     }
   ]
 }
