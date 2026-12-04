@@ -1,11 +1,24 @@
 {
-  "updated_at": "2026-12-04T03:51:00.486706+00:00",
+  "updated_at": "2026-12-04T14:07:33.301562+00:00",
   "period": "24h",
   "period_hours": 24,
-  "total": 3,
+  "total": 4,
   "total_images": 0,
-  "new_items": 3,
-  "errors": [],
+  "new_items": 4,
+  "errors": [
+    {
+      "termo": "\"pedágio eletrônico\" \"Ecovias Noroeste\"",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"Ecovias Noroeste\" reclamação",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"Ecovias Noroeste\" obras",
+      "erro": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "terms": [
     "\"Ecovias Noroeste Paulista\"",
     "\"EcoNoroeste\"",
@@ -46,6 +59,40 @@
   ],
   "items": [
     {
+      "id": "2593818135ac29b26a5777200d58f105b825b8bb944eb9f65b8f7614739c6820",
+      "title": "Recapeamento provoca enorme congestionamento na Washington Luís entre Cedral e Rio Preto - Gazeta do Interior",
+      "source": "Gazeta do Interior",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbVQ2WnV3Q003ZWNGbDBJMkQzWTFSdDI1Q3F5M0NwalBGR3Z3dEVnU2pGQnNXM1NpZnlfMmIyakIxZ1cwb18wUkdueGwyMkV4ZndVdDlPSWd5MFdmQ0pZWURUWWM1YWhob2RQNmVFZU05LS1lckZvV3VmSjA2WkpEVllsQXJyY0w1VG5OTEZ3cFlJeVViVTdTRXI0U0pVa05GNjBWWU1xc1lUcVljaWMtSmxHUnZrd2Z2Q0dMTkZ5amR2YlJX?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-04T13:29:03+00:00",
+      "published_raw": "Fri, 04 Dec 2026 13:29:03 GMT",
+      "snippet": "Recapeamento provoca enorme congestionamento na Washington Luís entre Cedral e Rio Preto Gazeta do Interior",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"SP-310\" \"Ecovias Noroeste\"",
+      "category": "geral",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-04T14:07:17.093847+00:00"
+    },
+    {
+      "id": "956985100415a626d05a49b6975ef7961417ec153f9e0cc239dfc82f2b206436",
+      "title": "Acesso ao trevo de Cedral volta a ser interditado e motoristas de Potirendaba enfrentam desvio - Gazeta do Interior",
+      "source": "Gazeta do Interior",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZ293d2dhR1JvbU8xTk01UmdXbXdTTHJXX0xWbnVJM2I2WlRvQnpaNUZKNjNOaVltTWdkblpOZi1SeVNqWG82RXRrdGszZi02NFRxMWRzSWdUZFRWRDFfN0FCX3JPcWZUXzFFUTJOVTZDbndZdVE5RC1GZVRLZkx1ZHcxVUpXN1d4enRieS1odXY0bkh3bkYtY0RobGduZllCc1pRWEJJeFByZklxeWF1b3gxMHFvYy03bVZoZk9yLVN6TWZOZ3k2aFZhQzc?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-04T11:12:36+00:00",
+      "published_raw": "Fri, 04 Dec 2026 11:12:36 GMT",
+      "snippet": "Acesso ao trevo de Cedral volta a ser interditado e motoristas de Potirendaba enfrentam desvio Gazeta do Interior",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" interdição | \"SP-310\" \"Ecovias Noroeste\"",
+      "category": "geral",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-04T14:07:17.093940+00:00"
+    },
+    {
       "id": "4eecb2c40224c8a180fe1be9537cc0518b7f50c6430a7096cdb03bf503c1baaf",
       "title": "Prazo para adesão ao PPI 2026 termina em 22 de dezembro - www.guairanews.com",
       "source": "www.guairanews.com",
@@ -60,24 +107,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-04T03:50:42.819180+00:00"
-    },
-    {
-      "id": "69399845e6252747741c20da9b8fa90dd3afa6ef8173c5ec09f615742221c920",
-      "title": "Saque-aniversário do FGTS: quem consegue sacar em dezembro? - GuairaNews",
-      "source": "GuairaNews",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdlFwNHFwdWVES2xBMG9Wb1UzT3UyT0IwRFBfQjJBdUFvT05kdjlXVVgxSVNMRjRWTUZDOGVrdG1OT2VVRVVDTVMwT1ZaSnRxMFVLTDdHckdVelN4NjFTZWhHbkZMbmV2ajZ5LXFtX25FaDFiVUZ5YTRBWkNWUnNfdkFZOG1wcXZPU25BRExnX0MyVkNBaVE?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-03T21:09:04+00:00",
-      "published_raw": "Thu, 03 Dec 2026 21:09:04 GMT",
-      "snippet": "Saque-aniversário do FGTS: quem consegue sacar em dezembro? GuairaNews",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\"",
-      "category": "geral",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-04T03:50:42.819242+00:00"
+      "collected_at": "2026-12-04T14:07:17.093749+00:00"
     },
     {
       "id": "e78f6335ee7a31ff3e8d1bb9142efef9918bc3df0dc8b514802b0c5b211ea724",
@@ -94,7 +124,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-04T03:50:42.819070+00:00"
+      "collected_at": "2026-12-04T14:07:17.093648+00:00"
     }
   ]
 }
