@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-04T14:13:51.637589+00:00",
+  "updated_at": "2026-12-04T22:14:19.375827+00:00",
   "period": "24h",
   "period_hours": 24,
-  "total": 4,
+  "total": 3,
   "total_images": 0,
-  "new_items": 4,
+  "new_items": 3,
   "errors": [],
   "terms": [
     "\"Ecovias Noroeste Paulista\"",
@@ -46,6 +46,23 @@
   ],
   "items": [
     {
+      "id": "f166212fc042b006c4c3acd3c4ff6b8edf3080e596f11f4adbc5ce66f6454d91",
+      "title": "Ecovias prevê iniciar terceira faixa da Washington Luís em Mirassol em 2027 - Gazeta de Rio Preto",
+      "source": "Gazeta de Rio Preto",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSXJhSThiMlRNbC00SmlfdnhIbkYtd0R3MFR6WnktWlZ4ZzNlcHZlcjNValhOV09RYVJEbUJqdWNobUtjSVRMbGJjZ0FjMWpfVmdqcE1VV3dRckRsblZQVHFlVmNlZjdmT3pZcjRqdzNERHpoUGNiM2J6NWlqT1hsWHh4UEJxb1VWTk85V2VIOHM2ckxhYmU5WG41OVlnSFE5SnJZOWJaRi1nVDVEODlGYkZB?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-04T17:43:07+00:00",
+      "published_raw": "Fri, 04 Dec 2026 17:43:07 GMT",
+      "snippet": "Ecovias prevê iniciar terceira faixa da Washington Luís em Mirassol em 2027 Gazeta de Rio Preto",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" ARTESP | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\"",
+      "category": "geral",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-04T22:14:02.732731+00:00"
+    },
+    {
       "id": "2593818135ac29b26a5777200d58f105b825b8bb944eb9f65b8f7614739c6820",
       "title": "Recapeamento provoca enorme congestionamento na Washington Luís entre Cedral e Rio Preto - Gazeta do Interior",
       "source": "Gazeta do Interior",
@@ -60,7 +77,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-04T14:13:34.241716+00:00"
+      "collected_at": "2026-12-04T22:14:02.732791+00:00"
     },
     {
       "id": "956985100415a626d05a49b6975ef7961417ec153f9e0cc239dfc82f2b206436",
@@ -77,41 +94,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-04T14:13:34.241759+00:00"
-    },
-    {
-      "id": "4eecb2c40224c8a180fe1be9537cc0518b7f50c6430a7096cdb03bf503c1baaf",
-      "title": "Prazo para adesão ao PPI 2026 termina em 22 de dezembro - www.guairanews.com",
-      "source": "www.guairanews.com",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZmNtTEdDUHU3YVQ4WjhYNzJicTVUMGlDQkNUOVpmUXVhV1ZrcjZ4WWtYZ3p3Uy1IdFBiV0IzLUdTXzdXejQ4UGdZYUFEbUJvYmVvYmNuQXRucEdlRG1FYVZCeDR3Mk94RHRtbWlOTldVX3hYZXFkSVpiQ1E1eXIxdWxTZGd3elUxVG9UMEhRNlBsUEh5dnlz?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-03T21:53:40+00:00",
-      "published_raw": "Thu, 03 Dec 2026 21:53:40 GMT",
-      "snippet": "Prazo para adesão ao PPI 2026 termina em 22 de dezembro www.guairanews.com",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\"",
-      "category": "geral",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-04T14:13:34.241670+00:00"
-    },
-    {
-      "id": "e78f6335ee7a31ff3e8d1bb9142efef9918bc3df0dc8b514802b0c5b211ea724",
-      "title": "Jovem morre atropelado por veículos após acidente na Rodovia Washington Luís - O Extra.net",
-      "source": "O Extra.net",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVlZFRTVSdmZLQ3JfZEthZ1Jmb0V0R3V3WnI1bUpmbXp6ZGdjeV9iaFJsQjJMVVR6cFI2WEZrWkpYOGZVUnpLRHBpNjVjaDJMQWhSZDVMYVVHNGhlQWdoNVBxOGFNUU5mR0pvRXRlR2dQVXZQNkFwUU50cGJzUXI2aXBnTUlPZG03WUlIblR5Nlpyd1JDV2NiZjhLa21XTVVKQTRJ?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-03T17:24:46+00:00",
-      "published_raw": "Thu, 03 Dec 2026 17:24:46 GMT",
-      "snippet": "Jovem morre atropelado por veículos após acidente na Rodovia Washington Luís O Extra.net",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" interdição | \"SP-310\" \"Ecovias Noroeste\"",
-      "category": "acidente/risco",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-04T14:13:34.241617+00:00"
+      "collected_at": "2026-12-04T22:14:02.732838+00:00"
     }
   ]
 }
