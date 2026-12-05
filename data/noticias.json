@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T05:46:37.992585+00:00",
+  "updated_at": "2026-12-05T14:51:16.317330+00:00",
   "period": "24h",
   "period_hours": 24,
   "total": 3,
@@ -7,15 +7,7 @@
   "new_items": 3,
   "errors": [
     {
-      "termo": "\"cobrança por placa\" \"Ecovias Noroeste\"",
-      "erro": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "termo": "\"Ecovias Noroeste\" multa",
-      "erro": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "termo": "\"SP-351\" \"Ecovias Noroeste\"",
+      "termo": "\"pedágio digital\" \"Ecovias Noroeste\"",
       "erro": "HTTP Error 429: Too Many Requests"
     }
   ],
@@ -59,6 +51,40 @@
   ],
   "items": [
     {
+      "id": "e7d7e9e885bba45a238ddd3fda335765172c7407782bbade5167f8400f7e5bca",
+      "title": "Ecovias Noroeste Paulista programa obras em cinco rodovias do interior de SP até 6 de dezembro - Diário do Transporte",
+      "source": "Diário do Transporte",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOODRTb2FPU2VtZTRuT3dWUUpCSk5kZ044VHFpUXVtMXBfdXh0N2xuOWdMR3RRTFdNTlNmRkRKQWZlQnhNd3NfMVd3VVY3ZU5tTC1rc1hZbmtaRXJKclA5d3hJU3ZNd2JuaGozd2IyUlJyc0JRSWZFTmRWS3EwYXZqclY3aEEtZlZ5NEtxbzBxeTRkSVRsRWxPMlN5Qy1pbFBMQTJoMzNsSEJRZ3BRTW9vX2ZTeXdqUDRacVJBcE04NXJLdUctR08zZVFjS21QczBFZjI5WGFtb9IB3AFBVV95cUxQN1BFYndZZUdFWWNxeU5FSjRzWWhPeHd0VjFsc2poMWZRc0xWWmN3Y1lQYm5UbzJYamktVmZhMmlIUm5SajJ0Sm96V0l6YldaX3pRQ2dXcU5KWlFVNDUtTFlBcmpnS3N0dWlka005T2hyQm1ESFRtWU5yN3lNcGhqdlB4Z1VoNjZrY0s4cDlOeWtGaG5ibVI5cEhWS3BGM0FzR0NLUEpSaUh2RjJkZHp0SDloNXdNd2VadnBydlN2bDRWb1l1aVR0b2RQQ3Nod1NXUUNmd2RPUER0bFQ4?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-05T09:08:41+00:00",
+      "published_raw": "Sat, 05 Dec 2026 09:08:41 GMT",
+      "snippet": "Ecovias Noroeste Paulista programa obras em cinco rodovias do interior de SP até 6 de dezembro Diário do Transporte",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" interdição | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\" | \"SP-323\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\"",
+      "category": "obras/interdição",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-05T14:50:58.852128+00:00"
+    },
+    {
+      "id": "e506ee438ae9a3d17b015c699a9d2f96f38b98b52d6010199b897993df1b0154",
+      "title": "Obras da terceira faixa da Washington Luís em Mirassol devem começar no 1º semestre de 2027 - Região Noroeste",
+      "source": "Região Noroeste",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQlNDRGpKZG5hMTRPak90UDZaZS1uMXdVdU5QXzI3a1JVUUlMRkhLQzBUckJ4bUpROVVjb20zVFd6Z3RyNEdyZmpMQklhdXJYa2JiSG5SU0pDT19WN2JyRGNPZXN6NXotOGNwRE51bEk2TWRubEloSkZHT2hGb3VXYXEwOWtDXzJFY0RDSHQ1X0N5VWhFV1FidGh4Y3AwbXVZenJJdzluWHlNODM1RG1ueW9yRWxEYklVWVNN?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-05T09:01:00+00:00",
+      "published_raw": "Sat, 05 Dec 2026 09:01:00 GMT",
+      "snippet": "Obras da terceira faixa da Washington Luís em Mirassol devem começar no 1º semestre de 2027 Região Noroeste",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" ARTESP | \"Ecovias Noroeste\" obras | \"SP-310\" \"Ecovias Noroeste\"",
+      "category": "obras/interdição",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-05T14:50:58.852198+00:00"
+    },
+    {
       "id": "f166212fc042b006c4c3acd3c4ff6b8edf3080e596f11f4adbc5ce66f6454d91",
       "title": "Ecovias prevê iniciar terceira faixa da Washington Luís em Mirassol em 2027 - Gazeta de Rio Preto",
       "source": "Gazeta de Rio Preto",
@@ -73,41 +99,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-05T05:46:22.451639+00:00"
-    },
-    {
-      "id": "2593818135ac29b26a5777200d58f105b825b8bb944eb9f65b8f7614739c6820",
-      "title": "Recapeamento provoca enorme congestionamento na Washington Luís entre Cedral e Rio Preto - Gazeta do Interior",
-      "source": "Gazeta do Interior",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbVQ2WnV3Q003ZWNGbDBJMkQzWTFSdDI1Q3F5M0NwalBGR3Z3dEVnU2pGQnNXM1NpZnlfMmIyakIxZ1cwb18wUkdueGwyMkV4ZndVdDlPSWd5MFdmQ0pZWURUWWM1YWhob2RQNmVFZU05LS1lckZvV3VmSjA2WkpEVllsQXJyY0w1VG5OTEZ3cFlJeVViVTdTRXI0U0pVa05GNjBWWU1xc1lUcVljaWMtSmxHUnZrd2Z2Q0dMTkZ5amR2YlJX?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-04T13:29:03+00:00",
-      "published_raw": "Fri, 04 Dec 2026 13:29:03 GMT",
-      "snippet": "Recapeamento provoca enorme congestionamento na Washington Luís entre Cedral e Rio Preto Gazeta do Interior",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" obras | \"SP-310\" \"Ecovias Noroeste\"",
-      "category": "geral",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-05T05:46:22.451714+00:00"
-    },
-    {
-      "id": "956985100415a626d05a49b6975ef7961417ec153f9e0cc239dfc82f2b206436",
-      "title": "Acesso ao trevo de Cedral volta a ser interditado e motoristas de Potirendaba enfrentam desvio - Gazeta do Interior",
-      "source": "Gazeta do Interior",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZ293d2dhR1JvbU8xTk01UmdXbXdTTHJXX0xWbnVJM2I2WlRvQnpaNUZKNjNOaVltTWdkblpOZi1SeVNqWG82RXRrdGszZi02NFRxMWRzSWdUZFRWRDFfN0FCX3JPcWZUXzFFUTJOVTZDbndZdVE5RC1GZVRLZkx1ZHcxVUpXN1d4enRieS1odXY0bkh3bkYtY0RobGduZllCc1pRWEJJeFByZklxeWF1b3gxMHFvYy03bVZoZk9yLVN6TWZOZ3k2aFZhQzc?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-04T11:12:36+00:00",
-      "published_raw": "Fri, 04 Dec 2026 11:12:36 GMT",
-      "snippet": "Acesso ao trevo de Cedral volta a ser interditado e motoristas de Potirendaba enfrentam desvio Gazeta do Interior",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" interdição | \"Ecovias Noroeste\" obras | \"SP-310\" \"Ecovias Noroeste\"",
-      "category": "geral",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-05T05:46:22.451774+00:00"
+      "collected_at": "2026-12-05T14:50:58.852256+00:00"
     }
   ]
 }
