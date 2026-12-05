@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-05T15:05:48.294448+00:00",
+  "updated_at": "2026-12-05T22:04:10.317667+00:00",
   "period": "24h",
   "period_hours": 24,
-  "total": 3,
+  "total": 5,
   "total_images": 0,
-  "new_items": 3,
+  "new_items": 5,
   "errors": [],
   "terms": [
     "\"Ecovias Noroeste Paulista\"",
@@ -46,6 +46,57 @@
   ],
   "items": [
     {
+      "id": "38d1de89669916a788f5fceeb9da287021702e342ac072edaf3f1d27791668ff",
+      "title": "Buraco em rodovia pedagiada causa prejuízo de R$ 19,8 mil em Mercedes e gera condenação - Diário de Justiça",
+      "source": "Diário de Justiça",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZ2lPU0tzcWdPMjFsc0dFaW5RRjNWTHcwSTdaaXpqNzJuNXdSUWExYnlfY2tpZm10bVBaRm5vdXBBM0pmYjd4MkRzVzFqT1BTcFhDa1o2bUpvWlE0WmJGX0hyVy1EaW8xNGJQa183TVpNa25TdlpUME8xU1Z6cmEtb0dSN2REZ0RxQnJibEU0QUNmZVplaVU1SDJGZURqZm4zMEhmTUVLTWFNck9GdDBQT2NidEVDSzhzNGVYSVlLZ0hSclU3?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-05T21:00:00+00:00",
+      "published_raw": "Sat, 05 Dec 2026 21:00:00 GMT",
+      "snippet": "Buraco em rodovia pedagiada causa prejuízo de R$ 19,8 mil em Mercedes e gera condenação Diário de Justiça",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\"",
+      "category": "geral",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-05T22:03:53.704603+00:00"
+    },
+    {
+      "id": "d1af038b99b23ae7140c7f631f995785dfa14c8b2677a332f8b058781fe8f3ca",
+      "title": "Obras da terceira faixa da Washington Luís em Mirassol devem começar no 1º semestre de 2027 - Votunews",
+      "source": "Votunews",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRWpXYkR3V2VwWFlCbFBqWXVCSXNEcjE1aHlXXzRpMjhkQUl1bWhCVVcyZlQ2dXI1SkplTnhmRTZ4SjBzU1pheDItNHVBcXE4TnpTclhNV21pVmJhRjZldmtkN09LeWxRNDJGSVE5bWZZYUlINHpxbTRfOV9YN0FCeDhzanVWek1la2I0QXl3aWpKZHUzbzZWQnhmbjFXQjYwU3JKeGl4WElUeU9pbV9VbzhtOE1KZXNZNFhadA?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-05T18:07:00+00:00",
+      "published_raw": "Sat, 05 Dec 2026 18:07:00 GMT",
+      "snippet": "Obras da terceira faixa da Washington Luís em Mirassol devem começar no 1º semestre de 2027 Votunews",
+      "term": "\"Ecovias Noroeste\" trânsito",
+      "category": "obras/interdição",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20tr%C3%A2nsito%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-05T22:04:06.023540+00:00"
+    },
+    {
+      "id": "2593818135ac29b26a5777200d58f105b825b8bb944eb9f65b8f7614739c6820",
+      "title": "Recapeamento provoca enorme congestionamento na Washington Luís entre Cedral e Rio Preto - Gazeta do Interior",
+      "source": "Gazeta do Interior",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPODk5WG56RXRBVnlYZTc4MzJ2bFNIM2RhQkRRYnhjdFRPdzFNZFJDTFpGNlh4WWg2RnNhWWg4b1JHU2hvWVM3RjNZZVdzaGxmajBnTy1uRHE4MTZLN3V0WW9RMFFBdDhmT3VvRjBiaHJ4THNWMTE0emhZazRveUhjRl84X19YaEg0M094cGRFN2xJZmdmeVV1RXotS1psaGs2ZWNLUG45eTItRTY2RGxHZzdYanozMV9pOUZQT2N5MFFPUHFEYnVmcGdsdVbSAcwBQVVfeXFMTzg5OVhuekV0QVZ5WGU3ODMydmxTSDNkYUJEUWJ4Y3RUT3cxTWRSQ0xaRjZYeFloNkZzYVloOG9SR1Nob1lTN0YzWWVXc2hsZmowZ08tbkRxODE2Szd1dFlvUTBRQXQ4Zk91b0YwYmhyeExzVjExNHpoWWs0b3lIY0ZfOF9fWGhINDNPeHBkRTdsSWZnZnlVdUV6LUtabGhrNmVjS1BuOXkyLUU2NkRsR2c3WGp6MzFfaTlGUE9jeTBRT1BxRGJ1ZnBnbHVW?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-05T17:46:47+00:00",
+      "published_raw": "Sat, 05 Dec 2026 17:46:47 GMT",
+      "snippet": "Recapeamento provoca enorme congestionamento na Washington Luís entre Cedral e Rio Preto Gazeta do Interior",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" obras | \"SP-310\" \"Ecovias Noroeste\"",
+      "category": "geral",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-05T22:03:53.704835+00:00"
+    },
+    {
       "id": "e7d7e9e885bba45a238ddd3fda335765172c7407782bbade5167f8400f7e5bca",
       "title": "Ecovias Noroeste Paulista programa obras em cinco rodovias do interior de SP até 6 de dezembro - Diário do Transporte",
       "source": "Diário do Transporte",
@@ -60,7 +111,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-05T15:05:31.720141+00:00"
+      "collected_at": "2026-12-05T22:03:53.704695+00:00"
     },
     {
       "id": "e506ee438ae9a3d17b015c699a9d2f96f38b98b52d6010199b897993df1b0154",
@@ -77,24 +128,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-05T15:05:31.720248+00:00"
-    },
-    {
-      "id": "f166212fc042b006c4c3acd3c4ff6b8edf3080e596f11f4adbc5ce66f6454d91",
-      "title": "Ecovias prevê iniciar terceira faixa da Washington Luís em Mirassol em 2027 - Gazeta de Rio Preto",
-      "source": "Gazeta de Rio Preto",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSXJhSThiMlRNbC00SmlfdnhIbkYtd0R3MFR6WnktWlZ4ZzNlcHZlcjNValhOV09RYVJEbUJqdWNobUtjSVRMbGJjZ0FjMWpfVmdqcE1VV3dRckRsblZQVHFlVmNlZjdmT3pZcjRqdzNERHpoUGNiM2J6NWlqT1hsWHh4UEJxb1VWTk85V2VIOHM2ckxhYmU5WG41OVlnSFE5SnJZOWJaRi1nVDVEODlGYkZB?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-04T17:43:07+00:00",
-      "published_raw": "Fri, 04 Dec 2026 17:43:07 GMT",
-      "snippet": "Ecovias prevê iniciar terceira faixa da Washington Luís em Mirassol em 2027 Gazeta de Rio Preto",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" ARTESP | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\"",
-      "category": "geral",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-05T15:05:31.720339+00:00"
+      "collected_at": "2026-12-05T22:03:53.704766+00:00"
     }
   ]
 }
