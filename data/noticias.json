@@ -1,11 +1,20 @@
 {
-  "updated_at": "2026-12-06T22:09:06.363752+00:00",
+  "updated_at": "2026-12-06T23:51:20.716538+00:00",
   "period": "24h",
   "period_hours": 24,
   "total": 4,
   "total_images": 0,
   "new_items": 4,
-  "errors": [],
+  "errors": [
+    {
+      "termo": "\"Ecovias Noroeste\" DUF",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"Ecovias Noroeste\" reajuste",
+      "erro": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "terms": [
     "\"Ecovias Noroeste Paulista\"",
     "\"EcoNoroeste\"",
@@ -60,7 +69,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20acidente%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-06T22:09:01.438315+00:00"
+      "collected_at": "2026-12-06T23:51:16.124880+00:00"
     },
     {
       "id": "a9831c1f42cf943ae2df15a3b7fd365329347fe4fc81f84cda6ea971e0fce0b2",
@@ -77,7 +86,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-06T22:08:49.902215+00:00"
+      "collected_at": "2026-12-06T23:51:05.211774+00:00"
     },
     {
       "id": "8cb4924e7ca3a73f8205022eb5c69f6200c87f5b7fc1478a72e3bfe6a61a5be5",
@@ -94,7 +103,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-06T22:08:49.902106+00:00"
+      "collected_at": "2026-12-06T23:51:05.211660+00:00"
     },
     {
       "id": "ebaabcf9445bfaaeac79e068fc7c18b82cf9b3905420315da5bdf0be4a78fe82",
@@ -105,13 +114,13 @@
       "published": "2026-12-06T09:02:35+00:00",
       "published_raw": "Sun, 06 Dec 2026 09:02:35 GMT",
       "snippet": "Ecovias Noroeste Paulista realizará duas ações de segurança viária na região de São Carlos Portal SCDN - Porque a informação não para!",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" reajuste | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\"",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\"",
       "category": "geral",
       "image_url": "",
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-06T22:08:49.902023+00:00"
+      "collected_at": "2026-12-06T23:51:05.211557+00:00"
     }
   ]
 }
