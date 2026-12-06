@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-06T15:06:35.570316+00:00",
+  "updated_at": "2026-12-06T22:09:06.363752+00:00",
   "period": "24h",
   "period_hours": 24,
-  "total": 6,
+  "total": 4,
   "total_images": 0,
-  "new_items": 6,
+  "new_items": 4,
   "errors": [],
   "terms": [
     "\"Ecovias Noroeste Paulista\"",
@@ -46,38 +46,38 @@
   ],
   "items": [
     {
-      "id": "70c5901c5c3a7612be4985efed474bdd3fa72141f97084307527df0ce1b1f4c0",
-      "title": "Ecovias realizará ações na região de São Carlos - Jornal Primeira Página",
-      "source": "Jornal Primeira Página",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLXFrRW9NV2p2Z3FkaHJqM1BRYmQtY25LekV5aDIzX2djQ014cEdIQ0QxUmxEa1hMb2MxNjFfa0h0VGhEa2lBYTVOc3pBTzNQc0xoUjJqTlk0ZVpCbElWVEdKdmR2bTg1WENxX2s3MjBtT0tpcE53b3N6SmdOWGJtWWhoQWRWY191bTkyN1pqWjhBZmc?oc=5",
+      "id": "28a490c5de6d076ee0708e1ba0f8636f074ab249071a9b5f87d2bea3be4639ca",
+      "title": "Ecovias Noroeste Paulista realizará duas ações de segurança viária na região de São Carlos - São Carlos Agora",
+      "source": "São Carlos Agora",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVk5SWVRuRjRNZkg1QmRLMGpmakV5V0d5bl9sZlBLTjA4M0dmRE5COFRVek9tY0JzQ2djcFQ3VkpkV1lUX1FXUXdKUGF4dURPdFV2c3pvSTlNREU0Rkl5UndDLW5hN0t0amt2RG9XVVhpMTdFVG1JdkJnUVZlcEZ5V2ViX2QwSXJxS0lFWmVreGVDcno1OG1ZVFNSV1hKV1l3WWNHMW5HSFhxVnV2bGE2VWJHekpEYmY2aXg3NHZVZ1NUQVRjYXk1QWhpZjJxX1dIVHBibzgyb3JldzhIN25zVA?oc=5",
       "resolved_link": "",
-      "published": "2026-12-06T11:31:59+00:00",
-      "published_raw": "Sun, 06 Dec 2026 11:31:59 GMT",
-      "snippet": "Ecovias realizará ações na região de São Carlos Jornal Primeira Página",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" trânsito",
-      "category": "geral",
+      "published": "2026-12-06T15:06:00+00:00",
+      "published_raw": "Sun, 06 Dec 2026 15:06:00 GMT",
+      "snippet": "Ecovias Noroeste Paulista realizará duas ações de segurança viária na região de São Carlos São Carlos Agora",
+      "term": "\"Ecovias Noroeste\" acidente",
+      "category": "acidente/risco",
       "image_url": "",
       "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20acidente%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-06T15:06:18.936390+00:00"
+      "collected_at": "2026-12-06T22:09:01.438315+00:00"
     },
     {
       "id": "a9831c1f42cf943ae2df15a3b7fd365329347fe4fc81f84cda6ea971e0fce0b2",
       "title": "Ipem/SP realiza “Operação Alô Doutor” para verificar em laboratório produtos hospitalares e cirúrgicos - Portal SCDN - Porque a informação não para!",
       "source": "Portal SCDN - Porque a informação não para!",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUUl1enZUYTZqZmkzbXJ3Y2NXT3ZzUzB2eDEtRU5vYXNnUUNXSmlnbnJfalFhQ1JQZ3BoQzZ4ekRYZnY2ZHR3RkxZTmp3R1VNaG9PaUYyOE5memtxUFlESm1sZGw4WkVyN1hSUUs3LWhzV1pfWXkzT0lONE5lQTBOSEhIc1NPd2pMVkhEYTB3TmNmbXFUQkpNQ2V2Q3JBRjcxdUEtTGdnQ1FQYTlnYXVqRzhCUE9uNWVIOTFBbkRLSmhfeGU5N3pXVHVxYTA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSTl6QnZWWk1uWkh3emU5eGkzemwtNXNGRjdQT2Vfdm5GVXdNblBESEtlZ1A5RlpKdHJlQ0lxU0VqV2FPdng1NlBhT0NPYnFkZHRhLWJpQ2dyN0liVlpITHliNlB5N21QWWFCeVNwR2k0TVFXODlWWmpyX3RQLXpyQmFWWUFYd21UUFB4eDFwWlhvX3psZG1pbDROU1AzSGZ4YXIyMXVuSlJhc2wyMDg0aE9OQWI2T3hOUjZCYUoybVdjcTlWb3c1SmJaSF9XdW9kc3c?oc=5",
       "resolved_link": "",
       "published": "2026-12-06T09:38:49+00:00",
       "published_raw": "Sun, 06 Dec 2026 09:38:49 GMT",
       "snippet": "Ipem/SP realiza “Operação Alô Doutor” para verificar em laboratório produtos hospitalares e cirúrgicos Portal SCDN - Porque a informação não para!",
-      "term": "\"Ecovias Noroeste\"",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\"",
       "category": "geral",
       "image_url": "",
       "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-06T15:06:20.574672+00:00"
+      "collected_at": "2026-12-06T22:08:49.902215+00:00"
     },
     {
       "id": "8cb4924e7ca3a73f8205022eb5c69f6200c87f5b7fc1478a72e3bfe6a61a5be5",
@@ -94,7 +94,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-06T15:06:18.936509+00:00"
+      "collected_at": "2026-12-06T22:08:49.902106+00:00"
     },
     {
       "id": "ebaabcf9445bfaaeac79e068fc7c18b82cf9b3905420315da5bdf0be4a78fe82",
@@ -105,47 +105,13 @@
       "published": "2026-12-06T09:02:35+00:00",
       "published_raw": "Sun, 06 Dec 2026 09:02:35 GMT",
       "snippet": "Ecovias Noroeste Paulista realizará duas ações de segurança viária na região de São Carlos Portal SCDN - Porque a informação não para!",
-      "term": "\"Ecovias Noroeste\" | \"Ecovias Noroeste\" reajuste | \"SP-310\" \"Ecovias Noroeste\"",
-      "category": "geral",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-06T15:06:20.574344+00:00"
-    },
-    {
-      "id": "38d1de89669916a788f5fceeb9da287021702e342ac072edaf3f1d27791668ff",
-      "title": "Buraco em rodovia pedagiada causa prejuízo de R$ 19,8 mil em Mercedes e gera condenação - Diário de Justiça",
-      "source": "Diário de Justiça",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZ2lPU0tzcWdPMjFsc0dFaW5RRjNWTHcwSTdaaXpqNzJuNXdSUWExYnlfY2tpZm10bVBaRm5vdXBBM0pmYjd4MkRzVzFqT1BTcFhDa1o2bUpvWlE0WmJGX0hyVy1EaW8xNGJQa183TVpNa25TdlpUME8xU1Z6cmEtb0dSN2REZ0RxQnJibEU0QUNmZVplaVU1SDJGZURqZm4zMEhmTUVLTWFNck9GdDBQT2NidEVDSzhzNGVYSVlLZ0hSclU3?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-05T21:00:00+00:00",
-      "published_raw": "Sat, 05 Dec 2026 21:00:00 GMT",
-      "snippet": "Buraco em rodovia pedagiada causa prejuízo de R$ 19,8 mil em Mercedes e gera condenação Diário de Justiça",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\"",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" reajuste | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\"",
       "category": "geral",
       "image_url": "",
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-06T15:06:18.936624+00:00"
-    },
-    {
-      "id": "d1af038b99b23ae7140c7f631f995785dfa14c8b2677a332f8b058781fe8f3ca",
-      "title": "Obras da terceira faixa da Washington Luís em Mirassol devem começar no 1º semestre de 2027 - Votunews",
-      "source": "Votunews",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRWpXYkR3V2VwWFlCbFBqWXVCSXNEcjE1aHlXXzRpMjhkQUl1bWhCVVcyZlQ2dXI1SkplTnhmRTZ4SjBzU1pheDItNHVBcXE4TnpTclhNV21pVmJhRjZldmtkN09LeWxRNDJGSVE5bWZZYUlINHpxbTRfOV9YN0FCeDhzanVWek1la2I0QXl3aWpKZHUzbzZWQnhmbjFXQjYwU3JKeGl4WElUeU9pbV9VbzhtOE1KZXNZNFhadA?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-05T18:07:00+00:00",
-      "published_raw": "Sat, 05 Dec 2026 18:07:00 GMT",
-      "snippet": "Obras da terceira faixa da Washington Luís em Mirassol devem começar no 1º semestre de 2027 Votunews",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" ARTESP | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\"",
-      "category": "obras/interdição",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-06T15:06:18.936714+00:00"
+      "collected_at": "2026-12-06T22:08:49.902023+00:00"
     }
   ]
 }
