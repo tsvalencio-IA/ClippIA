@@ -1,16 +1,11 @@
 {
-  "updated_at": "2026-12-07T18:16:57.242040+00:00",
+  "updated_at": "2026-12-08T05:52:35.907811+00:00",
   "period": "24h",
   "period_hours": 24,
   "total": 15,
   "total_images": 0,
   "new_items": 15,
-  "errors": [
-    {
-      "termo": "\"Ecovias Noroeste\" trânsito",
-      "erro": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "errors": [],
   "terms": [
     "\"Ecovias Noroeste Paulista\"",
     "\"EcoNoroeste\"",
@@ -51,21 +46,38 @@
   ],
   "items": [
     {
-      "id": "ae50c7e90d74124eab35233ae9ec4c4be407d17d3503db762c49d8fa8f7372b8",
-      "title": "Ecovias Noroeste Paulista informa cronograma de obras de 7/12 a 13/12/2026 - Jornal Primeira Página",
-      "source": "Jornal Primeira Página",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUGhLRmlOU2ZZVXZzNjNTaURRNWZKUVhCYXh4WG9qUzRTbkpfeFk3OXdrT2Z6VWtUM3NDX01CQW42TFQyelM1Y0Z0TUdBZmpnMmZNMzRRVnl0c2lWZkdidFFWbHo1bU1BOXBQemU1dU41cmVKNGFmNzBqc3dId0hmMXdqbVFRdDhhallzNTNLM1dzVnVNd2xOSjlCeS1NelZMTEJrVlQ0dzVpaHpuSTg4UU9WMjd2QjA?oc=5",
+      "id": "673fb902b185e04b65b6851ee02755f739f4525e8ed55c13491f1f10951f458b",
+      "title": "Ecorodovias (ECOR3) registra alta de 1,8% no tráfego em novembro; volume chega a 715,8 milhões no ano - Guia do Investidor",
+      "source": "Guia do Investidor",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNM3prcjFkNXAtTzUtNTJ2NEttR191OVNPOVdJU3BibUF3bGtENFhpZ3BaaHBPVzZlVnY4Zm0wQ3pmZkJZMW9qcjgtRmI0bVBFRkNKOEJkQnVNSUw1SHhuM1NyVE5xVGEwa2Z0RW9jczRNMmk3NWI1enhuLXFnTHBvdk83bjFpejNHckpVMzFsTWlvMmItQW1jdm8xU0FGRWw0WnVxZ0FZR0dCUS1yYVkyS0I3VDhMa19hMEhWd0VFckxJZjdvS0htSTc0UF9UMzY5ZXc?oc=5",
       "resolved_link": "",
-      "published": "2026-12-07T16:24:25+00:00",
-      "published_raw": "Mon, 07 Dec 2026 16:24:25 GMT",
-      "snippet": "Ecovias Noroeste Paulista informa cronograma de obras de 7/12 a 13/12/2026 Jornal Primeira Página",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" interdição | \"Ecovias Noroeste\" obras | \"SP-310\" \"Ecovias Noroeste\" | \"SP-323\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\"",
+      "published": "2026-12-07T20:21:20+00:00",
+      "published_raw": "Mon, 07 Dec 2026 20:21:20 GMT",
+      "snippet": "Ecorodovias (ECOR3) registra alta de 1,8% no tráfego em novembro; volume chega a 715,8 milhões no ano Guia do Investidor",
+      "term": "\"EcoRodovias\" \"Ecovias Noroeste\" | \"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\"",
+      "category": "geral",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-08T05:52:19.847683+00:00"
+    },
+    {
+      "id": "cf9b760949ef51aadd27f9c756524725a95603118695dede87142eeded75f5ae",
+      "title": "Ecovias: obras nas rodovias de 7 a 13 de dezembro - GuairaNews",
+      "source": "GuairaNews",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOR0ZLMm82Qkd2R19QQnF6SlRUV0VJRVhaT2E0TFpTQUpwaEd6SWlyYUhzckhPZFk2VUdQVmt6eTRjN3lPQlZWRnlYX3ZDWlc5S2JCX3JSMDRhMkk2VzVfTzNTZHhEcEk0VGF5MWcwYTY2N3BZTXd2SU5RaVgzMDEyaGQ5Vy1NcEIzcXhUa01BYlFWdU0?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-07T18:39:10+00:00",
+      "published_raw": "Mon, 07 Dec 2026 18:39:10 GMT",
+      "snippet": "Ecovias: obras nas rodovias de 7 a 13 de dezembro GuairaNews",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" interdição | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\" | \"SP-323\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\"",
       "category": "obras/interdição",
       "image_url": "",
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-07T18:16:39.920131+00:00"
+      "collected_at": "2026-12-08T05:52:19.847343+00:00"
     },
     {
       "id": "35db97374015b3c40a17c5feb7c9e0cd048bf280d5c251a1c31cc87c52f28ecb",
@@ -76,13 +88,13 @@
       "published": "2026-12-07T15:33:27+00:00",
       "published_raw": "Mon, 07 Dec 2026 15:33:27 GMT",
       "snippet": "Túneis da Tamoios (SP-099) serão fechados para manutenção noturna Estradas",
-      "term": "\"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" interdição | \"Ecovias Noroeste\" obras",
+      "term": "\"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" interdição | \"Ecovias Noroeste\" trânsito",
       "category": "obras/interdição",
       "image_url": "",
       "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20obras%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20interdi%C3%A7%C3%A3o%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-07T18:16:51.031139+00:00"
+      "collected_at": "2026-12-08T05:52:30.540386+00:00"
     },
     {
       "id": "8c40b77e2056fb82dca51526cdfe3fcc779f0623c95acffbbaac581b3be31d78",
@@ -93,13 +105,13 @@
       "published": "2026-12-07T15:05:45+00:00",
       "published_raw": "Mon, 07 Dec 2026 15:05:45 GMT",
       "snippet": "Ecovias Noroeste Paulista suspende temporariamente as obras de manutenção em suas rodovias Estradas",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" reajuste | \"SP-310\" \"Ecovias Noroeste\" | \"SP-323\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\"",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" reajuste | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\" | \"SP-323\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\"",
       "category": "obras/interdição",
       "image_url": "",
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-07T18:16:39.920057+00:00"
+      "collected_at": "2026-12-08T05:52:19.847513+00:00"
     },
     {
       "id": "cb676d3fa0c16421b0819fe3ec698a65f0217e007337b4ee809b45710a14c8d5",
@@ -116,7 +128,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20obras%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-07T18:16:51.031348+00:00"
+      "collected_at": "2026-12-08T05:52:29.981765+00:00"
     },
     {
       "id": "f3fc7fcd3a419948a817104879eff39dd2cbf0e7a24d632a175e40b0f7c3a478",
@@ -127,13 +139,13 @@
       "published": "2026-12-07T14:40:00+00:00",
       "published_raw": "Mon, 07 Dec 2026 14:40:00 GMT",
       "snippet": "Ecovias suspende obras por causa da chuva e confirma terceira faixa da SP-310 em Mirassol para 2027 Região Noroeste",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" ARTESP | \"Ecovias Noroeste\" interdição | \"Ecovias Noroeste\" obras | \"SP-310\" \"Ecovias Noroeste\"",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" ARTESP | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" interdição | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\"",
       "category": "obras/interdição",
       "image_url": "",
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-07T18:16:39.920453+00:00"
+      "collected_at": "2026-12-08T05:52:19.847810+00:00"
     },
     {
       "id": "bdb08953ad429cfce3f5b275eff256a5670ec258bf1010e659d235a39d1f3ead",
@@ -144,13 +156,30 @@
       "published": "2026-12-07T14:39:57+00:00",
       "published_raw": "Mon, 07 Dec 2026 14:39:57 GMT",
       "snippet": "Operação Rodovida 2026/2027 é lançada com foco na fiscalização. Estradas",
-      "term": "\"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" obras",
+      "term": "\"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" trânsito",
+      "category": "acidente/risco",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20acidente%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-08T05:52:31.085246+00:00"
+    },
+    {
+      "id": "9e3e67c6768e0dcd3fa772c381df1e9b57c1ae4382b8417a689e06df9b18d6ff",
+      "title": "Ecovias Noroeste Paulista informa o cronograma, de 7/12 a 13/12/2026 - São Carlos no Toque - São Carlos no Toque",
+      "source": "São Carlos no Toque",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONW10SVNUS0hGdzdQcks4TWlSY0pTaEZMcXdIZldCSFVyYVJ1ZUoteG5tVnRMekw2WEpzVmd6azdnTEl6czJySm1tUkpBX3RTa2dJTUVIREVYZGVkcl9NRlNjdGRBYVlGZHhsWER0RmgxQ3pfd3Y1QlZHa1ZVb3pkalNHUEd2cGV0NnpzSVpiN01LT2xvQmdZSmRMNmUyUdIBowFBVV95cUxQTlFiaE9acllPWEdLWVZacGJzODFCWjJnRVJTVktPekNqeHV1dlQzQmxnOWZPaDVlQi1hR0N4VVk5aGowOVVxQm9iUXhwUmhQREI1S1ZOY2NSak9LcU5EUlJ0akQyQVZQRTlfdWtxSUFkTm5Yekx2SFh6TlZ2OGZVeVRKY2xRdlpiUlBJQmJaRjRuWWo4NDFzUmNtV3oxYm1sWHFJ?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-07T14:22:37+00:00",
+      "published_raw": "Mon, 07 Dec 2026 14:22:37 GMT",
+      "snippet": "Ecovias Noroeste Paulista informa o cronograma, de 7/12 a 13/12/2026 - São Carlos no Toque São Carlos no Toque",
+      "term": "\"Ecovias Noroeste\" interdição | \"SP-326\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\"",
       "category": "obras/interdição",
       "image_url": "",
       "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20obras%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20interdi%C3%A7%C3%A3o%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-07T18:16:51.031235+00:00"
+      "collected_at": "2026-12-08T05:52:30.540245+00:00"
     },
     {
       "id": "dd2ed4fb6886e3e2ee8a556e51da77b870c5bc71be6a771211248f0da9ec2a5f",
@@ -167,7 +196,24 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20obras%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-07T18:16:51.031443+00:00"
+      "collected_at": "2026-12-08T05:52:29.981818+00:00"
+    },
+    {
+      "id": "536139241beb980030be990004d132233989ae83204ebddd522fd4c8591bf3c9",
+      "title": "Ecovias Noroeste Paulista informa cronograma de obras de 7/12 a 13/12/2026 - Portal SCDN - Porque a informação não para!",
+      "source": "Portal SCDN - Porque a informação não para!",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZnlZU1lHbGxOdVNacmQwYnNqOHEwQmRiZEdIRkI1andQZUYtV1piU1JqMHRaZThXdVJrVTdMU1c2R2VreHY3NWFLWUJfMDMteG52WjU3bnl0Wlo0UVN4R3BlUEk3X3hvNmdkbnUxX29yU1NfYjF2YzF0ZUM2SnZkcC10ZmxTWmhCajEtSFptSV9SOXQtMkt5LUdOc3prQVMwTU50bFpwX3c3a2RKZi1rTEd4Z3M?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-07T14:17:19+00:00",
+      "published_raw": "Mon, 07 Dec 2026 14:17:19 GMT",
+      "snippet": "Ecovias Noroeste Paulista informa cronograma de obras de 7/12 a 13/12/2026 Portal SCDN - Porque a informação não para!",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" reajuste | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\" | \"SP-323\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\"",
+      "category": "obras/interdição",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-08T05:52:19.847443+00:00"
     },
     {
       "id": "704daaa525241e4faed897772bf05dfe5be6cdcfb7b3a22c31a40e627c903c7c",
@@ -178,13 +224,13 @@
       "published": "2026-12-07T13:36:56+00:00",
       "published_raw": "Mon, 07 Dec 2026 13:36:56 GMT",
       "snippet": "Com chuva, Ecovias suspende obras na região e reforça alerta aos motoristas Gazeta de Rio Preto",
-      "term": "\"Ecovias Noroeste\" | \"Ecovias Noroeste\" ARTESP | \"Ecovias Noroeste\" obras | \"SP-310\" \"Ecovias Noroeste\"",
+      "term": "\"Ecovias Noroeste\" ARTESP | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\"",
       "category": "obras/interdição",
       "image_url": "",
       "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20obras%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-07T18:16:41.673841+00:00"
+      "collected_at": "2026-12-08T05:52:29.981698+00:00"
     },
     {
       "id": "b6e2ae5e314849150b61c0cd29eaa062a4ff3cfb47bbf524cdffd5d74469a34e",
@@ -201,24 +247,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-07T18:16:39.920258+00:00"
-    },
-    {
-      "id": "b72f27a466086ac02c26e4393e50b75577517e580ddc658fbcfcce014004c9ba",
-      "title": "Tráfego nas estradas da Ecorodovias cresce 1,8% em novembro - Terra",
-      "source": "Terra",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPa21ZTXlET0FiZ05CcXFhTXQzWXVpX24zcXdIc3dlTDgzZGM4R012NExHUVBQbEJzMUd0RjJtcnU5WVVNUExqNEk2TWt2V1NZcmZxcGxaZkczRDZiejZYaTJ6dElSaldrX3V4VUtDTnVhYmdDOXJycXVmOUstY0ZHWm5ySnlMcUJleFVDUFJ1MllpTU53VElPUkVuNnozTUZaMXVPaV8xNW16T0NNQjhFNTV2TUxvTFRvTDhaOTBZekR6RXNpMUFRQ2x3NmZVVXVEQnVv?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-07T12:37:00+00:00",
-      "published_raw": "Mon, 07 Dec 2026 12:37:00 GMT",
-      "snippet": "Tráfego nas estradas da Ecorodovias cresce 1,8% em novembro Terra",
-      "term": "\"EcoRodovias\" \"Ecovias Noroeste\" | \"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\"",
-      "category": "geral",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-07T18:16:39.920353+00:00"
+      "collected_at": "2026-12-08T05:52:19.847607+00:00"
     },
     {
       "id": "59b8c2aa5a5347bf922f4c151e401c6b60199a2f07cc3acebcd6e0d4df16660d",
@@ -235,24 +264,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22EcoRodovias%22%20%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-07T18:16:53.864627+00:00"
-    },
-    {
-      "id": "c3148c554dfda00a5266acb9898e221036608e6d6cb4fb861ee718f23ac2f1a3",
-      "title": "Tráfego nas estradas da Ecorodovias cresce 1,8% em novembro Por Reuters - Investing.com Brasil - Finanças, Câmbio e Investimentos",
-      "source": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa0tQWkE3Wl9LWGFQT21lZHhURzFhd2xoWXQxRTg3ZlkydVpVVkNJWEVsUU54Z3lSWVg2Z0tRenVQdWpwVHNmZjFPaDFJVURLcERNbnRmaDltZFBhVUR4ZjVvZ2lrdlF3SERaQlpzdUFhZWFTTWp3Y2xWUlh3VExhbnhObk1vcFJXWFNzaGo5VWsyUGluU2RpdFZoVEZlUkFxeUgxYk5fNDdWR3ktQVkybGZucw?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-07T12:35:00+00:00",
-      "published_raw": "Mon, 07 Dec 2026 12:35:00 GMT",
-      "snippet": "Tráfego nas estradas da Ecorodovias cresce 1,8% em novembro Por Reuters Investing.com Brasil - Finanças, Câmbio e Investimentos",
-      "term": "\"EcoRodovias\" \"Ecovias Noroeste\"",
-      "category": "geral",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22EcoRodovias%22%20%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-07T18:16:53.864779+00:00"
+      "collected_at": "2026-12-08T05:52:32.807851+00:00"
     },
     {
       "id": "2610228dd7d444484d0ce547c668a64260965e43dfffd23fda57bc21bc4df2d9",
@@ -269,24 +281,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-07T18:16:39.920310+00:00"
-    },
-    {
-      "id": "279ddd51b8ef824a84eceff45f3a0694e7b87a4219d58480456b7a3a53aa1295",
-      "title": "Ecovias Noroeste Paulista realizará duas ações de segurança viária na região de São Carlos - São Carlos no - São Carlos no Toque",
-      "source": "São Carlos no Toque",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbmViNm9Rd2VwQUlKUWc0RXMwOWtoaXZBdFlDeF9EZjlZa3ZIbjZxUV9aZlF0c0tONWs4NmFxWVJiYWhwT3VWbm5FUkZfWUMzeTZyek5NaC12UEJKX0c1N2w0NmFOdGFjRFN4UXNFWHZzeEVrZGl5YWoydnBJLWNYWTlZS1JuRFpFVjRCN1hnWTdQeUVTcTgzUXZmYkhSdVdzVm5zeTJEMEktci01bUY5c0Y2b2ZnY0g0bl9matIBwgFBVV95cUxQdmcxVXR5WW1PSkRvbVhXQVRqYmVtUkZYZlRCVXdOaFhvM2pMeVJ2dmdmVGVBOENjOXBxVmtUa3ZDQTRDc0phYWR6ODktaC1DWk9SdktJOXhXeWEyX0RURkRkYmN1WGdQbUdhOWlDQ0ZqTEVjdGhGVGUwU3FvV0NnTHItLWlCbF93WUZXVy1XM3c0NzBJXzlCc01JRTBfSmczeGs4YlBxRWdCTGtrNW54STQzSWtRYlgyNWV2Yy1QdWVaUQ?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-07T08:14:34+00:00",
-      "published_raw": "Mon, 07 Dec 2026 08:14:34 GMT",
-      "snippet": "Ecovias Noroeste Paulista realizará duas ações de segurança viária na região de São Carlos - São Carlos no São Carlos no Toque",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"SP-310\" \"Ecovias Noroeste\"",
-      "category": "geral",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-07T18:16:39.920202+00:00"
+      "collected_at": "2026-12-08T05:52:19.847745+00:00"
     },
     {
       "id": "f10cdc260822fcc1e1b01927d24a8f6124ee0cbb0299825429734902d676314a",
@@ -297,13 +292,13 @@
       "published": "2026-12-07T07:35:00+00:00",
       "published_raw": "Mon, 07 Dec 2026 07:35:00 GMT",
       "snippet": "Tráfego nas estradas da Ecorodovias cresce 1,8% em novembro Portal do Holanda",
-      "term": "\"EcoRodovias\" \"Ecovias Noroeste\" | \"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" reajuste",
+      "term": "\"EcoRodovias\" \"Ecovias Noroeste\"",
       "category": "geral",
       "image_url": "",
       "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "search_url": "https://news.google.com/rss/search?q=%22EcoRodovias%22%20%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-07T18:16:39.920399+00:00"
+      "collected_at": "2026-12-08T05:52:32.808046+00:00"
     }
   ]
 }
