@@ -1,20 +1,11 @@
 {
-  "updated_at": "2026-12-09T02:59:38.893146+00:00",
+  "updated_at": "2026-12-09T09:15:35.074499+00:00",
   "period": "24h",
   "period_hours": 24,
-  "total": 12,
+  "total": 7,
   "total_images": 0,
-  "new_items": 12,
-  "errors": [
-    {
-      "termo": "\"EcoNoroeste\"",
-      "erro": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "termo": "\"Ecovias Noroeste\" ARTESP",
-      "erro": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "new_items": 7,
+  "errors": [],
   "terms": [
     "\"Ecovias Noroeste Paulista\"",
     "\"EcoNoroeste\"",
@@ -55,6 +46,23 @@
   ],
   "items": [
     {
+      "id": "682f0858c235aedf132fa7a4fe44c4e557dadcdfdb480e4513e7dbaf04f5cf21",
+      "title": "Itirapina conquista 25º lugar estadual no Programa Município VerdeAzul - Portal SCDN - Porque a informação não para!",
+      "source": "Portal SCDN - Porque a informação não para!",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMTNwNHBCblJCWFljNENVS3BuczA1ajlmWmM3Y0JTWWhEc3laOGNPTThxM192WTBjRzJ1VmpmRUE3RUZfdGM3a3lZMjhqNEM5Q3FEUDlrNTFvVDVzMVpvckxval9kbEJDX0hic2ZnM3EtenhURm9BMXhmOTh4RzAyMlY5VkNaWG5wSjVaZzk5aENUaWg1UnFDeDU2NEd6S2tu?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-08T22:38:56+00:00",
+      "published_raw": "Tue, 08 Dec 2026 22:38:56 GMT",
+      "snippet": "Itirapina conquista 25º lugar estadual no Programa Município VerdeAzul Portal SCDN - Porque a informação não para!",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\"",
+      "category": "geral",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-09T09:15:19.108267+00:00"
+    },
+    {
       "id": "d2fc0a0a8b354d6ab0322fff3c2ad8a7b088b0592693092c6bb2319bb9a586c9",
       "title": "Confira o cronograma de obras nas rodovias da região nesta semana - O Extra.net",
       "source": "O Extra.net",
@@ -69,7 +77,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-09T02:59:23.062118+00:00"
+      "collected_at": "2026-12-09T09:15:19.107719+00:00"
     },
     {
       "id": "f967f8aa541d012f271eaafae1d0a4224f8890ccbf3d903253c82f0b874a71f3",
@@ -86,7 +94,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-09T02:59:23.062748+00:00"
+      "collected_at": "2026-12-09T09:15:19.108106+00:00"
     },
     {
       "id": "af92689b00e72a22827769b861fed0faa3058c5cfd4a86c345b1322e8ddbe7cd",
@@ -97,13 +105,13 @@
       "published": "2026-12-08T18:23:10+00:00",
       "published_raw": "Tue, 08 Dec 2026 18:23:10 GMT",
       "snippet": "Ipem/SP realiza operações “Verão” e “Natal Seguro” e analisa em laboratório produtos típicos da estação e das… Portal SCDN - Porque a informação não para!",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\"",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" obras",
       "category": "geral",
       "image_url": "",
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-09T02:59:23.062372+00:00"
+      "collected_at": "2026-12-09T09:15:19.108000+00:00"
     },
     {
       "id": "7f295738b17cfe6cce5cb858ee864cf8837935fd6ce82e67ecc4d27d2c411fa0",
@@ -120,41 +128,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-09T02:59:23.062544+00:00"
-    },
-    {
-      "id": "88a4944591f00d3ba74e8e2f81a490e6489793ed1a8ca08780854157cbc88653",
-      "title": "São João das Duas Pontes renova certificação no Mapa do Turismo Brasileiro - Região Noroeste",
-      "source": "Região Noroeste",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWG9jQUxKNWNFNjI2blItZ05xN3N2cVNPbkZUeENtZWNaQjhTRWFSb2hmTkVvMG04eUl2dmdkUk90QlQ5SENLbWRrWnZOeUVvd3pLZzN5M2ltUlQxZVphSjVXckVBRE00eWIzRnRWS2czb081c2k0WlA2YTVaR0FKZzFIVWFrMTV5TVo2bHdubWlhSGVSdklhTTZLRUlKSDhnQUd6cw?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-08T14:20:00+00:00",
-      "published_raw": "Tue, 08 Dec 2026 14:20:00 GMT",
-      "snippet": "São João das Duas Pontes renova certificação no Mapa do Turismo Brasileiro Região Noroeste",
-      "term": "\"Ecovias Noroeste\" | \"Ecovias Noroeste\" obras",
-      "category": "geral",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-09T02:59:24.457871+00:00"
-    },
-    {
-      "id": "84cf275712d973b28a37c497958afd356b9e1276ca89d230eef0f9ee8988a901",
-      "title": "Sete escolas municipais de Jales recebem Prêmio Excelência Educacional do Governo de SP - Região Noroeste",
-      "source": "Região Noroeste",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTml0MW4zMUZyZmYybk1md01PSlc3NHBBNzR3emxnd2Q4eHZMeXRXNVJENUhsSHpFRzNzbnItaDlyOGpIaHNKLUpWM19ob2JjTnN2LXBkRzJDY3l2UXdxTkM2UUE3ak5EVWFKMnlzTUdWOTlySUZzZk9LY21YZlBERVhPdE5UVkliMThKcmFxdlhmeFIyYmJ0YWdYeEFIYVNNTFM1T01MTGxNZWRaeWVjcEtzTUs2UQ?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-08T14:17:00+00:00",
-      "published_raw": "Tue, 08 Dec 2026 14:17:00 GMT",
-      "snippet": "Sete escolas municipais de Jales recebem Prêmio Excelência Educacional do Governo de SP Região Noroeste",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" obras",
-      "category": "geral",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-09T02:59:23.063454+00:00"
+      "collected_at": "2026-12-09T09:15:19.107867+00:00"
     },
     {
       "id": "1cb469ca85a2d9bfdd50edb246d278dd1220cdbe9b1b9164cad5fc8cb17a3586",
@@ -171,58 +145,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-09T02:59:23.063104+00:00"
-    },
-    {
-      "id": "1113c245aabdda26cc91098abf4588dc8ed3d2af008fe6f5fa0ac87293851e91",
-      "title": "Chuva forte provoca desabamento de muro e faz represas transbordarem na região - Região Noroeste",
-      "source": "Região Noroeste",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQjRWdFdYSmVfSnNpUGhmOXp6eGNzdmh5TklBaG9xV3FYY3ZHZ3NEOG0ydUhpZUZxMXpVbF90aUpjbzBxbFlmeERUUlB6MllxXzdhSk9FQndWZC1McWs2N01vV1BMeDRyR1VSQ3c2bzRYUjF2aUY4dlFaem1lT1lSTkluVlY3LTB1aUIyVllHRzdBcWlwY0t6RUdQRTVCbll6THhJekhQbmxFdw?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-08T13:25:00+00:00",
-      "published_raw": "Tue, 08 Dec 2026 13:25:00 GMT",
-      "snippet": "Chuva forte provoca desabamento de muro e faz represas transbordarem na região Região Noroeste",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" interdição | \"Ecovias Noroeste\" obras",
-      "category": "geral",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-09T02:59:23.063612+00:00"
-    },
-    {
-      "id": "256536d6058768ef20318977b84b84cc30af573c31d06ddd1bb293564706ac94",
-      "title": "Aposentado de 87 anos pedala 4 km por semana para cuidar de cruz e jardim às margens de rodovia em Fernandópolis - Região Noroeste",
-      "source": "Região Noroeste",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNW5scHJXNVRvc3NHRE1SYVE3bzNaeDNrWTA3NTkwREVOWDhqVW13aS1xbHlRT0dYemEyalNDRFpQOG9INHRKTVlZWWU2V2FWSDlwVEJDOUZDT0JHQXAtMTE2MzdrY3VOQ29KM0U0Uy0tMVVKVWk3bW0tbXJUcGhsUzVqMUpWQ3ZDVWk4WVdjQnQ5RURnWkh6Znd3aU5jWDlqUVktUHZBOXBEZnduNDVYaHVBZ3VJYXJ3X2VYOU9oVGNUX2xxR25DV010VV9MQXNKb2VyN1FWZw?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-08T13:12:00+00:00",
-      "published_raw": "Tue, 08 Dec 2026 13:12:00 GMT",
-      "snippet": "Aposentado de 87 anos pedala 4 km por semana para cuidar de cruz e jardim às margens de rodovia em Fernandópolis Região Noroeste",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" obras",
-      "category": "geral",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-09T02:59:23.063784+00:00"
-    },
-    {
-      "id": "322d6aba1dfb23be90d0990f38788af3f0cc9fff280278d038ef6f93511ef2b7",
-      "title": "Prefeitura de Fernandópolis reúne lideranças religiosas nesta terça-feira para fortalecer ações voltadas à população em situação de rua - Região Noroeste",
-      "source": "Região Noroeste",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNTFFwT2wxZDAxVUhzVEQ5R1lxMVVTcW5FejRidnNmM1BWTTBheUxWdEs2QXY3cjJqMW9pSzFSNlJJczdVMjAyeWtfTzRseEJtOUFhYUlKeHd5QkNaRXVKOXVNa3ZfMkhxUW1RTWJDeFg0Yjh6ZlhfVHFab29iUWlQMHBNaHZCamYyVGw2YmhfZ1JJTFdxR1hERktZRWY4YkFkYXlLV3I4Uk1JcDRheTI3c2Jxa09NamZaM2hNc1g1Zmg1VnlSMjZmV1haMlktOExTazJ4VE9CTnRBdFFlN3M2U21wR0JlOXNZNUdPUVNWdVQwckNMMGc?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-08T13:10:00+00:00",
-      "published_raw": "Tue, 08 Dec 2026 13:10:00 GMT",
-      "snippet": "Prefeitura de Fernandópolis reúne lideranças religiosas nesta terça-feira para fortalecer ações voltadas à população em situação de rua Região Noroeste",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" obras",
-      "category": "geral",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-09T02:59:23.063287+00:00"
+      "collected_at": "2026-12-09T09:15:19.108347+00:00"
     },
     {
       "id": "2c9dab35e6ba0f16839978c97076a0818efb4f60b9bf3b2d6ec6bc594e4adbfc",
@@ -239,24 +162,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-09T02:59:23.062910+00:00"
-    },
-    {
-      "id": "a06a0f1d15e01bae3fce08d849d630c694aa13929fe3af09857580f04b1b9075",
-      "title": "Curtas - Valor Econômico",
-      "source": "Valor Econômico",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNE01T2FOWXloZ0I3MTZkZWNXNXBhNmdlSEtRVTRIaHdVTWNYdVFfTFVSRUVCc2pLY2FkUWd5TVVmc0RSMk9WVGdKWlRCUzdOenloT0RTdTkzZ240TE1YSm5Gd0RkMjdhdkhPblpseU1BMExTejJhMDhrUUFpSmE3a05ZVENqbVR4cTBzUNIBjAFBVV95cUxPNE01T2FOWXloZ0I3MTZkZWNXNXBhNmdlSEtRVTRIaHdVTWNYdVFfTFVSRUVCc2pLY2FkUWd5TVVmc0RSMk9WVGdKWlRCUzdOenloT0RTdTkzZ240TE1YSm5Gd0RkMjdhdkhPblpseU1BMExTejJhMDhrUUFpSmE3a05ZVENqbVR4cTBzUA?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-08T08:00:01+00:00",
-      "published_raw": "Tue, 08 Dec 2026 08:00:01 GMT",
-      "snippet": "Curtas Valor Econômico",
-      "term": "\"EcoRodovias\" \"Ecovias Noroeste\"",
-      "category": "geral",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22EcoRodovias%22%20%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-09T02:59:35.747514+00:00"
+      "collected_at": "2026-12-09T09:15:19.108183+00:00"
     }
   ]
 }
