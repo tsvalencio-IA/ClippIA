@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T09:15:35.074499+00:00",
+  "updated_at": "2026-12-09T15:59:53.752221+00:00",
   "period": "24h",
   "period_hours": 24,
   "total": 7,
@@ -46,6 +46,40 @@
   ],
   "items": [
     {
+      "id": "0e4ded7cb4fdce7e6f2a922d5689e81004f1a76ea13470d0f5e8c92a8042f2d4",
+      "title": "Polícia Civil, GCM e Fiscalização Municipal interditam ferro-velho clandestino - Portal SCDN - Porque a informação não para!",
+      "source": "Portal SCDN - Porque a informação não para!",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVWhyaTdHTlRxMDhSeUpWSnJQTWIya0ZRVzN5M0xVbEdubEhmemd3RnZiZWFGY2JJT2ZieXY0SnBSY3dFYmM2SzltOEN1WW5tSkVLVlduUXhhZ3ZKR3ZINWdpb1RRMzhoQ3BLUGI0V3BJX1VMM25uZkdwTzVYdGlzR05wSmVRNTFvWHZORm1YalNrNWJXdFdjUVNVZXM4cDBDNjVsMGNPQ09Gd1BiTk9BTUlaV2tGUEdxVnc?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-09T12:04:26+00:00",
+      "published_raw": "Wed, 09 Dec 2026 12:04:26 GMT",
+      "snippet": "Polícia Civil, GCM e Fiscalização Municipal interditam ferro-velho clandestino Portal SCDN - Porque a informação não para!",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" interdição | \"Ecovias Noroeste\" multa",
+      "category": "geral",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-09T15:59:35.931297+00:00"
+    },
+    {
+      "id": "64e04e06fa4000b791a22dd3222e2775398a69989cb4f0e9f8728fb68c7f2c37",
+      "title": "Caminhão tomba na Rodovia Washington Luís e motorista escapa com vida - Araraquara Agora",
+      "source": "Araraquara Agora",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcVR4R0ktcjRHTUMtLTlFVUROV3owVHdFN0pnUVBNY3JtV0NMRDRwM1huZVN4bXN6czZtVENpSmlQU2hoRERIa2ptY0ZCYmtYeE9qbGFmQndUc29IRzB1b2ZFemZ1VEZkaG5OdGFrVGlCc2ZMUzIwZWJzRGVTYWJsTkNCR3NiMi1iclhWMDFicG9oNkdJcWsxQWlrSkFxb1BwSEpFclJ3?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-09T10:17:00+00:00",
+      "published_raw": "Wed, 09 Dec 2026 10:17:00 GMT",
+      "snippet": "Caminhão tomba na Rodovia Washington Luís e motorista escapa com vida Araraquara Agora",
+      "term": "\"Ecovias Noroeste\" | \"SP-310\" \"Ecovias Noroeste\"",
+      "category": "geral",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-09T15:59:37.725456+00:00"
+    },
+    {
       "id": "682f0858c235aedf132fa7a4fe44c4e557dadcdfdb480e4513e7dbaf04f5cf21",
       "title": "Itirapina conquista 25º lugar estadual no Programa Município VerdeAzul - Portal SCDN - Porque a informação não para!",
       "source": "Portal SCDN - Porque a informação não para!",
@@ -60,7 +94,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-09T09:15:19.108267+00:00"
+      "collected_at": "2026-12-09T15:59:35.931342+00:00"
     },
     {
       "id": "d2fc0a0a8b354d6ab0322fff3c2ad8a7b088b0592693092c6bb2319bb9a586c9",
@@ -77,7 +111,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-09T09:15:19.107719+00:00"
+      "collected_at": "2026-12-09T15:59:35.931052+00:00"
     },
     {
       "id": "f967f8aa541d012f271eaafae1d0a4224f8890ccbf3d903253c82f0b874a71f3",
@@ -94,7 +128,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-09T09:15:19.108106+00:00"
+      "collected_at": "2026-12-09T15:59:35.931250+00:00"
     },
     {
       "id": "af92689b00e72a22827769b861fed0faa3058c5cfd4a86c345b1322e8ddbe7cd",
@@ -111,7 +145,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-09T09:15:19.108000+00:00"
+      "collected_at": "2026-12-09T15:59:35.931144+00:00"
     },
     {
       "id": "7f295738b17cfe6cce5cb858ee864cf8837935fd6ce82e67ecc4d27d2c411fa0",
@@ -128,41 +162,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-09T09:15:19.107867+00:00"
-    },
-    {
-      "id": "1cb469ca85a2d9bfdd50edb246d278dd1220cdbe9b1b9164cad5fc8cb17a3586",
-      "title": "Obras na Washington Luís seguem com bloqueios entre Cedral, Rio Preto e Mirassol - Portal da Cidade - Mirassol / SP",
-      "source": "Portal da Cidade - Mirassol / SP",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNelQxXzhaSUNJX1JqUmdhdHNxVlN4MzZYQ0M4elljR192bEtZcmV3YnZaNldmeU05NkVnZTFfWU9uUWFPc2d6ektzSTJwZXoxVFZIMnFtbWdDREdnXzktMTdfYUd0RHZoYjZHdW9kc2VNM1hzU1k4R0Y2NmVRQTA1VlVVQlVnVnJZZ053THRkM3dtR3JqOEo5ckFzUmVreDBBVEZweDhYblREVFRGVEpuT25jbzE3UU4yVTZHRzV2ZjJ4YnViaFl4blRIUk1EdkFHTmc?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-08T14:15:00+00:00",
-      "published_raw": "Tue, 08 Dec 2026 14:15:00 GMT",
-      "snippet": "Obras na Washington Luís seguem com bloqueios entre Cedral, Rio Preto e Mirassol Portal da Cidade - Mirassol / SP",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" trânsito",
-      "category": "obras/interdição",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-09T09:15:19.108347+00:00"
-    },
-    {
-      "id": "2c9dab35e6ba0f16839978c97076a0818efb4f60b9bf3b2d6ec6bc594e4adbfc",
-      "title": "Ecovias Noroeste Paulista divulga cronograma de obras e interdições nas rodovias da região - Região Noroeste",
-      "source": "Região Noroeste",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOM1lwdUdvSVE1aEVESUN5Ry1ZVVRLNzBpbUpRNHR0OTFfM1FvUFZlaHBtTE1OX2lsdlZPNEhQZGZGT0Rwbnc2WDNWcmJfRzBsMmRZWGIyMmpoT1dEWFpwcXRoTDg3MDVCMlQ3Y2hicGZPQUlVTHVqSC1qRUo5emFXMHd0OV9YdFNFZlA4QWhYVlVqLWlpNUUxM1dTMDVtZXlTcnFrcFhYQWJ2X3lXZ3dtclZJV1pYdC1CRGc?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-08T12:24:00+00:00",
-      "published_raw": "Tue, 08 Dec 2026 12:24:00 GMT",
-      "snippet": "Ecovias Noroeste Paulista divulga cronograma de obras e interdições nas rodovias da região Região Noroeste",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" interdição | \"Ecovias Noroeste\" obras | \"SP-310\" \"Ecovias Noroeste\" | \"SP-323\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\"",
-      "category": "obras/interdição",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-09T09:15:19.108183+00:00"
+      "collected_at": "2026-12-09T15:59:35.931193+00:00"
     }
   ]
 }
