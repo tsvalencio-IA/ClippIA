@@ -1,24 +1,11 @@
 {
-  "updated_at": "2026-12-10T07:13:13.816787+00:00",
+  "updated_at": "2026-12-10T17:37:52.218677+00:00",
   "period": "24h",
   "period_hours": 24,
-  "total": 8,
+  "total": 5,
   "total_images": 0,
-  "new_items": 8,
-  "errors": [
-    {
-      "termo": "\"Ecovias Noroeste\"",
-      "erro": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "termo": "\"pedágio sem cancela\" \"Ecovias Noroeste\"",
-      "erro": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "termo": "\"Ecovias Noroeste\" obras",
-      "erro": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "new_items": 5,
+  "errors": [],
   "terms": [
     "\"Ecovias Noroeste Paulista\"",
     "\"EcoNoroeste\"",
@@ -59,6 +46,23 @@
   ],
   "items": [
     {
+      "id": "4b03d540f31833481a2442951834eb11eb7a6480c19704e7442a83021546b3d8",
+      "title": "Caravana iluminada da Coca-Cola percorre as ruas de Ibaté nesta segunda-feira (14) - Portal SCDN - Porque a informação não para!",
+      "source": "Portal SCDN - Porque a informação não para!",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNODNSSVF1bVFYeG42ZUZtdmRCMDJwM1RhWEd2UzNrUGhvcUt5V0pIbGZncUtjc0x1ajlhcDdUWl8zZEtKbU9FWjVJTlNwZW1Mdk15V0R3LUVoUm1EZWRuMWt0SEg2elRrSW9KUWNtZTNldUgxTnM5OWtVbldFTHJVaUE2cVFlQk80VjZpSkhzT0FjbDZIZ3Y2blhmX0tTNmJnbGFaM0I0WE5SYjFsekRXZjI4V2tRQWdDSTBsQQ?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-10T11:31:08+00:00",
+      "published_raw": "Thu, 10 Dec 2026 11:31:08 GMT",
+      "snippet": "Caravana iluminada da Coca-Cola percorre as ruas de Ibaté nesta segunda-feira (14) Portal SCDN - Porque a informação não para!",
+      "term": "\"Ecovias Noroeste\"",
+      "category": "geral",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-10T17:37:36.829104+00:00"
+    },
+    {
       "id": "f7987b4dae05bf0e3f52059245f11c8a347cb9b1171847a898918d41ac0d8546",
       "title": "\"Papai Noel Existe\", da Ecovias Noroeste Paulista, presenteia crianças em São José do Rio Preto (SP) - Grupo Portal de Notícias",
       "source": "Grupo Portal de Notícias",
@@ -67,13 +71,13 @@
       "published": "2026-12-10T02:21:59+00:00",
       "published_raw": "Thu, 10 Dec 2026 02:21:59 GMT",
       "snippet": "\"Papai Noel Existe\", da Ecovias Noroeste Paulista, presenteia crianças em São José do Rio Preto (SP) Grupo Portal de Notícias",
-      "term": "\"EcoRodovias\" \"Ecovias Noroeste\" | \"Ecovias Noroeste Paulista\" | \"SP-310\" \"Ecovias Noroeste\" | \"SP-323\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\"",
+      "term": "\"EcoRodovias\" \"Ecovias Noroeste\" | \"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"SP-310\" \"Ecovias Noroeste\" | \"SP-323\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\"",
       "category": "geral",
       "image_url": "",
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-10T07:12:58.446008+00:00"
+      "collected_at": "2026-12-10T17:37:35.148754+00:00"
     },
     {
       "id": "ce1db9cabbc2a479859a716ae974fb2f18d56fc8a0aa809dcce40601bafa09ea",
@@ -84,13 +88,13 @@
       "published": "2026-12-10T02:18:47+00:00",
       "published_raw": "Thu, 10 Dec 2026 02:18:47 GMT",
       "snippet": "BrasilCenter anuncia mais de 670 vagas em todo o Brasil Grupo Portal de Notícias",
-      "term": "\"Ecovias Noroeste Paulista\"",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\"",
       "category": "geral",
       "image_url": "",
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-10T07:12:58.446137+00:00"
+      "collected_at": "2026-12-10T17:37:35.148945+00:00"
     },
     {
       "id": "546a4e01ffcafd5ac51bc942d8f10ab2cd25d92c3880f872a0738a2464007aea",
@@ -101,98 +105,30 @@
       "published": "2026-12-09T20:01:00+00:00",
       "published_raw": "Wed, 09 Dec 2026 20:01:00 GMT",
       "snippet": "Acidente na SP-310 mobiliza equipes e provoca interdição temporária na rodovia Portal da Cidade - Mirassol / SP",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" interdição | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\"",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" interdição | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\"",
       "category": "acidente/risco",
       "image_url": "",
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-10T07:12:58.446286+00:00"
-    },
-    {
-      "id": "ec56d8eb916a59e9c6adf1ec6e148760e12cf0b735f27b34730c8177e78a7471",
-      "title": "Engavetamento entre três caminhões e dois carros deixa três feridos e interdita a Washington Luís - Portal SCDN - Porque a informação não para!",
-      "source": "Portal SCDN - Porque a informação não para!",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU2RFOUtCdW02YWs3VDBZX0tNRTR0MkxnTW9RemhvWnFGVl9paVlTWWRyY3ZYa09YcmVPNlhBZnF4V3ZwcDJKMjN3OWNnNUJBWWZHNUt1aHdCdVZKVTVPMnFiZnc3bzRfdndpNlIzS1Y2ZVZxb3pBUER5SzJibVVyT1FhTDdxMjczb3JibzJwUTJXanBOZzc3azBuT3ZKSkZfY2Q5WE11eUpPNUJy?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-09T17:17:38+00:00",
-      "published_raw": "Wed, 09 Dec 2026 17:17:38 GMT",
-      "snippet": "Engavetamento entre três caminhões e dois carros deixa três feridos e interdita a Washington Luís Portal SCDN - Porque a informação não para!",
-      "term": "\"Ecovias Noroeste Paulista\" | \"SP-310\" \"Ecovias Noroeste\"",
-      "category": "acidente/risco",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-10T07:12:58.446087+00:00"
+      "collected_at": "2026-12-10T17:37:35.148891+00:00"
     },
     {
       "id": "5385ff7d422285863d3e463daa93e302497f9a8cce1ba170bee64b141851ae03",
       "title": "Recapeamento volta a provocar congestionamento na Washington Luís entre Cedral e Rio Preto - Gazeta do Interior",
       "source": "Gazeta do Interior",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOb28yT2VBZnRxVGpKaUp5ak9zYmI0eWt5LXl0QXp4QUhfSklwZG95d0NSZ1JlcE5nVmtOc2ZYMWt0bTVqdFcxdjEtOGJSZHJyV1dIb2NPRDBleFpkTEljNWxIQmZYTWJxZU91bFY3SGRfbWF3eUtmMXJZdkZEbzN5dGlOV1J6SlVBSDhaTi1NZDQ5MjRwWmkyZFAtbUR3Q25IWHk0OGxpQ2pleDdtQlppbF95dHR0TlFCUzBxZkxlZXZvQ1JnUkow?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUhsdm03ck1maFpVV3hOWmZITjAtUDd1QkktTUFDQnVhYy1kcmdBMTlHWjRMcjlkbUpJNUttYmUtSHE3dGI1MzdYUllKZ3VzLUtNVEQ1OVViUEY0U0JNOXUwQjliNjZUNmZIaVlVUndvRG04UlNmbmtjS25LWGtXeGdpV19ic3VVVkhvT3ZRV0U4alY1WGdueGRXMEdFTk91VGJTU2JkeDZEWnN6ckR4eFdwOVRhOFVRWTBmcld3WjRxaDE5Z0hqNTRnZzNPNlXSAc8BQVVfeXFMTzFIbHZtN3JNZmhaVVd4TlpmSE4wLVA3dUJJLU1BQ0J1YWMtZHJnQTE5R1o0THI5ZG1KSTVLbWJlLUhxN3RiNTM3WFJZSmd1cy1LTVRENTlVYlBGNFNCTTl1MEI5YjY2VDZmSGlZVVJ3b0RtOFJTZm5rY0tuS1hrV3hnaVdfYnN1VVZIb092UVdFOGpWNVhnbnhkVzBHRU5PdVRiU1NiZHg2RFpzenJEeHhXcDlUYThVUVkwZnJXd1o0cWgxOWdIajU0Z2czTzZV?oc=5",
       "resolved_link": "",
-      "published": "2026-12-09T16:23:53+00:00",
-      "published_raw": "Wed, 09 Dec 2026 16:23:53 GMT",
+      "published": "2026-12-09T18:42:56+00:00",
+      "published_raw": "Wed, 09 Dec 2026 18:42:56 GMT",
       "snippet": "Recapeamento volta a provocar congestionamento na Washington Luís entre Cedral e Rio Preto Gazeta do Interior",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\"",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"SP-310\" \"Ecovias Noroeste\"",
       "category": "geral",
       "image_url": "",
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-10T07:12:58.446240+00:00"
-    },
-    {
-      "id": "0e4ded7cb4fdce7e6f2a922d5689e81004f1a76ea13470d0f5e8c92a8042f2d4",
-      "title": "Polícia Civil, GCM e Fiscalização Municipal interditam ferro-velho clandestino - Portal SCDN - Porque a informação não para!",
-      "source": "Portal SCDN - Porque a informação não para!",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVWhyaTdHTlRxMDhSeUpWSnJQTWIya0ZRVzN5M0xVbEdubEhmemd3RnZiZWFGY2JJT2ZieXY0SnBSY3dFYmM2SzltOEN1WW5tSkVLVlduUXhhZ3ZKR3ZINWdpb1RRMzhoQ3BLUGI0V3BJX1VMM25uZkdwTzVYdGlzR05wSmVRNTFvWHZORm1YalNrNWJXdFdjUVNVZXM4cDBDNjVsMGNPQ09Gd1BiTk9BTUlaV2tGUEdxVnc?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-09T12:04:26+00:00",
-      "published_raw": "Wed, 09 Dec 2026 12:04:26 GMT",
-      "snippet": "Polícia Civil, GCM e Fiscalização Municipal interditam ferro-velho clandestino Portal SCDN - Porque a informação não para!",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" interdição | \"Ecovias Noroeste\" multa",
-      "category": "geral",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-10T07:12:58.446192+00:00"
-    },
-    {
-      "id": "64e04e06fa4000b791a22dd3222e2775398a69989cb4f0e9f8728fb68c7f2c37",
-      "title": "Caminhão tomba na Rodovia Washington Luís e motorista escapa com vida - Araraquara Agora",
-      "source": "Araraquara Agora",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcVR4R0ktcjRHTUMtLTlFVUROV3owVHdFN0pnUVBNY3JtV0NMRDRwM1huZVN4bXN6czZtVENpSmlQU2hoRERIa2ptY0ZCYmtYeE9qbGFmQndUc29IRzB1b2ZFemZ1VEZkaG5OdGFrVGlCc2ZMUzIwZWJzRGVTYWJsTkNCR3NiMi1iclhWMDFicG9oNkdJcWsxQWlrSkFxb1BwSEpFclJ3?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-09T10:17:00+00:00",
-      "published_raw": "Wed, 09 Dec 2026 10:17:00 GMT",
-      "snippet": "Caminhão tomba na Rodovia Washington Luís e motorista escapa com vida Araraquara Agora",
-      "term": "\"SP-310\" \"Ecovias Noroeste\"",
-      "category": "geral",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22SP-310%22%20%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-10T07:13:11.300369+00:00"
-    },
-    {
-      "id": "6582e480ad44116eaa49085bfd17153251659bfcf391cb9071c7d4191d770596",
-      "title": "Carreta tomba após motorista tentar desviar de animais na Washington Luís e espalha carga de soja - São - São Carlos em Rede",
-      "source": "São Carlos em Rede",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSmQxV3g5S2RjRXBwcE9yME4xQk9jWE9YLXJUcGlmUzNlQkdJcW1IVERYb1lUbDNaUUYyYjN1TFBvckhhZHo0UER1UDhwZTljYkpfa0FHcXBNaHFNam1vRTJ4X1BhSWtzcTQyVTZ6S19DN3dBb2M0Zzk1Z282RHB4dDVDUHRySEl5cG1BblRHN0wzaTI3Ty14VXFfLUFBRnVzbkFtbHhhWjdhNVg4c2gtSU1GRzNyS2xZUDMzd0dyUHVPeWc1Qm4zMtIBzgFBVV95cUxNdmtkdXYxU2F1cjN5dGVYbWNzUEd2ZzNRSk9Hc0puLXhucV8zc19UT2dkNW9xVmRMV3lOM05ZR2tJTmptOWxFY2N0TEJ0azQxVzA4QlBrbGdvR0E5Rk55OEJQY1Y3SWtrZEtqUTZhZ2NzRmVoSWg1WHA1QXNzQUxWYUEwMWRYNXNaSWhzVFdiUWRwWExVQTg4VTJkeWJuS25CZW1Zd0JOWWFkQjQ0bF9xc0lpY2laSXlZTEx0WU4wX1Atd1V6VWlXMEZlQnNfdw?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-09T09:46:37+00:00",
-      "published_raw": "Wed, 09 Dec 2026 09:46:37 GMT",
-      "snippet": "Carreta tomba após motorista tentar desviar de animais na Washington Luís e espalha carga de soja - São São Carlos em Rede",
-      "term": "\"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" interdição | \"SP-310\" \"Ecovias Noroeste\"",
-      "category": "obras/interdição",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20interdi%C3%A7%C3%A3o%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-10T07:13:08.481133+00:00"
+      "collected_at": "2026-12-10T17:37:35.148830+00:00"
     }
   ]
 }
