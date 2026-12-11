@@ -1,11 +1,20 @@
 {
-  "updated_at": "2026-12-10T17:37:52.218677+00:00",
+  "updated_at": "2026-12-11T02:08:15.965776+00:00",
   "period": "24h",
   "period_hours": 24,
-  "total": 5,
+  "total": 6,
   "total_images": 0,
-  "new_items": 5,
-  "errors": [],
+  "new_items": 6,
+  "errors": [
+    {
+      "termo": "\"Ecovias Noroeste\" DUF",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"Ecovias Noroeste\" obras",
+      "erro": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "terms": [
     "\"Ecovias Noroeste Paulista\"",
     "\"EcoNoroeste\"",
@@ -46,6 +55,57 @@
   ],
   "items": [
     {
+      "id": "76f2880447fe2058f921a95e8fdde5280a82cd2d24adc3493171041854156e93",
+      "title": "Engavetamento com 5 veículos registra ferido e provoca congestionamento na Washington Luís em São Carlos - - São Carlos em Rede",
+      "source": "São Carlos em Rede",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hRE5GSktHUjRqTjNzVmxqZ3dlOXNfamZDcDRrXzZsXzJOVU12U1h1Rm15SGhqZm9GV1Fja0lmN0t2ZG41UUlwSE03b3daTzRCcGw2MDBYN21uNjQ4dkJnZVdFSXhxbS1kSzdHQ2kxZDR1bkZpQUk2elNEU19aTGvSAYQBQVVfeXFMTUlURDZxUWtFa0dQMnY4SW05TXNoV1NwQmVuMDZmS0dGMUk3SVF3Vl9RTndRMWktNVRxZVdHVEc4SDZ6cWJYbkNpTzJjMW9hbXNlMEx0UER5V2VwS2VoN3hQUUpFR0lXcEtmaTVUNUNhR2Ntc1dCRDlwdjhzekU4aG56U3dW?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-10T22:50:45+00:00",
+      "published_raw": "Thu, 10 Dec 2026 22:50:45 GMT",
+      "snippet": "Engavetamento com 5 veículos registra ferido e provoca congestionamento na Washington Luís em São Carlos - São Carlos em Rede",
+      "term": "\"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"SP-310\" \"Ecovias Noroeste\"",
+      "category": "acidente/risco",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-11T02:08:01.801437+00:00"
+    },
+    {
+      "id": "7516dd171248c31660456b8b4c4367d88a4d2ff41eae38fe40c3fbaff225b6e5",
+      "title": "Adriano Marçal é reeleito presidente do CONCEN para o biênio 2027-2028 - Portal SCDN - Porque a informação não para!",
+      "source": "Portal SCDN - Porque a informação não para!",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONFQ0WEVWN3RSSDRNYXFVS3J5aUhJUHRILWRSNUlFWmc2VjAwaXhoV2dHY0NkTlBDbGdWY3ZQUm5zbURwY0c0S1BPR1hHU29ENkp0aENqRWRWYm1Hd1dyWEsyd2tULXh6RzZRSm8xdU1iaExWR1Nkb0EwSTMzbG5xakxZeXJhRktQRGJlWmxxNVRRZnVfX29jMA?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-10T18:09:47+00:00",
+      "published_raw": "Thu, 10 Dec 2026 18:09:47 GMT",
+      "snippet": "Adriano Marçal é reeleito presidente do CONCEN para o biênio 2027-2028 Portal SCDN - Porque a informação não para!",
+      "term": "\"Ecovias Noroeste\"",
+      "category": "geral",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-11T02:08:01.801048+00:00"
+    },
+    {
+      "id": "435520eae0cdecc8ffbd7d6f1ebc5353e2930978f922bf1ce0d7ef65e793d814",
+      "title": "Ibaté tem ações de inclusão durante todo o Encantos do Natal 2026 - Portal SCDN - Porque a informação não para!",
+      "source": "Portal SCDN - Porque a informação não para!",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeDJsQ2V3d0pQZG96OFFQdUJWQTcxT241YXhYaWZVYXNqTlluVThHTDNodGZOamFTeHduYktHYXktYXBaT1k4RkRMT21Dc1hTbnBDOU1wN3Z6M0pzTHpPTTNxdkdSZ0RHNkJPOGJFRG00VHFvMzd4Ym50VW5TZ25Gc3NucHFjNTROSDR5TTBXVHJlbnNpaVY5RE50aXUwWEg1dFVRMXVYcEp5YWc?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-10T18:05:31+00:00",
+      "published_raw": "Thu, 10 Dec 2026 18:05:31 GMT",
+      "snippet": "Ibaté tem ações de inclusão durante todo o Encantos do Natal 2026 Portal SCDN - Porque a informação não para!",
+      "term": "\"Ecovias Noroeste\"",
+      "category": "geral",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-11T02:08:01.801139+00:00"
+    },
+    {
       "id": "4b03d540f31833481a2442951834eb11eb7a6480c19704e7442a83021546b3d8",
       "title": "Caravana iluminada da Coca-Cola percorre as ruas de Ibaté nesta segunda-feira (14) - Portal SCDN - Porque a informação não para!",
       "source": "Portal SCDN - Porque a informação não para!",
@@ -60,7 +120,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-10T17:37:36.829104+00:00"
+      "collected_at": "2026-12-11T02:08:01.801264+00:00"
     },
     {
       "id": "f7987b4dae05bf0e3f52059245f11c8a347cb9b1171847a898918d41ac0d8546",
@@ -77,7 +137,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-10T17:37:35.148754+00:00"
+      "collected_at": "2026-12-11T02:08:00.205102+00:00"
     },
     {
       "id": "ce1db9cabbc2a479859a716ae974fb2f18d56fc8a0aa809dcce40601bafa09ea",
@@ -94,41 +154,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-10T17:37:35.148945+00:00"
-    },
-    {
-      "id": "546a4e01ffcafd5ac51bc942d8f10ab2cd25d92c3880f872a0738a2464007aea",
-      "title": "Acidente na SP-310 mobiliza equipes e provoca interdição temporária na rodovia - Portal da Cidade - Mirassol / SP",
-      "source": "Portal da Cidade - Mirassol / SP",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPS2luaXJpS2pZYXJyWnVFY2FxeFRGQjZBRThQV3R2cHk0Y1Q4a2FfZTRSRW5aVHBBWU9fTEFCV1ZscmZZa3llal9fWXJHMS1SMGNqeVZlMjdDQlF6SW12ekpadk4xVWtMOTI1cEpqVFg0bWx4cGNHV2lXYU5WZEJkR0xHM0F1ZE0xbG1GVmpHTnJxWmIyVnJtck9ZTXc3R2FwQVpyZ2dfdmd1UHNJU19uWE9JbktpOHZpRmtLTVI4eFVfQVVRVXVLTE5ldFRsYVFKSHZqNWFGaW9lclBMUWRkTVlHVHlDV2FCLVhUMHBuc0g?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-09T20:01:00+00:00",
-      "published_raw": "Wed, 09 Dec 2026 20:01:00 GMT",
-      "snippet": "Acidente na SP-310 mobiliza equipes e provoca interdição temporária na rodovia Portal da Cidade - Mirassol / SP",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" interdição | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\"",
-      "category": "acidente/risco",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-10T17:37:35.148891+00:00"
-    },
-    {
-      "id": "5385ff7d422285863d3e463daa93e302497f9a8cce1ba170bee64b141851ae03",
-      "title": "Recapeamento volta a provocar congestionamento na Washington Luís entre Cedral e Rio Preto - Gazeta do Interior",
-      "source": "Gazeta do Interior",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUhsdm03ck1maFpVV3hOWmZITjAtUDd1QkktTUFDQnVhYy1kcmdBMTlHWjRMcjlkbUpJNUttYmUtSHE3dGI1MzdYUllKZ3VzLUtNVEQ1OVViUEY0U0JNOXUwQjliNjZUNmZIaVlVUndvRG04UlNmbmtjS25LWGtXeGdpV19ic3VVVkhvT3ZRV0U4alY1WGdueGRXMEdFTk91VGJTU2JkeDZEWnN6ckR4eFdwOVRhOFVRWTBmcld3WjRxaDE5Z0hqNTRnZzNPNlXSAc8BQVVfeXFMTzFIbHZtN3JNZmhaVVd4TlpmSE4wLVA3dUJJLU1BQ0J1YWMtZHJnQTE5R1o0THI5ZG1KSTVLbWJlLUhxN3RiNTM3WFJZSmd1cy1LTVRENTlVYlBGNFNCTTl1MEI5YjY2VDZmSGlZVVJ3b0RtOFJTZm5rY0tuS1hrV3hnaVdfYnN1VVZIb092UVdFOGpWNVhnbnhkVzBHRU5PdVRiU1NiZHg2RFpzenJEeHhXcDlUYThVUVkwZnJXd1o0cWgxOWdIajU0Z2czTzZV?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-09T18:42:56+00:00",
-      "published_raw": "Wed, 09 Dec 2026 18:42:56 GMT",
-      "snippet": "Recapeamento volta a provocar congestionamento na Washington Luís entre Cedral e Rio Preto Gazeta do Interior",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"SP-310\" \"Ecovias Noroeste\"",
-      "category": "geral",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-10T17:37:35.148830+00:00"
+      "collected_at": "2026-12-11T02:08:00.205231+00:00"
     }
   ]
 }
