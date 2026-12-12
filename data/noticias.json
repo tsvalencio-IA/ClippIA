@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-11T18:49:17.401609+00:00",
+  "updated_at": "2026-12-12T02:04:30.955269+00:00",
   "period": "24h",
   "period_hours": 24,
-  "total": 2,
+  "total": 0,
   "total_images": 0,
-  "new_items": 2,
+  "new_items": 0,
   "errors": [],
   "terms": [
     "\"Ecovias Noroeste Paulista\"",
@@ -44,40 +44,5 @@
     "Imagens dependem de metadados disponíveis nas fontes.",
     "Revisão humana obrigatória antes de publicar."
   ],
-  "items": [
-    {
-      "id": "c634b2cd39c2774815f3217c884186b99daebb45ef181f1a4b7f14583a7f11e2",
-      "title": "Engavetamento com cinco veículos deixa uma pessoa ferida na Washington Luís, em São Carlos - Portal Morada",
-      "source": "Portal Morada",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOE5YYmdtTXhWa1FXbEdKU042TWlJSERGbndBb2xXcGJDSzlqTFUybzZUMU9ja0E0cEZ2RFp1UGo3VExiekF3b1RwOXljT0Z6THJsdTdjTjVKZ2xxMlUwRV8zNUl3RXZuSDJONlBfTjNHLV9GemlNSmlrNEYzd0hnZ0JPQVgzazJVNE9fNUtaYXRaZnNwd0lONHVabTR6d3J6WXN2N2tLSm5SbmdIRWpKMVJNZnRFNHc3a1E?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-11T01:04:16+00:00",
-      "published_raw": "Fri, 11 Dec 2026 01:04:16 GMT",
-      "snippet": "Engavetamento com cinco veículos deixa uma pessoa ferida na Washington Luís, em São Carlos Portal Morada",
-      "term": "\"Ecovias Noroeste\"",
-      "category": "geral",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-11T18:49:02.073899+00:00"
-    },
-    {
-      "id": "76f2880447fe2058f921a95e8fdde5280a82cd2d24adc3493171041854156e93",
-      "title": "Engavetamento com 5 veículos registra ferido e provoca congestionamento na Washington Luís em São Carlos - - São Carlos em Rede",
-      "source": "São Carlos em Rede",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hRE5GSktHUjRqTjNzVmxqZ3dlOXNfamZDcDRrXzZsXzJOVU12U1h1Rm15SGhqZm9GV1Fja0lmN0t2ZG41UUlwSE03b3daTzRCcGw2MDBYN21uNjQ4dkJnZVdFSXhxbS1kSzdHQ2kxZDR1bkZpQUk2elNEU19aTGvSAYQBQVVfeXFMTUlURDZxUWtFa0dQMnY4SW05TXNoV1NwQmVuMDZmS0dGMUk3SVF3Vl9RTndRMWktNVRxZVdHVEc4SDZ6cWJYbkNpTzJjMW9hbXNlMEx0UER5V2VwS2VoN3hQUUpFR0lXcEtmaTVUNUNhR2Ntc1dCRDlwdjhzekU4aG56U3dW?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-10T22:50:45+00:00",
-      "published_raw": "Thu, 10 Dec 2026 22:50:45 GMT",
-      "snippet": "Engavetamento com 5 veículos registra ferido e provoca congestionamento na Washington Luís em São Carlos - São Carlos em Rede",
-      "term": "\"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"SP-310\" \"Ecovias Noroeste\"",
-      "category": "acidente/risco",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-11T18:49:02.073961+00:00"
-    }
-  ]
+  "items": []
 }
