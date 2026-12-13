@@ -1,20 +1,11 @@
 {
-  "updated_at": "2026-12-13T07:16:11.334595+00:00",
+  "updated_at": "2026-12-13T20:33:06.524714+00:00",
   "period": "24h",
   "period_hours": 24,
-  "total": 0,
+  "total": 3,
   "total_images": 0,
-  "new_items": 0,
-  "errors": [
-    {
-      "termo": "\"Ecovias Noroeste\" tarifa",
-      "erro": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "termo": "\"SP-351\" \"Ecovias Noroeste\"",
-      "erro": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "new_items": 3,
+  "errors": [],
   "terms": [
     "\"Ecovias Noroeste Paulista\"",
     "\"EcoNoroeste\"",
@@ -53,5 +44,57 @@
     "Imagens dependem de metadados disponíveis nas fontes.",
     "Revisão humana obrigatória antes de publicar."
   ],
-  "items": []
+  "items": [
+    {
+      "id": "1e0f338e3dd6142d0e0d16d9e385467a0375127d9b915590fe236cba2d24221b",
+      "title": "Homem tenta atravessar rodovia, é atingido por BMW e morre em Rio Preto - RP10",
+      "source": "RP10",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN0FkcFI5dWU5RXVraXRpcEpsUWsxZW11Y012dUVVbmxFdi1sS3RUZkx2aUwtY2Q4RHI3VDcyLXpDcGRwQk5IWWc3T3loc2lNMVlkM0xhNVBsQUo2Q1VqczI4Rk05MUdVdDRzZkduUWNyMk1OSjJwbzlEWEJEWTFaaE9kdm9Xd0tCcFQxYk51NDlvbEs0R3VxQ1Roa2FJRGJKYlYxVTZ3?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-13T16:58:24+00:00",
+      "published_raw": "Sun, 13 Dec 2026 16:58:24 GMT",
+      "snippet": "Homem tenta atravessar rodovia, é atingido por BMW e morre em Rio Preto RP10",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"SP-310\" \"Ecovias Noroeste\"",
+      "category": "acidente/risco",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-13T20:32:50.930224+00:00"
+    },
+    {
+      "id": "468b2251fe83bb4c7c510ef9ee38fc76eb03a873706a6dd62842b188d076ad59",
+      "title": "Homem morre atropelado ao tentar atravessar a Rodovia Washington Luís em Rio Preto - Região Noroeste",
+      "source": "Região Noroeste",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY3dvM1ZDTUVKRzFWTE9TbEo3bk1pbm1zYU1jSzBqcWVaZGNleEJmRGktUFloZFlhajQ3X01CVnZkNnlRMWFCRXZqRDFxVGhCaVRVSGpDZGtvemZNMlU0RG9ONHlldGJMWkx1TGozX3BENnJla3pJNHlBTnM1S21GOW1pN2N2VXREaWk1WTVTanJKV1ZKdVdBYVNpdDJaSGlqQU5TWk5aYVhTT0s0cGtr?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-13T13:44:00+00:00",
+      "published_raw": "Sun, 13 Dec 2026 13:44:00 GMT",
+      "snippet": "Homem morre atropelado ao tentar atravessar a Rodovia Washington Luís em Rio Preto Região Noroeste",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"SP-310\" \"Ecovias Noroeste\"",
+      "category": "acidente/risco",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-13T20:32:50.930160+00:00"
+    },
+    {
+      "id": "6e91e03dd5c5e0a1ffbd0edbd741477f0cb33c4670743413e4f060d1c289d868",
+      "title": "Atropelamento por BMW deixa um pedestre morto na rodovia Washington Luís em São José do Rio Preto - Mobilidade Sampa",
+      "source": "Mobilidade Sampa",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM3hkWFpMZUM1UlpnZ1JudFhTVm9oMTJBSm9lZl90Tko3VTd5RFExSkJGQm1FMmV1d3d3YUI2aVpheHlFMU9pd0o2OUJhTDlyYy1UWFVlaVpCMUdfZEVjc3VKQ2phOVNpQURVSVhidEcwWEFCb3E5N2dZeGpfeWhLQ1hGZ0N1SjNEWVFyZ055S0IxeWYzUmpiNWNfSWs5dWVKVnpPNmt3?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-13T09:26:04+00:00",
+      "published_raw": "Sun, 13 Dec 2026 09:26:04 GMT",
+      "snippet": "Atropelamento por BMW deixa um pedestre morto na rodovia Washington Luís em São José do Rio Preto Mobilidade Sampa",
+      "term": "\"Ecovias Noroeste\" | \"Ecovias Noroeste\" ARTESP | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" interdição | \"SP-310\" \"Ecovias Noroeste\"",
+      "category": "geral",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-13T20:32:52.486400+00:00"
+    }
+  ]
 }
