@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-14T18:23:41.172967+00:00",
+  "updated_at": "2026-12-15T09:03:58.528281+00:00",
   "period": "24h",
   "period_hours": 24,
-  "total": 14,
+  "total": 15,
   "total_images": 0,
-  "new_items": 14,
+  "new_items": 15,
   "errors": [],
   "terms": [
     "\"Ecovias Noroeste Paulista\"",
@@ -46,6 +46,74 @@
   ],
   "items": [
     {
+      "id": "12e0faeee362bf3907364f7eb72f34690117d6ee65e121022230be3a815208f1",
+      "title": "Dutra e Rio-Santos terão operação pare e siga para tapar buracos - Estradas",
+      "source": "Estradas",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeE9CRHNoaFRPRGJCLVlBa3JQdEl3M2tpcV9XRzRRZHZYZEVwekxsU3B2VmduT0hvMDBlNEhyR0dUaDBPSjhyejQ4U2Y0N25QRHF6Ti1nR2RscFpYVUdFVzB5RWRzcVp5Z3RSQzlrckRkT1FXZG5YcE5nYmh1dmFrMWhuUGtaSWJlS01fT1ZaT1Zkbk0?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-15T03:02:00+00:00",
+      "published_raw": "Tue, 15 Dec 2026 03:02:00 GMT",
+      "snippet": "Dutra e Rio-Santos terão operação pare e siga para tapar buracos Estradas",
+      "term": "\"Ecovias Noroeste\" reclamação | \"Ecovias Noroeste\" trânsito",
+      "category": "geral",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20reclama%C3%A7%C3%A3o%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-15T09:03:50.847566+00:00"
+    },
+    {
+      "id": "b7b9a05f8c52c46c3c1586902869d3596a1a799fdbf7251bbd451bb124cc0921",
+      "title": "Ecovias fecha alças no km 235 da Washington Luís às 20h em São Carlos - Região em Destake",
+      "source": "Região em Destake",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRG1XMzl3TExlbVAzU0pDNzBFa292OVFHSnBwYnphWlh1Y2p2dTdMdTlMYUIzM21wQkw4Sm1OYlNWbmI3dkNrUndGX0tRWDVlaVVwN1ZlZFR0OEV2Ykx5YXNkLXVmdEdGbmFlQWRCbHJrVmhqZ1B3MkpURkJ3Zms5amtOSzY5eVRfLTUzeWpPU1pDNlcxNXFDQ3Nn?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-14T20:17:37+00:00",
+      "published_raw": "Mon, 14 Dec 2026 20:17:37 GMT",
+      "snippet": "Ecovias fecha alças no km 235 da Washington Luís às 20h em São Carlos Região em Destake",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" interdição | \"SP-310\" \"Ecovias Noroeste\"",
+      "category": "geral",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-15T09:03:41.970026+00:00"
+    },
+    {
+      "id": "5a2e4554c6d8d1acb6f295566d161e4580bc92e8b5275c19e5de03fc72bd1eee",
+      "title": "Atenção, motoristas: Washington Luís terá acessos interditados nesta noite em São Carlos - São Carlos em Rede - São Carlos em Rede",
+      "source": "São Carlos em Rede",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZl9EeW1vSGI4U1hEVG5aQlRQUm5WT1MtQWVzUXd4RzJPX3hQVWl4R1QtOFAtaEFGLUwwamxCbHRETi1YZ09BYVIwQ1pJVHdyTmlyZEFvcFo1dUoxWE1NTkJRbjZzazRMRGdkODQtdERYNlhOSk1pRUhwSm9SNUlrcHFnXzRfQdIBiwFBVV95cUxQVU9ENXlLNzV1RGhGLXVOT0hzQ0t2QTFyTmcwSDJodjQ0RlpJa19NUUhZbFN1WG4xU21HSURwX05yczFBdG5XOWZtUnBrX1JHUGIzei1JZXVWNUZ0XzVxTjZ5LWp2VlFtcWJMTk9yTlFmNmNKODNWTVpUQnJTRzhBV3REWURLUFFBUEtF?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-14T20:17:20+00:00",
+      "published_raw": "Mon, 14 Dec 2026 20:17:20 GMT",
+      "snippet": "Atenção, motoristas: Washington Luís terá acessos interditados nesta noite em São Carlos - São Carlos em Rede São Carlos em Rede",
+      "term": "\"EcoRodovias\" \"Ecovias Noroeste\" | \"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" interdição | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\"",
+      "category": "geral",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-15T09:03:41.970336+00:00"
+    },
+    {
+      "id": "c4b0a4782ae63033835747b745c7db85d35894becf8bf819b56806dee952d4e0",
+      "title": "Alças de acesso à Avenida Prof. Luís Augusto de Oliveira serão interditadas hoje à noite - Portal SCDN - Porque a informação não para!",
+      "source": "Portal SCDN - Porque a informação não para!",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcmU3N3FCM042UjJ6UW4yU0U5a2RISVNKN2llLVhGSUdzODN1RWdDc0lxWUJ0VUxEWHl2bUc1NDZJcDNQSGYzV0ZfSU1IODdaam13VmlCdFMzSDhaSkhPN2UzZTZnajdJZlNLM0J4NjZNbGJKOVNMNU1UU3ZKZlRGS2xkdUp0UFpnV19fS0RJbVVnQ0xtbkc1MTZ6WUpKVmxoTGNCY1gzeFdrQ2NwOURZQUxpTFdZUkdtVWhVNERxcllYQXZud3VLUEcyUkc?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-14T19:51:31+00:00",
+      "published_raw": "Mon, 14 Dec 2026 19:51:31 GMT",
+      "snippet": "Alças de acesso à Avenida Prof. Luís Augusto de Oliveira serão interditadas hoje à noite Portal SCDN - Porque a informação não para!",
+      "term": "\"Ecovias Noroeste\" | \"Ecovias Noroeste\" interdição | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\"",
+      "category": "geral",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-15T09:03:43.655202+00:00"
+    },
+    {
       "id": "83b3e5de851697ddf9fc36f021469bf8bb7ec2442384b923e350575276c6880d",
       "title": "Rodovias inteligentes: câmeras, pedágio sem cancela e 4G transformam o asfalto em plataforma digital - bra1.com.br",
       "source": "bra1.com.br",
@@ -54,13 +122,13 @@
       "published": "2026-12-14T18:20:47+00:00",
       "published_raw": "Mon, 14 Dec 2026 18:20:47 GMT",
       "snippet": "Rodovias inteligentes: câmeras, pedágio sem cancela e 4G transformam o asfalto em plataforma digital bra1.com.br",
-      "term": "\"pedágio sem cancela\" \"Ecovias Noroeste\"",
+      "term": "\"Ecovias Noroeste Paulista\"",
       "category": "free flow",
       "image_url": "",
       "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22ped%C3%A1gio%20sem%20cancela%22%20%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-14T18:23:29.480357+00:00"
+      "collected_at": "2026-12-15T09:03:41.970144+00:00"
     },
     {
       "id": "1d9a62da7efa471c191678f9962ebcb97cd6db26215a8d80a16484855753268f",
@@ -71,47 +139,13 @@
       "published": "2026-12-14T17:45:59+00:00",
       "published_raw": "Mon, 14 Dec 2026 17:45:59 GMT",
       "snippet": "Quando o asfalto vira plataforma digital CNN Brasil",
-      "term": "\"EcoRodovias\" \"Ecovias Noroeste\" | \"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" TAG | \"Ecovias Noroeste\" acidente | \"SP-326\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\"",
-      "category": "geral",
+      "term": "\"EcoRodovias\" \"Ecovias Noroeste\" | \"Ecovias Noroeste\" TAG | \"Ecovias Noroeste\" acidente | \"SP-326\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\" | \"pedágio sem cancela\" \"Ecovias Noroeste\"",
+      "category": "free flow",
       "image_url": "",
       "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "search_url": "https://news.google.com/rss/search?q=%22ped%C3%A1gio%20sem%20cancela%22%20%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-14T18:23:23.626935+00:00"
-    },
-    {
-      "id": "0c3393e9fd3a515367bfa0c1d77aa9b2ac427725c668a07a05dfaf68bce8c3b1",
-      "title": "Comunicamos à missa de 7º da SRA. JUSTINA EDUARDO OLIVEIRA - Araraquara News",
-      "source": "Araraquara News",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZHhkYVVaTDlpemdoVUt3aEZTR2RNT3NYWEhkY1AwTloxSGdlUXNFMnNEa1dzWmFCcWJ3eDJoZWNEdG0zbXBCdTBpVVdQS0lZS1NlWTRvYjhFVHNyWXh3X0VucThraHA2dnJDSG5rZEkxYTl1NExlYlBzWGRkbnk0aTVKOU9qVHh1THhFX095MkRpV21WcGttQk5oQ1VpdEE?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-14T17:27:00+00:00",
-      "published_raw": "Mon, 14 Dec 2026 17:27:00 GMT",
-      "snippet": "Comunicamos à missa de 7º da SRA. JUSTINA EDUARDO OLIVEIRA Araraquara News",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" obras | \"SP-310\" \"Ecovias Noroeste\"",
-      "category": "geral",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-14T18:23:23.627125+00:00"
-    },
-    {
-      "id": "90d3ee24d113820003a4ddeb195c90c2552413e456d381b3d94ff4fc50d7c156",
-      "title": "Dario Durigan descarta compra do Banco de Brasília pela Caixa Econômica Federal - Araraquara News",
-      "source": "Araraquara News",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeWt4U2c0aHg3RW9nSklobDhET2hxUUNJRUxJWDl4dGZwODc0ZjZxUk5WV3ZFSHNIVWduLVU1VXE4RFdheFZiMmhLSzJ0WC1HaE52Mm8tYndReWxpTTN6d2lPNEh5UzFINEVmUUNWazl1ZXJLbFRxa2NOYkg5OUNta3VULXp2d3JYMGJIMGxmUEctWUpORkFwekw1U0hNN19jZ0ViUVlKbWFtQVBfM0Zta3hxU0syaDVmcmQ0TFpn?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-14T17:25:00+00:00",
-      "published_raw": "Mon, 14 Dec 2026 17:25:00 GMT",
-      "snippet": "Dario Durigan descarta compra do Banco de Brasília pela Caixa Econômica Federal Araraquara News",
-      "term": "\"Ecovias Noroeste\" obras",
-      "category": "obras/interdição",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20obras%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-14T18:23:34.797484+00:00"
+      "collected_at": "2026-12-15T09:03:47.564238+00:00"
     },
     {
       "id": "237c87e4eb857fb2f291e8e36373850b675a5e61093fc30deac0baa0ca431ba6",
@@ -128,7 +162,24 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-14T18:23:23.627056+00:00"
+      "collected_at": "2026-12-15T09:03:41.970195+00:00"
+    },
+    {
+      "id": "3d5423c1cc3324f830d31c630daee7561fc2afc9a72c326ac29858fe405eeddd",
+      "title": "Washington Luís tem dois acessos totalmente interditados e obras em 12 km de rodovia em São Carlos - São - São Carlos em Rede",
+      "source": "São Carlos em Rede",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaWljVUJWdmtROUhiNFdqSkNmNEJrNzBkMm51M0xjMzdfMTBGWkFPamlvR0thb0dPVVc1alp0cjQ2Z0JOLXRCNFIyd1Q5VU9IT3F4ejRIQWpJTUs3SXh0bHZ3c0p0MkphOE5vRC1GV3JfRlBlZ3pLUlBZcDI2S3BROXU2OG1HaWR1QVdiOWZ30gGTAUFVX3lxTE5SaTNVNU56TnpOdjBFbWhEVUc2Mlg0Y3Q5X3FhcV9GTGxYZnlPWjFESUhYeVNSRzVMYVc1M2haa1VEdG9ldjlLWldyVE8wcFpLU0lfSkZUdjFvS2RKZXl1S2FwTnF0QUx2dVBVcV9zQ3Z3R2tCZW1Mc3J0TEN0ZXJDZ0dhemgwWDVWQkM2RC1nUUVRMA?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-14T16:41:42+00:00",
+      "published_raw": "Mon, 14 Dec 2026 16:41:42 GMT",
+      "snippet": "Washington Luís tem dois acessos totalmente interditados e obras em 12 km de rodovia em São Carlos - São São Carlos em Rede",
+      "term": "\"Ecovias Noroeste\" interdição | \"Ecovias Noroeste\" obras",
+      "category": "obras/interdição",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20obras%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-15T09:03:52.566561+00:00"
     },
     {
       "id": "0961502a3feec9b6888b20849c1fa52311c1d7657dfc82c23d4adbfe01dd0e44",
@@ -139,13 +190,13 @@
       "published": "2026-12-14T16:34:19+00:00",
       "published_raw": "Mon, 14 Dec 2026 16:34:19 GMT",
       "snippet": "Obras em rodovias da Ecovias Noroeste Paulista provocam interdições nesta semana Estradas",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" interdição | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\" | \"SP-323\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\"",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" interdição | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\" | \"SP-323\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\"",
       "category": "obras/interdição",
       "image_url": "",
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-14T18:23:23.626887+00:00"
+      "collected_at": "2026-12-15T09:03:41.969823+00:00"
     },
     {
       "id": "3ff610c42619308526a3980abe519610509f03d63773c89930f9fbef1440c02a",
@@ -156,13 +207,13 @@
       "published": "2026-12-14T16:09:45+00:00",
       "published_raw": "Mon, 14 Dec 2026 16:09:45 GMT",
       "snippet": "Ecovias Noroeste Paulista informa cronograma de obras de 14/12 a 20/12/2026 Jornal Primeira Página",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" obras | \"SP-310\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\"",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" obras | \"SP-310\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\"",
       "category": "obras/interdição",
       "image_url": "",
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-14T18:23:23.627021+00:00"
+      "collected_at": "2026-12-15T09:03:41.969926+00:00"
     },
     {
       "id": "ef57a3242530c92c32e31f0753a2fed4f9651406c3fdba1edc0193d856472201",
@@ -179,7 +230,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-14T18:23:23.627090+00:00"
+      "collected_at": "2026-12-15T09:03:41.970245+00:00"
     },
     {
       "id": "4018622d602bcad2cbb27278c67d7e419a05f3a3a7249dab9faada70d9a437c7",
@@ -196,7 +247,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20tr%C3%A2nsito%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-14T18:23:36.549952+00:00"
+      "collected_at": "2026-12-15T09:03:54.340426+00:00"
     },
     {
       "id": "7be07c95151171d03ff9161a1fab8c8185951c3e921fa0d7c369907c718a3bfa",
@@ -207,13 +258,13 @@
       "published": "2026-12-14T14:34:06+00:00",
       "published_raw": "Mon, 14 Dec 2026 14:34:06 GMT",
       "snippet": "Ecovias Noroeste Paulista informa cronograma de obras de 14/12 a 20/12/2026 Portal SCDN - Porque a informação não para!",
-      "term": "\"Ecovias Noroeste\" interdição",
+      "term": "\"Ecovias Noroeste\" interdição | \"SP-326\" \"Ecovias Noroeste\"",
       "category": "obras/interdição",
       "image_url": "",
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20interdi%C3%A7%C3%A3o%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-14T18:23:35.364916+00:00"
+      "collected_at": "2026-12-15T09:03:53.161916+00:00"
     },
     {
       "id": "e75146cd04df61d89f74d67871f45171d23763edfe93efe76231c6a7c5f1eb51",
@@ -224,13 +275,13 @@
       "published": "2026-12-14T14:33:00+00:00",
       "published_raw": "Mon, 14 Dec 2026 14:33:00 GMT",
       "snippet": "Obras na Washington Luís e na Faria Lima seguem até domingo Diário de Olímpia",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" interdição | \"Ecovias Noroeste\" obras | \"SP-310\" \"Ecovias Noroeste\" | \"SP-323\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\"",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" obras | \"SP-310\" \"Ecovias Noroeste\" | \"SP-323\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\"",
       "category": "obras/interdição",
       "image_url": "",
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-14T18:23:23.626980+00:00"
+      "collected_at": "2026-12-15T09:03:41.970087+00:00"
     },
     {
       "id": "36ed1a7455f0956c251deef26f8b3a102e7bf256dffbbc351b2a87bc6fd9424c",
@@ -247,41 +298,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20tr%C3%A2nsito%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-14T18:23:36.549993+00:00"
-    },
-    {
-      "id": "1587c63c0ff051b5bff9339d230f262b403f88eaa88137bbc48e651088bf6a08",
-      "title": "O Grupo Sinsef se despede do Sr. Manoel Pereira Fray - Araraquara News",
-      "source": "Araraquara News",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbU80enBBdTBDekdnLWt6Z2hhNkx0b1JrZVlJTlplZW9EZnVhaEM0VWVicko4NmNvU2VzVk1BdGhfZTItU1JRbDFOeHBlbEI5OGVZSEVYY2RqTTRRMFhzN21WS2xIVzlrMTFWeExNeVlhQTJQMTYtaHRUUWN5b1I4Y3pSeFd4RnNCLTRNc2g5TzgtZ05VVE9pRA?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-14T11:18:00+00:00",
-      "published_raw": "Mon, 14 Dec 2026 11:18:00 GMT",
-      "snippet": "O Grupo Sinsef se despede do Sr. Manoel Pereira Fray Araraquara News",
-      "term": "\"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" obras | \"SP-310\" \"Ecovias Noroeste\"",
-      "category": "obras/interdição",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20obras%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-14T18:23:34.797516+00:00"
-    },
-    {
-      "id": "d59f13ae2649c213240b6747df54dffb584245ccf3eebdad1b3726a5da7501ec",
-      "title": "Pedestre morre atropelado por BMW na Washington Luís, em Rio Preto - Tanabi Noticias",
-      "source": "Tanabi Noticias",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdTBxbkNtMjVjeHlxWVJiT3VRdEEwT0VIcTNaZ3BfUXMxdjdEZmFHSXpiSVRxNnl1QkZwejFnQnA0VzBfVGpzcVZ5bi1fdnhRaVBTS3BReG1EWk5lWmZ1Q0E2ZU1icDNwenFZVFZqeG84S3dHcUdSNHRvdlFOdW55Z1c3clFmOVlCeFVMSDBiRWoycVVKRkpoU3NTSFJGblVpejFTdXdybU1tTEUw?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-14T03:05:26+00:00",
-      "published_raw": "Mon, 14 Dec 2026 03:05:26 GMT",
-      "snippet": "Pedestre morre atropelado por BMW na Washington Luís, em Rio Preto Tanabi Noticias",
-      "term": "\"Ecovias Noroeste\" | \"SP-310\" \"Ecovias Noroeste\"",
-      "category": "acidente/risco",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-14T18:23:25.366591+00:00"
+      "collected_at": "2026-12-15T09:03:54.340561+00:00"
     }
   ]
 }
