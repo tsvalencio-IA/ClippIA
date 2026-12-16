@@ -1,16 +1,11 @@
 {
-  "updated_at": "2026-12-16T19:15:12.231047+00:00",
+  "updated_at": "2026-12-16T23:37:52.729634+00:00",
   "period": "24h",
   "period_hours": 24,
-  "total": 7,
+  "total": 6,
   "total_images": 0,
-  "new_items": 7,
-  "errors": [
-    {
-      "termo": "\"Ecovias Noroeste Paulista\" \"Free Flow\"",
-      "erro": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "new_items": 6,
+  "errors": [],
   "terms": [
     "\"Ecovias Noroeste Paulista\"",
     "\"EcoNoroeste\"",
@@ -51,6 +46,40 @@
   ],
   "items": [
     {
+      "id": "5e752372f882cf51afa142393cd772b30a887ba90a417852ad0e5234f8ccb4fa",
+      "title": "Confira a programação dos próximos dias em Ibaté - Portal SCDN - Porque a informação não para!",
+      "source": "Portal SCDN - Porque a informação não para!",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTE4weHREV2VvRVJfd1RYNVpidlptZzlwckR5U1lWRHRwbnoxcUNzZHprMDVWYXd4dEVScXJSbFkwbUdpeTZyLXpoTFRoME5zT1RPRVpvOTMwdHZSM1h6ZmhqYjdMNUdzUF9WZ3I5NmpZNmdLdjVrT0hNSnNndDJUbFMzNGc3VU9ERlVwSklZdnpoaXhz?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-16T19:16:02+00:00",
+      "published_raw": "Wed, 16 Dec 2026 19:16:02 GMT",
+      "snippet": "Confira a programação dos próximos dias em Ibaté Portal SCDN - Porque a informação não para!",
+      "term": "\"Ecovias Noroeste\"",
+      "category": "geral",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-16T23:37:38.673409+00:00"
+    },
+    {
+      "id": "51d382287c20e11948c0cccf87bac93da3231501451b1d671ec977d8bae79fdc",
+      "title": "Ecovias Noroeste Paulista realizará “Dia D pela Vida nas Rodovias” com ações educativas no trecho - São - São Carlos no Toque",
+      "source": "São Carlos no Toque",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRnBUbXhzMnBGakhPT1llODFxUTVZOFhaX01ZYkR4VWItMjhtM2VCdk9OWmtsaFJ1Wmt6RUROZU54QlptU1FaUjBiZ0RpWkRoSmZ3R3pwMTdQMWtfbm1qZ29DQXNaT1I0X2hQVnBOMWN6d0d6VEtORjgwWkFiNTFENzhMTVA4ak5xUjZFeFVZRlF6Zkt2bXBBQzltZjNQUkFuR25nX05kczJRUTJkMTRHcllJU2FsMUJaMndJNENyemxibEnSAcgBQVVfeXFMTVFTMmJHNlJTZFN3TmpYR0toUjdrdHkyZTg2bmVsak1yNDVraUZwRGJCb1BfblVTcmdydF9BRDVLVXVRbFhydnNsaFlsR1dCdjVlSGJCa3FVdlpWR0hSRHVRcnFfS2NWdkZrX29nbXRfam8yYk9Ock1PUmZHZDBjTTJTWjZyTEFLREZBZTFRTGRZZG9ZbnNuT0dCWHdabHU3ejQ4MkJ5R1lIVWpubWJxNHh5Vmh3bUxRRXk3enR0cWltaDFuX3d3QXY?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-16T18:22:34+00:00",
+      "published_raw": "Wed, 16 Dec 2026 18:22:34 GMT",
+      "snippet": "Ecovias Noroeste Paulista realizará “Dia D pela Vida nas Rodovias” com ações educativas no trecho - São São Carlos no Toque",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\"",
+      "category": "geral",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-16T23:37:37.130544+00:00"
+    },
+    {
       "id": "70330ec23896750a132df7c5cc3b940c10ed6272dd3ed310318e730c88f81806",
       "title": "Simulador de impacto na SP-310 em Matão nesta quinta - Araraquara News",
       "source": "Araraquara News",
@@ -65,7 +94,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-16T19:14:55.241667+00:00"
+      "collected_at": "2026-12-16T23:37:37.130744+00:00"
     },
     {
       "id": "217d9a23008d763457552a17089ade7674390286e5282d251c3c49e5c736602c",
@@ -82,7 +111,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-16T19:14:55.241181+00:00"
+      "collected_at": "2026-12-16T23:37:37.130607+00:00"
     },
     {
       "id": "f0b14f19c02965adf4677cd6e723fc31ba5c2ac9528a17342c7a7d66e82db206",
@@ -99,7 +128,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-16T19:14:55.241452+00:00"
+      "collected_at": "2026-12-16T23:37:37.130704+00:00"
     },
     {
       "id": "6dad0dac4f3b1d231b2346aa9844e7510e5bdacc75e78ec796f844aa82937cd1",
@@ -110,64 +139,13 @@
       "published": "2026-12-16T12:40:51+00:00",
       "published_raw": "Wed, 16 Dec 2026 12:40:51 GMT",
       "snippet": "Motoristas terão simulador de impacto no km 295 da SP-310, em Matão (SP), nesta quinta (17) Estradas",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" trânsito | \"Free Flow\" \"Ecovias Noroeste\" | \"SP-310\" \"Ecovias Noroeste\"",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste Paulista\" \"Free Flow\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" trânsito | \"Free Flow\" \"Ecovias Noroeste\" | \"SP-310\" \"Ecovias Noroeste\"",
       "category": "geral",
       "image_url": "",
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-16T19:14:55.241312+00:00"
-    },
-    {
-      "id": "1049b32b2bdfb01382cc44a086274f34bc8ac62f5a91e1a3f04a1730a5e578c2",
-      "title": "Ecovias realizará “Dia D pela Vida nas Rodovias” - Jornal Primeira Página",
-      "source": "Jornal Primeira Página",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNLUFTeENyZ3djNXhaeFhYVm9wOWlhUDBVc0F4OXNEbFB0SlkzS3NidnZpNVp1ZTZrVDNJU3Z6emxPdnVoZExkZjc3V0xueG5Wa09aRzRsMzhweDkxaEtncnVzOG00REZ4aWZwV1pTemFpcU9FcHVMWlljSWpySHoyR2FONU5kMHBNMjBGbThpYXdXQQ?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-16T12:18:48+00:00",
-      "published_raw": "Wed, 16 Dec 2026 12:18:48 GMT",
-      "snippet": "Ecovias realizará “Dia D pela Vida nas Rodovias” Jornal Primeira Página",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\"",
-      "category": "geral",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-16T19:14:55.241572+00:00"
-    },
-    {
-      "id": "c9185c73355f7cb7891bfcb87f1922477cd2c09f6259c67b10aba8e2140b68d5",
-      "title": "Ibaté inaugura novo Fórum e amplia estrutura de atendimento à população - Portal SCDN - Porque a informação não para!",
-      "source": "Portal SCDN - Porque a informação não para!",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS2lIQmVWWWJRS3VFZzVMbXc1dERWNVVrRjBmN2l1aG1qTWN3RG1QQlFiRkROVHUxTGJOU3N2bUJUbE53THVTQnNDZkE3eTcwOFhKTHNIUFh3c3FOVXRpREhyTzBhd0pFWXNta2EwYVNQRUE2T1V1dUFqSWFXR1hwQUJsRFhkeFEyV0stbG9Xc1puSmVKblh3TG4wNnlYTzlpZ1ZUZ2N1bnBpWklZa09IUVdzMA?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-15T22:06:07+00:00",
-      "published_raw": "Tue, 15 Dec 2026 22:06:07 GMT",
-      "snippet": "Ibaté inaugura novo Fórum e amplia estrutura de atendimento à população Portal SCDN - Porque a informação não para!",
-      "term": "\"Ecovias Noroeste\"",
-      "category": "geral",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-16T19:14:56.972478+00:00"
-    },
-    {
-      "id": "cf0fe9080b2c58ff16d680aba6025ffe0cfcdfcbeea3ab05bbb9c27408984eee",
-      "title": "Educação de SP paga R$ 12,7 milhões em bônus para 3.638 profissionais na região Central - Portal SCDN - Porque a informação não para!",
-      "source": "Portal SCDN - Porque a informação não para!",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUHl1LThBNDVtZVR2R29HN2JMbERIRlQxbEQ3MGtudm11TnFSS1NuaEh6cXI4Z0RiYXN1clYtQ0hGWDVlSVlTZ1QxY1lVb2RvYjRUZlpCOFc4YnFpRHdoNWdSWTVabFIyWEpSdTVSc1ZuaW50UF9CZ1VycndTRGgwckcyemFuNG9DMU5rRWNoY3pRWmdTT0JvR19Lby13bFZ3cUJJZEZlUXRITkw0WGhOTUFYNlNRZ3pjN2c?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-15T21:47:42+00:00",
-      "published_raw": "Tue, 15 Dec 2026 21:47:42 GMT",
-      "snippet": "Educação de SP paga R$ 12,7 milhões em bônus para 3.638 profissionais na região Central Portal SCDN - Porque a informação não para!",
-      "term": "\"Ecovias Noroeste\"",
-      "category": "geral",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-16T19:14:56.972550+00:00"
+      "collected_at": "2026-12-16T23:37:37.130658+00:00"
     }
   ]
 }
