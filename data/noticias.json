@@ -1,11 +1,56 @@
 {
-  "updated_at": "2026-12-17T09:11:44.344715+00:00",
+  "updated_at": "2026-12-17T12:01:15.336349+00:00",
   "period": "24h",
   "period_hours": 24,
-  "total": 6,
+  "total": 5,
   "total_images": 0,
-  "new_items": 6,
-  "errors": [],
+  "new_items": 5,
+  "errors": [
+    {
+      "termo": "\"Econoroeste\"",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"Ecovias Noroeste\"",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"freeflow\" \"Ecovias Noroeste\"",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"pedágio inteligente\" \"Ecovias Noroeste\"",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"pedágio sem cancela\" \"Ecovias Noroeste\"",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"pórtico\" \"Ecovias Noroeste\"",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"Ecovias Noroeste\" TAG",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"Ecovias Noroeste\" multa",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"Ecovias Noroeste\" reclamação",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"Ecovias Noroeste\" trânsito",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"SP-326\" \"Ecovias Noroeste\"",
+      "erro": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "terms": [
     "\"Ecovias Noroeste Paulista\"",
     "\"EcoNoroeste\"",
@@ -46,23 +91,6 @@
   ],
   "items": [
     {
-      "id": "5e752372f882cf51afa142393cd772b30a887ba90a417852ad0e5234f8ccb4fa",
-      "title": "Confira a programação dos próximos dias em Ibaté - Portal SCDN - Porque a informação não para!",
-      "source": "Portal SCDN - Porque a informação não para!",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTE4weHREV2VvRVJfd1RYNVpidlptZzlwckR5U1lWRHRwbnoxcUNzZHprMDVWYXd4dEVScXJSbFkwbUdpeTZyLXpoTFRoME5zT1RPRVpvOTMwdHZSM1h6ZmhqYjdMNUdzUF9WZ3I5NmpZNmdLdjVrT0hNSnNndDJUbFMzNGc3VU9ERlVwSklZdnpoaXhz?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-16T19:16:02+00:00",
-      "published_raw": "Wed, 16 Dec 2026 19:16:02 GMT",
-      "snippet": "Confira a programação dos próximos dias em Ibaté Portal SCDN - Porque a informação não para!",
-      "term": "\"Ecovias Noroeste\"",
-      "category": "geral",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-17T09:11:28.839385+00:00"
-    },
-    {
       "id": "51d382287c20e11948c0cccf87bac93da3231501451b1d671ec977d8bae79fdc",
       "title": "Ecovias Noroeste Paulista realizará “Dia D pela Vida nas Rodovias” com ações educativas no trecho - São - São Carlos no Toque",
       "source": "São Carlos no Toque",
@@ -71,13 +99,13 @@
       "published": "2026-12-16T18:22:34+00:00",
       "published_raw": "Wed, 16 Dec 2026 18:22:34 GMT",
       "snippet": "Ecovias Noroeste Paulista realizará “Dia D pela Vida nas Rodovias” com ações educativas no trecho - São São Carlos no Toque",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\"",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" acidente | \"SP-310\" \"Ecovias Noroeste\"",
       "category": "geral",
       "image_url": "",
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-17T09:11:27.021968+00:00"
+      "collected_at": "2026-12-17T12:01:00.261606+00:00"
     },
     {
       "id": "70330ec23896750a132df7c5cc3b940c10ed6272dd3ed310318e730c88f81806",
@@ -88,13 +116,13 @@
       "published": "2026-12-16T13:25:00+00:00",
       "published_raw": "Wed, 16 Dec 2026 13:25:00 GMT",
       "snippet": "Simulador de impacto na SP-310 em Matão nesta quinta Araraquara News",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\"",
+      "term": "\"Ecovias Noroeste Paulista\" | \"SP-310\" \"Ecovias Noroeste\"",
       "category": "geral",
       "image_url": "",
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-17T09:11:27.022361+00:00"
+      "collected_at": "2026-12-17T12:01:00.261833+00:00"
     },
     {
       "id": "217d9a23008d763457552a17089ade7674390286e5282d251c3c49e5c736602c",
@@ -105,13 +133,13 @@
       "published": "2026-12-16T13:24:42+00:00",
       "published_raw": "Wed, 16 Dec 2026 13:24:42 GMT",
       "snippet": "Rodovias da região terão ações contra excesso de velocidade Diário de Olímpia",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\" | \"SP-323\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\"",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" obras | \"SP-310\" \"Ecovias Noroeste\" | \"SP-323\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\"",
       "category": "geral",
       "image_url": "",
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-17T09:11:27.022083+00:00"
+      "collected_at": "2026-12-17T12:01:00.261680+00:00"
     },
     {
       "id": "f0b14f19c02965adf4677cd6e723fc31ba5c2ac9528a17342c7a7d66e82db206",
@@ -122,13 +150,13 @@
       "published": "2026-12-16T13:01:00+00:00",
       "published_raw": "Wed, 16 Dec 2026 13:01:00 GMT",
       "snippet": "Rio Preto distribui 20 mil mudas e amplia ações ambientais em 2026 BOM DIA GUARULHOS",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\"",
+      "term": "\"Ecovias Noroeste Paulista\"",
       "category": "geral",
       "image_url": "",
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-17T09:11:27.022269+00:00"
+      "collected_at": "2026-12-17T12:01:00.261788+00:00"
     },
     {
       "id": "6dad0dac4f3b1d231b2346aa9844e7510e5bdacc75e78ec796f844aa82937cd1",
@@ -139,13 +167,13 @@
       "published": "2026-12-16T12:40:51+00:00",
       "published_raw": "Wed, 16 Dec 2026 12:40:51 GMT",
       "snippet": "Motoristas terão simulador de impacto no km 295 da SP-310, em Matão (SP), nesta quinta (17) Estradas",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste Paulista\" \"Free Flow\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" trânsito | \"Free Flow\" \"Ecovias Noroeste\" | \"SP-310\" \"Ecovias Noroeste\"",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste Paulista\" \"Free Flow\" | \"Ecovias Noroeste\" obras | \"Free Flow\" \"Ecovias Noroeste\" | \"SP-310\" \"Ecovias Noroeste\"",
       "category": "geral",
       "image_url": "",
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-17T09:11:27.022180+00:00"
+      "collected_at": "2026-12-17T12:01:00.261737+00:00"
     }
   ]
 }
