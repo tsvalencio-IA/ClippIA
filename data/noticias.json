@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T11:54:53.656505+00:00",
+  "updated_at": "2026-12-18T17:01:47.215706+00:00",
   "period": "24h",
   "period_hours": 24,
   "total": 1,
@@ -7,7 +7,39 @@
   "new_items": 1,
   "errors": [
     {
-      "termo": "\"EcoRodovias\" \"Ecovias Noroeste\"",
+      "termo": "\"Ecovias Noroeste Paulista\"",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"EcoNoroeste\"",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"Ecovias Noroeste\"",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"pedágio digital\" \"Ecovias Noroeste\"",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"Ecovias Noroeste\" trânsito",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"SP-310\" \"Ecovias Noroeste\"",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"SP-323\" \"Ecovias Noroeste\"",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"SP-326\" \"Ecovias Noroeste\"",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"SP-333\" \"Ecovias Noroeste\"",
       "erro": "HTTP Error 429: Too Many Requests"
     }
   ],
@@ -51,21 +83,21 @@
   ],
   "items": [
     {
-      "id": "bc9b84452392183217f1073c773a75b3cb3e2f7fb7aa2dd8bc3fe8773579f1e9",
-      "title": "Passagens pelo free flow crescem 232% em 2026 - Agência Transporte Moderno",
-      "source": "Agência Transporte Moderno",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWjdCREhJZ2NpUnM1VW1BRXBLSzNyQ3RwTWk0LWV2SzRrY3BiTFZZTzlVSmctZzdDOG5aemx1cnBvck9TcTlsaTExcnNNZUJIX1VIVFN3VE9kVlBRUWxwcTdBTVYtcHA5dmdzb2pNajVMZWhBNndTMlVxQUk1MHpxc1ExZHNCbjNKNFVSNlh3UWw1U2M?oc=5",
+      "id": "6962dab4fe9e335c15e6a23e5dd0e181b07ecd03e5ef45429a6e995d57c31738",
+      "title": "🚦Os semáforos no cruzamento da Avenida Prefeito Valdírio Prisco com a Rua Miguel Prisco seguem em alerta desde a noite de quinta-feira (17). No local, foi implantado um desvio para os veículos que trafegam pela avenida. ➡️ Motoristas devem redobrar - Instagram",
+      "source": "Instagram",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4tUVZWRzlKOFVVbFRWTXVGMFc3NnBSdTNvdUs0TXV6cHY3SEJqVkZiQTZFOEpBdk5PM2VDdUJCWExUdWN6dEMweXN6SHVCSUpaTEE?oc=5",
       "resolved_link": "",
-      "published": "2026-12-17T12:25:00+00:00",
-      "published_raw": "Thu, 17 Dec 2026 12:25:00 GMT",
-      "snippet": "Passagens pelo free flow crescem 232% em 2026 Agência Transporte Moderno",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste Paulista\" \"Free Flow\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" TAG | \"Free Flow\" \"Ecovias Noroeste\" | \"SP-310\" \"Ecovias Noroeste\" | \"pedágio eletrônico\" \"Ecovias Noroeste\"",
-      "category": "free flow",
+      "published": "2026-12-18T15:01:21+00:00",
+      "published_raw": "Fri, 18 Dec 2026 15:01:21 GMT",
+      "snippet": "🚦Os semáforos no cruzamento da Avenida Prefeito Valdírio Prisco com a Rua Miguel Prisco seguem em alerta desde a noite de quinta-feira (17). No local, foi implantado um desvio para os veículos que trafegam pela avenida. ➡️ Motoristas devem redobrar Instagram",
+      "term": "\"Ecovias Noroeste\" interdição | \"Ecovias Noroeste\" obras",
+      "category": "pedágio",
       "image_url": "",
       "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20obras%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-18T11:54:38.452130+00:00"
+      "collected_at": "2026-12-18T17:01:42.471818+00:00"
     }
   ]
 }
