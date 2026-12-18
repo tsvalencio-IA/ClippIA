@@ -1,48 +1,11 @@
 {
-  "updated_at": "2026-12-18T17:01:47.215706+00:00",
+  "updated_at": "2026-12-18T17:17:54.928788+00:00",
   "period": "24h",
   "period_hours": 24,
   "total": 1,
   "total_images": 0,
   "new_items": 1,
-  "errors": [
-    {
-      "termo": "\"Ecovias Noroeste Paulista\"",
-      "erro": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "termo": "\"EcoNoroeste\"",
-      "erro": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "termo": "\"Ecovias Noroeste\"",
-      "erro": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "termo": "\"pedágio digital\" \"Ecovias Noroeste\"",
-      "erro": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "termo": "\"Ecovias Noroeste\" trânsito",
-      "erro": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "termo": "\"SP-310\" \"Ecovias Noroeste\"",
-      "erro": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "termo": "\"SP-323\" \"Ecovias Noroeste\"",
-      "erro": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "termo": "\"SP-326\" \"Ecovias Noroeste\"",
-      "erro": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "termo": "\"SP-333\" \"Ecovias Noroeste\"",
-      "erro": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "errors": [],
   "terms": [
     "\"Ecovias Noroeste Paulista\"",
     "\"EcoNoroeste\"",
@@ -86,18 +49,18 @@
       "id": "6962dab4fe9e335c15e6a23e5dd0e181b07ecd03e5ef45429a6e995d57c31738",
       "title": "🚦Os semáforos no cruzamento da Avenida Prefeito Valdírio Prisco com a Rua Miguel Prisco seguem em alerta desde a noite de quinta-feira (17). No local, foi implantado um desvio para os veículos que trafegam pela avenida. ➡️ Motoristas devem redobrar - Instagram",
       "source": "Instagram",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4tUVZWRzlKOFVVbFRWTXVGMFc3NnBSdTNvdUs0TXV6cHY3SEJqVkZiQTZFOEpBdk5PM2VDdUJCWExUdWN6dEMweXN6SHVCSUpaTEE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jeVpmSjNXdmh3QlNTVkZibDY2Z1BIWF9wb2Q3WGNFOWMzUzRBdXg1VlJyekVzeU5fdEZELWRTSEJXT3lDT1RzX2RhODdCT1hQUm9HbXpn?oc=5",
       "resolved_link": "",
       "published": "2026-12-18T15:01:21+00:00",
       "published_raw": "Fri, 18 Dec 2026 15:01:21 GMT",
       "snippet": "🚦Os semáforos no cruzamento da Avenida Prefeito Valdírio Prisco com a Rua Miguel Prisco seguem em alerta desde a noite de quinta-feira (17). No local, foi implantado um desvio para os veículos que trafegam pela avenida. ➡️ Motoristas devem redobrar Instagram",
-      "term": "\"Ecovias Noroeste\" interdição | \"Ecovias Noroeste\" obras",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" interdição | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\"",
       "category": "pedágio",
       "image_url": "",
       "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20obras%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-18T17:01:42.471818+00:00"
+      "collected_at": "2026-12-18T17:17:38.678694+00:00"
     }
   ]
 }
