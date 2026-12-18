@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T04:09:06.978808+00:00",
+  "updated_at": "2026-12-18T11:43:57.942614+00:00",
   "period": "24h",
   "period_hours": 24,
   "total": 1,
@@ -7,11 +7,7 @@
   "new_items": 1,
   "errors": [
     {
-      "termo": "\"Ecovias Noroeste\" TAG",
-      "erro": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "termo": "\"SP-351\" \"Ecovias Noroeste\"",
+      "termo": "\"EcoRodovias\" \"Ecovias Noroeste\"",
       "erro": "HTTP Error 429: Too Many Requests"
     }
   ],
@@ -63,13 +59,13 @@
       "published": "2026-12-17T12:25:00+00:00",
       "published_raw": "Thu, 17 Dec 2026 12:25:00 GMT",
       "snippet": "Passagens pelo free flow crescem 232% em 2026 Agência Transporte Moderno",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste Paulista\" \"Free Flow\" | \"Ecovias Noroeste\" | \"Free Flow\" \"Ecovias Noroeste\" | \"SP-310\" \"Ecovias Noroeste\" | \"pedágio eletrônico\" \"Ecovias Noroeste\"",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste Paulista\" \"Free Flow\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" TAG | \"Free Flow\" \"Ecovias Noroeste\" | \"SP-310\" \"Ecovias Noroeste\" | \"pedágio eletrônico\" \"Ecovias Noroeste\"",
       "category": "free flow",
       "image_url": "",
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-18T04:08:51.622655+00:00"
+      "collected_at": "2026-12-18T11:43:41.178785+00:00"
     }
   ]
 }
