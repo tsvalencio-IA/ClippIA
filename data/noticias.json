@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19T11:24:36.925693+00:00",
+  "updated_at": "2026-12-19T14:47:36.566413+00:00",
   "period": "24h",
   "period_hours": 24,
-  "total": 2,
+  "total": 3,
   "total_images": 0,
-  "new_items": 2,
+  "new_items": 3,
   "errors": [],
   "terms": [
     "\"Ecovias Noroeste Paulista\"",
@@ -46,6 +46,23 @@
   ],
   "items": [
     {
+      "id": "016695b895d7fecb5d802d1f66c226ef1e9eba361d426cee6d99473f5710848d",
+      "title": "Acidente entre ambulância e carreta deixa motorista ferido em rodovia - ACidade ON",
+      "source": "ACidade ON",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRENrNHAzR0l0c3JYMEl6Q0o1dFhzRVZTRWpmTEFYcTB1NTNNRjNBX3RURml4Q1ZCOFk2TEtsR3ZnY2c2LTVfMUQwTG1QQUR1MkEwQTFvNEI3WU5BNjZzcm9vWWE5dWpNNU5wTndhcklXY2xuYWlZa0FzSDJfZk5yUEdNXzdjUjZYamszSTFWdExPaXY2dVlqRWxKN0tvSmFlQmZ2Y0U1SGxOdlJqYmpnU2dPYjlETlRFZjdSMQ?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-19T13:12:31+00:00",
+      "published_raw": "Sat, 19 Dec 2026 13:12:31 GMT",
+      "snippet": "Acidente entre ambulância e carreta deixa motorista ferido em rodovia ACidade ON",
+      "term": "\"Ecovias Noroeste\" | \"Ecovias Noroeste\" ARTESP | \"Ecovias Noroeste\" acidente",
+      "category": "acidente/risco",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-19T14:47:21.948259+00:00"
+    },
+    {
       "id": "5b125f7626f151623bc4d43fda8f35c23ce0e73a95670f5d842c1ecf0430c5f5",
       "title": "Homem é encontrado morto na Rodovia Washington Luís, em São Carlos - Correio do Interior",
       "source": "Correio do Interior",
@@ -60,7 +77,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-19T11:24:20.944215+00:00"
+      "collected_at": "2026-12-19T14:47:20.307070+00:00"
     },
     {
       "id": "6962dab4fe9e335c15e6a23e5dd0e181b07ecd03e5ef45429a6e995d57c31738",
@@ -77,7 +94,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-19T11:24:20.944139+00:00"
+      "collected_at": "2026-12-19T14:47:20.306966+00:00"
     }
   ]
 }
