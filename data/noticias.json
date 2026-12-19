@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T08:52:44.746478+00:00",
+  "updated_at": "2026-12-19T11:24:36.925693+00:00",
   "period": "24h",
   "period_hours": 24,
   "total": 2,
@@ -60,7 +60,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-19T08:52:27.921964+00:00"
+      "collected_at": "2026-12-19T11:24:20.944215+00:00"
     },
     {
       "id": "6962dab4fe9e335c15e6a23e5dd0e181b07ecd03e5ef45429a6e995d57c31738",
@@ -77,7 +77,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-19T08:52:27.921858+00:00"
+      "collected_at": "2026-12-19T11:24:20.944139+00:00"
     }
   ]
 }
