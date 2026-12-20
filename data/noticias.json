@@ -1,11 +1,28 @@
 {
-  "updated_at": "2026-12-20T08:50:52.216040+00:00",
+  "updated_at": "2026-12-20T11:31:27.556203+00:00",
   "period": "24h",
   "period_hours": 24,
-  "total": 2,
+  "total": 1,
   "total_images": 0,
-  "new_items": 2,
-  "errors": [],
+  "new_items": 1,
+  "errors": [
+    {
+      "termo": "\"pedágio sem cancela\" \"Ecovias Noroeste\"",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"Ecovias Noroeste\" multa",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"Ecovias Noroeste\" reclamação",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"SP-326\" \"Ecovias Noroeste\"",
+      "erro": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "terms": [
     "\"Ecovias Noroeste Paulista\"",
     "\"EcoNoroeste\"",
@@ -60,24 +77,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-20T08:50:37.970149+00:00"
-    },
-    {
-      "id": "87e85da6dd0901f5685365fba18dd959f4cd8cec712a9b20a08c1c11461977a7",
-      "title": "Homem é encontrado morto na Rodovia Washington Luís em São Carlos - São Carlos no Toque - São Carlos no Toque",
-      "source": "São Carlos no Toque",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNV9pbVV5VEVNSklPT0psUC1MXzBLYzA1eWFWT0dlNHNrd2xzcVl2akp6cnU3WlkxR1NmcWNwWThkblZfazJzSENTd05wV1FEM1g2MU1Pb2kwOWRHaDl5QVJ5Ykg1RF8wajEwa0NXQnNkbmQxVC1ES0tEc2tuX1FvUDBiQmtGN2ZSMUhGdXhwc1FZSGl2eHpBR0pHWdIBoAFBVV95cUxQUHllSTkwaEdqd0lKZS1lZ1FxMTQ2U1pGOExUWFgyeEFhbEFXLV9qcDZHX2lFZ0hlOVhsYmFGUzFHUmVOdVRtWFZZUnBQekFFaE9xa0UtM0VTRjJDbV9McWVsVGczWDh6cV9sVEFyTXpNakU3Wi1nVzhrV053S3ZDMWJQZWY2NUV4aTBIckJPamNmZWZ4SWpRdmdiSjcwWVpo?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-19T09:21:31+00:00",
-      "published_raw": "Sat, 19 Dec 2026 09:21:31 GMT",
-      "snippet": "Homem é encontrado morto na Rodovia Washington Luís em São Carlos - São Carlos no Toque São Carlos no Toque",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"SP-310\" \"Ecovias Noroeste\"",
-      "category": "geral",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-20T08:50:36.388990+00:00"
+      "collected_at": "2026-12-20T11:31:13.196229+00:00"
     }
   ]
 }
