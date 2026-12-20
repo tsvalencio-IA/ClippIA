@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-20T18:58:34.156027+00:00",
+  "updated_at": "2026-12-20T21:00:37.517786+00:00",
   "period": "24h",
   "period_hours": 24,
-  "total": 3,
+  "total": 4,
   "total_images": 0,
-  "new_items": 3,
+  "new_items": 4,
   "errors": [],
   "terms": [
     "\"Ecovias Noroeste Paulista\"",
@@ -46,6 +46,23 @@
   ],
   "items": [
     {
+      "id": "f7a19c6a6a4ec20517e2c6883d82b5db3c9cc5f664d590f99d912ad4636e33d4",
+      "title": "Homem morre após carro bater em árvore na Washington Luís em Matão - Araraquara Agora",
+      "source": "Araraquara Agora",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV2p0bHpvSGlpUEsxZWU4LWx2X1NnQlZfV1VQdGdnWU5TU2xSWVprN3I0RVpSY0tLSF9SZXpkb3BaWHppT0h4VU9UVkhmYUxvbmJWU3hxM0U0OXd6RldOdEkwUkdYM3Bpc3BDbWthUEd3UGdGS0gxdzl2aW1zZTNyOXcxdE5odGNSOWdZenV2a050ZTV4MUJjWkpJTGNIRVJ6dkQ5RFZkUld3anJJ?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-20T20:13:53+00:00",
+      "published_raw": "Sun, 20 Dec 2026 20:13:53 GMT",
+      "snippet": "Homem morre após carro bater em árvore na Washington Luís em Matão Araraquara Agora",
+      "term": "\"Ecovias Noroeste\" | \"Ecovias Noroeste\" ARTESP | \"Ecovias Noroeste\" acidente | \"SP-310\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\"",
+      "category": "acidente/risco",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-20T21:00:22.107986+00:00"
+    },
+    {
       "id": "62ab7faa6aeb99615c5d481f572bb54fd32ceb48e3c6db76b01b7f70578c42dd",
       "title": "Motorista foge após bater na traseira de motociclista na Washington, em Rio Preto - Diário da Região",
       "source": "Diário da Região",
@@ -60,7 +77,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-20T18:58:17.764910+00:00"
+      "collected_at": "2026-12-20T21:00:20.388889+00:00"
     },
     {
       "id": "c98856ae8cba9a5479779ee5bdaad160dacca6865e405c4f19240ba81310a8eb",
@@ -77,7 +94,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-20T18:58:19.384261+00:00"
+      "collected_at": "2026-12-20T21:00:22.107781+00:00"
     },
     {
       "id": "31321ea81456e987845a5954bad128af69c47ea35ef5a0a803d25dad305777aa",
@@ -94,7 +111,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-20T18:58:19.384381+00:00"
+      "collected_at": "2026-12-20T21:00:22.107932+00:00"
     }
   ]
 }
