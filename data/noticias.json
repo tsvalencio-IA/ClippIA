@@ -1,20 +1,11 @@
 {
-  "updated_at": "2026-12-20T16:43:36.199549+00:00",
+  "updated_at": "2026-12-20T18:58:34.156027+00:00",
   "period": "24h",
   "period_hours": 24,
   "total": 3,
   "total_images": 0,
   "new_items": 3,
-  "errors": [
-    {
-      "termo": "\"pórtico\" \"Ecovias Noroeste\"",
-      "erro": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "termo": "\"Ecovias Noroeste\" trânsito",
-      "erro": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "errors": [],
   "terms": [
     "\"Ecovias Noroeste Paulista\"",
     "\"EcoNoroeste\"",
@@ -69,7 +60,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-20T16:43:20.481495+00:00"
+      "collected_at": "2026-12-20T18:58:17.764910+00:00"
     },
     {
       "id": "c98856ae8cba9a5479779ee5bdaad160dacca6865e405c4f19240ba81310a8eb",
@@ -86,7 +77,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-20T16:43:22.128170+00:00"
+      "collected_at": "2026-12-20T18:58:19.384261+00:00"
     },
     {
       "id": "31321ea81456e987845a5954bad128af69c47ea35ef5a0a803d25dad305777aa",
@@ -103,7 +94,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-20T16:43:22.128290+00:00"
+      "collected_at": "2026-12-20T18:58:19.384381+00:00"
     }
   ]
 }
