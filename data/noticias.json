@@ -1,28 +1,11 @@
 {
-  "updated_at": "2026-12-20T11:31:27.556203+00:00",
+  "updated_at": "2026-12-20T14:56:36.143060+00:00",
   "period": "24h",
   "period_hours": 24,
-  "total": 1,
+  "total": 3,
   "total_images": 0,
-  "new_items": 1,
-  "errors": [
-    {
-      "termo": "\"pedágio sem cancela\" \"Ecovias Noroeste\"",
-      "erro": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "termo": "\"Ecovias Noroeste\" multa",
-      "erro": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "termo": "\"Ecovias Noroeste\" reclamação",
-      "erro": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "termo": "\"SP-326\" \"Ecovias Noroeste\"",
-      "erro": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "new_items": 3,
+  "errors": [],
   "terms": [
     "\"Ecovias Noroeste Paulista\"",
     "\"EcoNoroeste\"",
@@ -63,21 +46,55 @@
   ],
   "items": [
     {
-      "id": "016695b895d7fecb5d802d1f66c226ef1e9eba361d426cee6d99473f5710848d",
-      "title": "Acidente entre ambulância e carreta deixa motorista ferido em rodovia - ACidade ON",
-      "source": "ACidade ON",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRENrNHAzR0l0c3JYMEl6Q0o1dFhzRVZTRWpmTEFYcTB1NTNNRjNBX3RURml4Q1ZCOFk2TEtsR3ZnY2c2LTVfMUQwTG1QQUR1MkEwQTFvNEI3WU5BNjZzcm9vWWE5dWpNNU5wTndhcklXY2xuYWlZa0FzSDJfZk5yUEdNXzdjUjZYamszSTFWdExPaXY2dVlqRWxKN0tvSmFlQmZ2Y0U1SGxOdlJqYmpnU2dPYjlETlRFZjdSMQ?oc=5",
+      "id": "62ab7faa6aeb99615c5d481f572bb54fd32ceb48e3c6db76b01b7f70578c42dd",
+      "title": "Motorista foge após bater na traseira de motociclista na Washington, em Rio Preto - Diário da Região",
+      "source": "Diário da Região",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTEpXQlYwT092LU9Ca19jOThzZmFnR1dwaDlaaWlFeWw3YmlHblJ1TmZ2Rmt1dFp5ZWlEQVJ3NE9LU3dibWN6bG5WUHJNbVh1NC1zRUlacS1IUHdPT3dwdVY4bEZhUEw0dWl2eHVmRmhBUUpsN1FaS3pHLU4xamdHNUZGTzZzQ2RpNHgtOHFzSnhob0VObjhOclFROXhvQ090THZ3bUhQSHdNMjRuYkJMeGZZd3ctdmNRNFJkelVzdGtjbV9OTTRlVkF3?oc=5",
       "resolved_link": "",
-      "published": "2026-12-19T13:12:31+00:00",
-      "published_raw": "Sat, 19 Dec 2026 13:12:31 GMT",
-      "snippet": "Acidente entre ambulância e carreta deixa motorista ferido em rodovia ACidade ON",
-      "term": "\"Ecovias Noroeste\" | \"Ecovias Noroeste\" ARTESP | \"Ecovias Noroeste\" acidente",
-      "category": "acidente/risco",
+      "published": "2026-12-20T12:35:52+00:00",
+      "published_raw": "Sun, 20 Dec 2026 12:35:52 GMT",
+      "snippet": "Motorista foge após bater na traseira de motociclista na Washington, em Rio Preto Diário da Região",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\"",
+      "category": "geral",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-20T14:56:19.385979+00:00"
+    },
+    {
+      "id": "c98856ae8cba9a5479779ee5bdaad160dacca6865e405c4f19240ba81310a8eb",
+      "title": "Prefeitura intensifica obras na Rua Antônio Guaraty e avança na recuperação do acesso ao Jardim Icaraí - Portal SCDN - Porque a informação não para!",
+      "source": "Portal SCDN - Porque a informação não para!",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQXE4WXd1N0tFcFIwd3huWDlpU1lyV1JtZDVGY0dxX1NQZm1oMlY1Y01lTlRBYUNxUVY2SFdNMUFWUWpqMXBLWXdMVXR0MkppMHMxNWdzSXBIWnBhcmlWaGdjWHNjNGhzenQtNnFzQnhFenNJbFRkTDQ4QXhwNkJXNmozOTkzRTVFN1U0Y01UUk1iOHBxVGFMVjM2R1RXaldOVENwbUhXVmpzOFNoNUoyT1VXbXNvU2JHT3I0NGZiQ240Y3F5YzZibVZpbkU?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-20T09:48:24+00:00",
+      "published_raw": "Sun, 20 Dec 2026 09:48:24 GMT",
+      "snippet": "Prefeitura intensifica obras na Rua Antônio Guaraty e avança na recuperação do acesso ao Jardim Icaraí Portal SCDN - Porque a informação não para!",
+      "term": "\"Ecovias Noroeste\" obras",
+      "category": "obras/interdição",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20obras%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-20T14:56:30.135049+00:00"
+    },
+    {
+      "id": "31321ea81456e987845a5954bad128af69c47ea35ef5a0a803d25dad305777aa",
+      "title": "Serra de Santa Maria é interditada após chuva de 70 milímetros - Portal SCDN - Porque a informação não para!",
+      "source": "Portal SCDN - Porque a informação não para!",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZHFEeldZSFUzVEFtTzR0UThtdjU2ZmxkWjNDWTFhSTE1NXJQbUp5TTRkOUFOVGtsN2l1VE9WeUxkRElzbWp5U3BjQzNUa3F3NFkwNmtubVZYb1I4NnJ4UTAyWnlXQTdEd2o3ZHZPVUhPMWVQb1o0SloxaWJPX1pQQ1o0NnhBeGdOLU5mSTB3dEFkQXc5blU2QlRlNzJnRzZUekFr?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-20T09:46:10+00:00",
+      "published_raw": "Sun, 20 Dec 2026 09:46:10 GMT",
+      "snippet": "Serra de Santa Maria é interditada após chuva de 70 milímetros Portal SCDN - Porque a informação não para!",
+      "term": "\"Ecovias Noroeste\" | \"Ecovias Noroeste\" interdição",
+      "category": "geral",
       "image_url": "",
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-20T11:31:13.196229+00:00"
+      "collected_at": "2026-12-20T14:56:21.139388+00:00"
     }
   ]
 }
