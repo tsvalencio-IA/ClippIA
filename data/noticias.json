@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-21T04:33:23.283227+00:00",
+  "updated_at": "2026-12-21T13:44:48.199112+00:00",
   "period": "24h",
   "period_hours": 24,
-  "total": 7,
+  "total": 10,
   "total_images": 0,
-  "new_items": 7,
+  "new_items": 10,
   "errors": [],
   "terms": [
     "\"Ecovias Noroeste Paulista\"",
@@ -46,6 +46,108 @@
   ],
   "items": [
     {
+      "id": "fcbbecc6a71b16a79b74ccf1560cc9928e4261f64724c9d97ccb00bffd3e41d0",
+      "title": "Ecovias Noroeste Paulista informa cronograma de obras de 21/12 a 27/12/2026 - Jornal Primeira Página",
+      "source": "Jornal Primeira Página",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTWMxQWhyZUtRTFdjUnE2Q2M5aktuYkRlUFZJTEZRRktUbHNDeU1FbVhubEVLLXM2djNsRTAtVkdaNE43djhGbWNLM05NdW5JNTNua3JiN0hBdDJyWm96eWNqVHR0LXZPRjc4STR4cnFhYWlfaTFZM2R2d05NME9CS2N0OVB2T0lpUmxId3NSS3Jha0JvaW9JYjFMOXF5Z0J2dk84ZTlNWHExVTIyaVF2MTBJV05iOXBk?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-21T13:07:12+00:00",
+      "published_raw": "Mon, 21 Dec 2026 13:07:12 GMT",
+      "snippet": "Ecovias Noroeste Paulista informa cronograma de obras de 21/12 a 27/12/2026 Jornal Primeira Página",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" interdição | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" reajuste | \"SP-310\" \"Ecovias Noroeste\" | \"SP-323\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\"",
+      "category": "obras/interdição",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-21T13:44:32.541743+00:00"
+    },
+    {
+      "id": "0530b0ce10e0c7ffbdb2c1cc28489524f2f50d514e61d1bf841539e16fc97e3c",
+      "title": "Grave acidente mata motorista em rodovia no interior de SP - G1",
+      "source": "G1",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbDIxczZHTUNkVk05T1AtbW9iWDgtbnczT0tTNkd5YkU0SWtSaFdPZHo3Nk5EQ1JiU1NTcGZxWW1oek8yVVZ0bXNoY1NpOTFXczRMa1hRNzBWbXRnV0loQV9hOXVTZV8yOW00REEwNVpfcTFFMzRSb3JRTjMyYnZwdkpBbXh4V2ROT1RKbzNLbEpjZ1QycGJKSEdQYlNhVlNSOUJ1cm0ySHdrTGs3bzlxZDNvdEVhaGlzeE1Xa3NwOFZfLW_SAdIBQVVfeXFMUHM5RVpycWpwOVdGUXQxc3poUDEyTThoV3ZLQkk5ME9jNnM1S2s4X3BFeUxXNnRkOXMxS2d5RFBPaGQyVmtSTHd3VVJXVWJ0WlFGZ2pUZ2FpbWhUMExhRmN5bHZjbjFRanV0U1JBUTJSQkVJR01fTXduOHJYUFdRV1hOQjd0SHduamVUTm0tbTNSRW11Y291NGFPdDFuQmpxY0J4SlRVM0h4YlVPcHNSd2R1SG9MNDVMSkVwOTUxbTUzNUgzcFZfZXAzRHdIVkxMT1NB?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-21T12:58:55+00:00",
+      "published_raw": "Mon, 21 Dec 2026 12:58:55 GMT",
+      "snippet": "Grave acidente mata motorista em rodovia no interior de SP G1",
+      "term": "\"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"SP-310\" \"Ecovias Noroeste\"",
+      "category": "acidente/risco",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-21T13:44:34.133406+00:00"
+    },
+    {
+      "id": "ae6ef824a67e8b06aafd6f2cc99174778c1df4b0b8977b5982b8c5deedea5efd",
+      "title": "Domingo trágico na Washington Luís: acidentes, mortos e feridos - São Carlos em Rede - São Carlos em Rede",
+      "source": "São Carlos em Rede",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VeHZlejlFZkI1UUF5RFB2bDR0QTZBVGF3V0cwQlVKZXp2MmR0UEFnY1dGUVBKM1M3dGdEVGdQWlJjV2tTQkpORDhzR0tRVC1aYXlXNmJpSS1DNlBzZzBxaFBjSVZaS1RUYmfSAcsCQVVfeXFMTndWZ1JGVDRkdDlaYkt5NGJoYjA1Q0dfM0lLV0RVc0IzeGR6TXNIQVVGOVFEYzcxeE95VmFQNmJkZThOajRKdnBPVmlFSWJFMjNzUlRXa3RpSTFlQ1kxVlI2WkxGUF9BcXc0bEVtakY2MWJEdDZfcXNNTk5DYXU2UFJTS1V1akRxSnhsMy1jQ092a1Yxb0tQb2hLZVlnVFJWZTlhQzRWN29HdjBhNy1aSzlxMFdkbmxSYzRrV2JETEx3WEZMZngzdzB4Y3QxdXFLSWFxVFBrVkZieVp0VE4tQTBMdDBuSTR5R1BZVUprSDQxVERRMGxWT1dqMHpERzlfR2duLVk3ajFNZ2RIYlA0ZWxLckZKVlExbVZvQUxTY3g2UW5Yb0ctWi0xQjRNRk1iRU5WdHlXUHd5Z1luUnMzY0hiTHU4SmtlQl9lMA?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-21T09:42:01+00:00",
+      "published_raw": "Mon, 21 Dec 2026 09:42:01 GMT",
+      "snippet": "Domingo trágico na Washington Luís: acidentes, mortos e feridos - São Carlos em Rede São Carlos em Rede",
+      "term": "\"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\"",
+      "category": "acidente/risco",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-21T13:44:34.133574+00:00"
+    },
+    {
+      "id": "7a24f89323ba134b3b1d81a5efdb62526e2a52c46506a9774471b9303b055bac",
+      "title": "Colisão traseira deixa vítima fatal na Washington Luís - São Carlos Agora",
+      "source": "São Carlos Agora",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWUszeHgwQUZvYlJsZnRGUFl4Z1VZYWo5M3B6cWVNVldSVk5weGJIbUlYUmFsWXNUVFZnUkFYdDZDTzZFbzRkVDc0anJKdGphWXR2WFI3YUo1UFNWcXpqZmJDMDZsZWJUbmRWNUg2Vm1LN3poTWVUeE5iSkx5SmN0ZGZQRExaTnZvSUNveUF6bzBMY05nNnpidW5PNS1xNFJGZEdoNmZkWXdJeWdkU0RGSQ?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-21T09:03:00+00:00",
+      "published_raw": "Mon, 21 Dec 2026 09:03:00 GMT",
+      "snippet": "Colisão traseira deixa vítima fatal na Washington Luís São Carlos Agora",
+      "term": "\"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"SP-310\" \"Ecovias Noroeste\"",
+      "category": "geral",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-21T13:44:34.133646+00:00"
+    },
+    {
+      "id": "6af6515ac220bb351dc2a669f38df2aca541ee69b95288b1e766e4b53cc0b76a",
+      "title": "Mulher morre em colisão na Washington Luís entre Ibaté e Araraquara - São Carlos no Toque - São Carlos no Toque",
+      "source": "São Carlos no Toque",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVmM4ZWlwUndKcG1CSzhSTmg2N01zUjJWS3VZb2dTN2xHMjU0YW94WEpKRlNmOWs0dWZrWXplWjFDMEtKSXlQM2V4aDE0LTRLcUVkS3ZkS25rc2JQTlFxNGpaU1BxRW5wOXd0N1lyc3ZmaGJ1NWxWQnFUZmtZeDBKazNiTS16aGFKb0M4bWxlRDVIb0pkY2FpWnd4d1M0UdIBowFBVV95cUxPQjl1LTI0ZXRkb21DYmpERkJ5WFR4QWY5QVlhaTV2QWFvaE9JNXdHLTJFaEoyaE9oNlBvdjhidU40THhxS2tJbUs0N1NtYk04ZFFUc280Ynl1ZG1hWFlkbldGUVZocm1NYUd0anhMcXVRNElGdDRlZWZDNzlLUUE0UDNTVXBycDJlR05HMG1SbEFDLTNJeFpPOVNoQldzM2JEdE13?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-21T07:25:13+00:00",
+      "published_raw": "Mon, 21 Dec 2026 07:25:13 GMT",
+      "snippet": "Mulher morre em colisão na Washington Luís entre Ibaté e Araraquara - São Carlos no Toque São Carlos no Toque",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"SP-310\" \"Ecovias Noroeste\"",
+      "category": "acidente/risco",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-21T13:44:32.541851+00:00"
+    },
+    {
+      "id": "d7d37ee9fe993142bdac721932b5fe79377e08078549940d3113ec193d6e07b3",
+      "title": "Hyundai Azera capota na Washington Luís em São Carlos - São Carlos no Toque - São Carlos no Toque",
+      "source": "São Carlos no Toque",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRm9lX01aMklMS1BWS21ETGZSTGxrdUd1U09jbTBFbzZ1UHI0TnpZRDBNLTlQUVgwVUlTSEdTdm9mSWJrLVhzdy1zanlKSXRyMnhOX2N4MDdNd0o1U29RLUYyeDJKSld3bnN6WWRUWXRtY3BTbmJubTVsUU9VVXAwTlBkYnV6Mnk3OENr0gGQAUFVX3lxTE9kMXd6WWVhMkM0bGVqeEcwcnMzcnh5S2FaYjl2LU1aSHYtbFF2czFlMzFWNnk5OFowc0hUWFZzR2xTOUhrRS13UFZHNUNDYVQ4aGpjNThzeGVMN2hEa3o5ZVNIbTN1UW9lRFdPbTR4dUI5cEozOWdVU1VteUVBc0xwZ3RNWVJIQUV0ci1XM0U5dQ?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-21T07:20:11+00:00",
+      "published_raw": "Mon, 21 Dec 2026 07:20:11 GMT",
+      "snippet": "Hyundai Azera capota na Washington Luís em São Carlos - São Carlos no Toque São Carlos no Toque",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\"",
+      "category": "geral",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-21T13:44:32.541806+00:00"
+    },
+    {
       "id": "1f9eb3e8c7eee305fd9fb19efc539bb02cc1d9c7b4378accce02e66cba4055f4",
       "title": "Batida entre Gol e Polo mata uma pessoa na Washington Luís - Araraquara News",
       "source": "Araraquara News",
@@ -60,7 +162,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-21T04:33:09.024568+00:00"
+      "collected_at": "2026-12-21T13:44:34.133610+00:00"
     },
     {
       "id": "4ba17079532b6fb02ebb4fcef7e179b8a8e8f467b9f01a51f9790bf4cfb6501d",
@@ -77,7 +179,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-21T04:33:09.024499+00:00"
+      "collected_at": "2026-12-21T13:44:34.133534+00:00"
     },
     {
       "id": "887f209c4d5cd4f41c730fe6c2b8fc2fad1e42b3a80732a9fd12365a980bb56c",
@@ -94,7 +196,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-21T04:33:09.024639+00:00"
+      "collected_at": "2026-12-21T13:44:34.133757+00:00"
     },
     {
       "id": "f7a19c6a6a4ec20517e2c6883d82b5db3c9cc5f664d590f99d912ad4636e33d4",
@@ -111,58 +213,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-21T04:33:09.024710+00:00"
-    },
-    {
-      "id": "62ab7faa6aeb99615c5d481f572bb54fd32ceb48e3c6db76b01b7f70578c42dd",
-      "title": "Motorista foge após bater na traseira de motociclista na Washington, em Rio Preto - Diário da Região",
-      "source": "Diário da Região",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTEpXQlYwT092LU9Ca19jOThzZmFnR1dwaDlaaWlFeWw3YmlHblJ1TmZ2Rmt1dFp5ZWlEQVJ3NE9LU3dibWN6bG5WUHJNbVh1NC1zRUlacS1IUHdPT3dwdVY4bEZhUEw0dWl2eHVmRmhBUUpsN1FaS3pHLU4xamdHNUZGTzZzQ2RpNHgtOHFzSnhob0VObjhOclFROXhvQ090THZ3bUhQSHdNMjRuYkJMeGZZd3ctdmNRNFJkelVzdGtjbV9OTTRlVkF3?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-20T12:35:52+00:00",
-      "published_raw": "Sun, 20 Dec 2026 12:35:52 GMT",
-      "snippet": "Motorista foge após bater na traseira de motociclista na Washington, em Rio Preto Diário da Região",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\"",
-      "category": "geral",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-21T04:33:07.347845+00:00"
-    },
-    {
-      "id": "c98856ae8cba9a5479779ee5bdaad160dacca6865e405c4f19240ba81310a8eb",
-      "title": "Prefeitura intensifica obras na Rua Antônio Guaraty e avança na recuperação do acesso ao Jardim Icaraí - Portal SCDN - Porque a informação não para!",
-      "source": "Portal SCDN - Porque a informação não para!",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQXE4WXd1N0tFcFIwd3huWDlpU1lyV1JtZDVGY0dxX1NQZm1oMlY1Y01lTlRBYUNxUVY2SFdNMUFWUWpqMXBLWXdMVXR0MkppMHMxNWdzSXBIWnBhcmlWaGdjWHNjNGhzenQtNnFzQnhFenNJbFRkTDQ4QXhwNkJXNmozOTkzRTVFN1U0Y01UUk1iOHBxVGFMVjM2R1RXaldOVENwbUhXVmpzOFNoNUoyT1VXbXNvU2JHT3I0NGZiQ240Y3F5YzZibVZpbkU?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-20T09:48:24+00:00",
-      "published_raw": "Sun, 20 Dec 2026 09:48:24 GMT",
-      "snippet": "Prefeitura intensifica obras na Rua Antônio Guaraty e avança na recuperação do acesso ao Jardim Icaraí Portal SCDN - Porque a informação não para!",
-      "term": "\"Ecovias Noroeste\" | \"Ecovias Noroeste\" obras",
-      "category": "obras/interdição",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-21T04:33:09.024237+00:00"
-    },
-    {
-      "id": "31321ea81456e987845a5954bad128af69c47ea35ef5a0a803d25dad305777aa",
-      "title": "Serra de Santa Maria é interditada após chuva de 70 milímetros - Portal SCDN - Porque a informação não para!",
-      "source": "Portal SCDN - Porque a informação não para!",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZHFEeldZSFUzVEFtTzR0UThtdjU2ZmxkWjNDWTFhSTE1NXJQbUp5TTRkOUFOVGtsN2l1VE9WeUxkRElzbWp5U3BjQzNUa3F3NFkwNmtubVZYb1I4NnJ4UTAyWnlXQTdEd2o3ZHZPVUhPMWVQb1o0SloxaWJPX1pQQ1o0NnhBeGdOLU5mSTB3dEFkQXc5blU2QlRlNzJnRzZUekFr?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-20T09:46:10+00:00",
-      "published_raw": "Sun, 20 Dec 2026 09:46:10 GMT",
-      "snippet": "Serra de Santa Maria é interditada após chuva de 70 milímetros Portal SCDN - Porque a informação não para!",
-      "term": "\"Ecovias Noroeste\" | \"Ecovias Noroeste\" interdição",
-      "category": "geral",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-21T04:33:09.024422+00:00"
+      "collected_at": "2026-12-21T13:44:34.133710+00:00"
     }
   ]
 }
