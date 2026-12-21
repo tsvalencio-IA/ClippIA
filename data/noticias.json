@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T13:44:48.199112+00:00",
+  "updated_at": "2026-12-21T14:02:56.788582+00:00",
   "period": "24h",
   "period_hours": 24,
   "total": 10,
@@ -46,6 +46,23 @@
   ],
   "items": [
     {
+      "id": "e4bddade5bda3002f0060a60b2f2fcd3c0b993370967ec33e471fae421e954b9",
+      "title": "Obras nas rodovias da região param na véspera e no Natal - Diário de Olímpia",
+      "source": "Diário de Olímpia",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPU29XRm9tRVQ0QVU3blk3YWpUWWdVNks2czdocjl3NXJyalZzSGRTMlZWSEtrNzZHQi1aSF83LXBpNXZqcm9sQjZPSUJpemVyN2k3YjZSUlFweWVmV21IWkd2WkJLSTBMVjAtcW5QWDE1bmJQTzZ4NnZHVTRfRHRKUHJOUS1PcDV2OWRuMFg0cEpURVJEUVcwTzhNREZRZw?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-21T13:48:03+00:00",
+      "published_raw": "Mon, 21 Dec 2026 13:48:03 GMT",
+      "snippet": "Obras nas rodovias da região param na véspera e no Natal Diário de Olímpia",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" interdição | \"Ecovias Noroeste\" obras | \"SP-310\" \"Ecovias Noroeste\" | \"SP-323\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\"",
+      "category": "obras/interdição",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-21T14:02:40.994106+00:00"
+    },
+    {
       "id": "fcbbecc6a71b16a79b74ccf1560cc9928e4261f64724c9d97ccb00bffd3e41d0",
       "title": "Ecovias Noroeste Paulista informa cronograma de obras de 21/12 a 27/12/2026 - Jornal Primeira Página",
       "source": "Jornal Primeira Página",
@@ -60,7 +77,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-21T13:44:32.541743+00:00"
+      "collected_at": "2026-12-21T14:02:40.993966+00:00"
     },
     {
       "id": "0530b0ce10e0c7ffbdb2c1cc28489524f2f50d514e61d1bf841539e16fc97e3c",
@@ -77,7 +94,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-21T13:44:34.133406+00:00"
+      "collected_at": "2026-12-21T14:02:42.632317+00:00"
     },
     {
       "id": "ae6ef824a67e8b06aafd6f2cc99174778c1df4b0b8977b5982b8c5deedea5efd",
@@ -94,24 +111,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-21T13:44:34.133574+00:00"
-    },
-    {
-      "id": "7a24f89323ba134b3b1d81a5efdb62526e2a52c46506a9774471b9303b055bac",
-      "title": "Colisão traseira deixa vítima fatal na Washington Luís - São Carlos Agora",
-      "source": "São Carlos Agora",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWUszeHgwQUZvYlJsZnRGUFl4Z1VZYWo5M3B6cWVNVldSVk5weGJIbUlYUmFsWXNUVFZnUkFYdDZDTzZFbzRkVDc0anJKdGphWXR2WFI3YUo1UFNWcXpqZmJDMDZsZWJUbmRWNUg2Vm1LN3poTWVUeE5iSkx5SmN0ZGZQRExaTnZvSUNveUF6bzBMY05nNnpidW5PNS1xNFJGZEdoNmZkWXdJeWdkU0RGSQ?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-21T09:03:00+00:00",
-      "published_raw": "Mon, 21 Dec 2026 09:03:00 GMT",
-      "snippet": "Colisão traseira deixa vítima fatal na Washington Luís São Carlos Agora",
-      "term": "\"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"SP-310\" \"Ecovias Noroeste\"",
-      "category": "geral",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-21T13:44:34.133646+00:00"
+      "collected_at": "2026-12-21T14:02:42.632676+00:00"
     },
     {
       "id": "6af6515ac220bb351dc2a669f38df2aca541ee69b95288b1e766e4b53cc0b76a",
@@ -128,7 +128,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-21T13:44:32.541851+00:00"
+      "collected_at": "2026-12-21T14:02:40.994359+00:00"
     },
     {
       "id": "d7d37ee9fe993142bdac721932b5fe79377e08078549940d3113ec193d6e07b3",
@@ -145,7 +145,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-21T13:44:32.541806+00:00"
+      "collected_at": "2026-12-21T14:02:40.994232+00:00"
     },
     {
       "id": "1f9eb3e8c7eee305fd9fb19efc539bb02cc1d9c7b4378accce02e66cba4055f4",
@@ -162,7 +162,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-21T13:44:34.133610+00:00"
+      "collected_at": "2026-12-21T14:02:42.632745+00:00"
     },
     {
       "id": "4ba17079532b6fb02ebb4fcef7e179b8a8e8f467b9f01a51f9790bf4cfb6501d",
@@ -179,7 +179,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-21T13:44:34.133534+00:00"
+      "collected_at": "2026-12-21T14:02:42.632596+00:00"
     },
     {
       "id": "887f209c4d5cd4f41c730fe6c2b8fc2fad1e42b3a80732a9fd12365a980bb56c",
@@ -196,7 +196,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-21T13:44:34.133757+00:00"
+      "collected_at": "2026-12-21T14:02:42.632810+00:00"
     },
     {
       "id": "f7a19c6a6a4ec20517e2c6883d82b5db3c9cc5f664d590f99d912ad4636e33d4",
@@ -213,7 +213,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-21T13:44:34.133710+00:00"
+      "collected_at": "2026-12-21T14:02:42.632876+00:00"
     }
   ]
 }
