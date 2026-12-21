@@ -1,16 +1,11 @@
 {
-  "updated_at": "2026-12-21T00:00:14.373620+00:00",
+  "updated_at": "2026-12-21T03:44:37.555016+00:00",
   "period": "24h",
   "period_hours": 24,
-  "total": 5,
+  "total": 7,
   "total_images": 0,
-  "new_items": 5,
-  "errors": [
-    {
-      "termo": "\"Ecovias Noroeste Paulista\" \"Free Flow\"",
-      "erro": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "new_items": 7,
+  "errors": [],
   "terms": [
     "\"Ecovias Noroeste Paulista\"",
     "\"EcoNoroeste\"",
@@ -51,6 +46,40 @@
   ],
   "items": [
     {
+      "id": "1f9eb3e8c7eee305fd9fb19efc539bb02cc1d9c7b4378accce02e66cba4055f4",
+      "title": "Batida entre Gol e Polo mata uma pessoa na Washington Luís - Araraquara News",
+      "source": "Araraquara News",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORjYydnhNVUtLMkZQclJtY1I4NDAycUkwbVoyNVZITEtyU0VzNG9FS0dQOHptU0dpSGZVWFN3d0RQZWEwTHdya0xOc1dkdzZaUmhuZ2ZJeDNhSUMxOXE3Z2pDSDZ1TXVMemc4OG0tNHZnR0hON2pSZnhoaTh3NDJ3eWtzaWZVdUVlT2s1dkpzcUFUQ2JWZkhzU2g4djVCMm5pTVE?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-21T02:51:00+00:00",
+      "published_raw": "Mon, 21 Dec 2026 02:51:00 GMT",
+      "snippet": "Batida entre Gol e Polo mata uma pessoa na Washington Luís Araraquara News",
+      "term": "\"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\"",
+      "category": "geral",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-21T03:44:19.787551+00:00"
+    },
+    {
+      "id": "4ba17079532b6fb02ebb4fcef7e179b8a8e8f467b9f01a51f9790bf4cfb6501d",
+      "title": "Batida entre Gol e Polo mata uma pessoa na Washington Luís em Araraquara - Araraquara Agora",
+      "source": "Araraquara Agora",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcUQtakpjZ3Y0aXh2X2dNTmlmRlBnMFRPb01TREFGRlQ4TzJvbWtfTFR3V3ZIVG1LdXBGcHctdXJ5eFVJcm5wRkdpbFNRTVFQZzBDcldic05YNUJQR1NVSTVmd0N2eEhDeFhuZFZQbGp1RWVFSDItdHF5V0hTXzI1UEM2R20yZ0RaSE5FazMtal95Q1pfSGhwNGdsMTZfT1FIQXRQUnZVRzlEM2hGdzU5VnZERkY?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-21T02:36:37+00:00",
+      "published_raw": "Mon, 21 Dec 2026 02:36:37 GMT",
+      "snippet": "Batida entre Gol e Polo mata uma pessoa na Washington Luís em Araraquara Araraquara Agora",
+      "term": "\"Ecovias Noroeste\" | \"Ecovias Noroeste\" ARTESP | \"Ecovias Noroeste\" acidente | \"SP-310\" \"Ecovias Noroeste\"",
+      "category": "geral",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-21T03:44:19.787512+00:00"
+    },
+    {
       "id": "887f209c4d5cd4f41c730fe6c2b8fc2fad1e42b3a80732a9fd12365a980bb56c",
       "title": "Acidente deixa uma pessoa morta e outra ferida na Washington Luís - São Carlos Agora",
       "source": "São Carlos Agora",
@@ -65,7 +94,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-20T23:59:58.849092+00:00"
+      "collected_at": "2026-12-21T03:44:19.787614+00:00"
     },
     {
       "id": "f7a19c6a6a4ec20517e2c6883d82b5db3c9cc5f664d590f99d912ad4636e33d4",
@@ -82,7 +111,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-20T23:59:58.849055+00:00"
+      "collected_at": "2026-12-21T03:44:19.787655+00:00"
     },
     {
       "id": "62ab7faa6aeb99615c5d481f572bb54fd32ceb48e3c6db76b01b7f70578c42dd",
@@ -99,7 +128,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-20T23:59:56.997371+00:00"
+      "collected_at": "2026-12-21T03:44:18.149332+00:00"
     },
     {
       "id": "c98856ae8cba9a5479779ee5bdaad160dacca6865e405c4f19240ba81310a8eb",
@@ -116,7 +145,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-20T23:59:58.848892+00:00"
+      "collected_at": "2026-12-21T03:44:19.787358+00:00"
     },
     {
       "id": "31321ea81456e987845a5954bad128af69c47ea35ef5a0a803d25dad305777aa",
@@ -133,7 +162,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-20T23:59:58.849017+00:00"
+      "collected_at": "2026-12-21T03:44:19.787468+00:00"
     }
   ]
 }
