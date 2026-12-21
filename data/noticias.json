@@ -1,11 +1,16 @@
 {
-  "updated_at": "2026-12-20T21:00:37.517786+00:00",
+  "updated_at": "2026-12-21T00:00:14.373620+00:00",
   "period": "24h",
   "period_hours": 24,
-  "total": 4,
+  "total": 5,
   "total_images": 0,
-  "new_items": 4,
-  "errors": [],
+  "new_items": 5,
+  "errors": [
+    {
+      "termo": "\"Ecovias Noroeste Paulista\" \"Free Flow\"",
+      "erro": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "terms": [
     "\"Ecovias Noroeste Paulista\"",
     "\"EcoNoroeste\"",
@@ -46,6 +51,23 @@
   ],
   "items": [
     {
+      "id": "887f209c4d5cd4f41c730fe6c2b8fc2fad1e42b3a80732a9fd12365a980bb56c",
+      "title": "Acidente deixa uma pessoa morta e outra ferida na Washington Luís - São Carlos Agora",
+      "source": "São Carlos Agora",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNGJQcVVkRE5raFRXS2M2VTAzS212elFVYi1PRTRRQXFyR2xFU0hSUUFxTEZ0TUtjeGdMcWVzbXFxSnNvR3ltc3g4NTVhV2t0LWVSQ1haU2NJUTAtZWJOQkZXVVJ5U0NsZDZZOWM5T0pGb2lkdzdKYTA4TmQ1YmY5ZDZiaUk4VnJHSHJlNkItRXdReVVYZjAySGtwQUJDbExod3ZINE1mSVYyZ0VUSjBsd0taX3huZUY4NnNrZFZyaw?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-20T22:04:00+00:00",
+      "published_raw": "Sun, 20 Dec 2026 22:04:00 GMT",
+      "snippet": "Acidente deixa uma pessoa morta e outra ferida na Washington Luís São Carlos Agora",
+      "term": "\"Ecovias Noroeste\" | \"Ecovias Noroeste\" ARTESP | \"Ecovias Noroeste\" acidente | \"SP-310\" \"Ecovias Noroeste\"",
+      "category": "acidente/risco",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-20T23:59:58.849092+00:00"
+    },
+    {
       "id": "f7a19c6a6a4ec20517e2c6883d82b5db3c9cc5f664d590f99d912ad4636e33d4",
       "title": "Homem morre após carro bater em árvore na Washington Luís em Matão - Araraquara Agora",
       "source": "Araraquara Agora",
@@ -60,7 +82,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-20T21:00:22.107986+00:00"
+      "collected_at": "2026-12-20T23:59:58.849055+00:00"
     },
     {
       "id": "62ab7faa6aeb99615c5d481f572bb54fd32ceb48e3c6db76b01b7f70578c42dd",
@@ -77,7 +99,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-20T21:00:20.388889+00:00"
+      "collected_at": "2026-12-20T23:59:56.997371+00:00"
     },
     {
       "id": "c98856ae8cba9a5479779ee5bdaad160dacca6865e405c4f19240ba81310a8eb",
@@ -94,7 +116,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-20T21:00:22.107781+00:00"
+      "collected_at": "2026-12-20T23:59:58.848892+00:00"
     },
     {
       "id": "31321ea81456e987845a5954bad128af69c47ea35ef5a0a803d25dad305777aa",
@@ -111,7 +133,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-20T21:00:22.107932+00:00"
+      "collected_at": "2026-12-20T23:59:58.849017+00:00"
     }
   ]
 }
