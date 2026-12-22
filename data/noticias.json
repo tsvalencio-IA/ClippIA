@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-21T22:20:53.099832+00:00",
+  "updated_at": "2026-12-22T04:44:29.914449+00:00",
   "period": "24h",
   "period_hours": 24,
-  "total": 18,
+  "total": 21,
   "total_images": 0,
-  "new_items": 18,
+  "new_items": 21,
   "errors": [],
   "terms": [
     "\"Ecovias Noroeste Paulista\"",
@@ -60,7 +60,41 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-21T22:20:36.312512+00:00"
+      "collected_at": "2026-12-22T04:44:12.182618+00:00"
+    },
+    {
+      "id": "1d17aa7c8b545941edfaa262b2dfda5ca0b3e472bb32d93d0787d28f4b33e05b",
+      "title": "1,3 milhão de veículos devem circular na região no fim de ano - Araraquara News",
+      "source": "Araraquara News",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTnFYN1Y5RE9iSk9lWElRTTVONGlCZ25WazR2MjN2Vms4QmFYeWpKSWdtZU1OLUQ1OHNVRGJETTVLVEFRU0pXOElFV3g2eUQyZWhuTkcyVktmdERWd2YwMWJWZWlKbldBelYyNE9FRWdmdXJyeHhMZWwySlJ3ZnAtUkZxeHZMNS00Sk1pQkpzdkNKaVpBbkNEZU82eVdpa1lpZENBMF9R?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-21T19:12:00+00:00",
+      "published_raw": "Mon, 21 Dec 2026 19:12:00 GMT",
+      "snippet": "1,3 milhão de veículos devem circular na região no fim de ano Araraquara News",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\" | \"SP-323\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\"",
+      "category": "geral",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-22T04:44:12.182755+00:00"
+    },
+    {
+      "id": "b67f721e7cfcf09b9328b7645ccb61ba5d16fe5b9cc8b885ee8b5512685c2fe2",
+      "title": "Rodovias da região de Rio Preto devem receber 106 mil veículos no Natal - Gazeta de Rio Preto",
+      "source": "Gazeta de Rio Preto",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTdMZ2piOWl6SGVTUEFrN3hMTVRjT0dmX0Y1X2RkM2std191MDhxRFZJQVRmb2FpaTFVakpKU1BoV19FNXJNSkxORVVBaENXbFduUW5hem9XY3pGdmRtdUZHNjBZdUdldjczcmozc0FJUjlRNGZ2NnVkTDdvRVQ1dUl4QTdFdnRmMWphbE1IQWFTRWd2YVN0R21HWURucUU2YzBnM3Qxb3JwZ0ow?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-21T18:44:59+00:00",
+      "published_raw": "Mon, 21 Dec 2026 18:44:59 GMT",
+      "snippet": "Rodovias da região de Rio Preto devem receber 106 mil veículos no Natal Gazeta de Rio Preto",
+      "term": "\"SP-323\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\"",
+      "category": "geral",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22SP-323%22%20%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-22T04:44:27.711569+00:00"
     },
     {
       "id": "f78d5d881cbf17b8e7c5e9dd33833cd9ce297b8f8e417f00e903f24e0467d96b",
@@ -71,13 +105,13 @@
       "published": "2026-12-21T18:40:14+00:00",
       "published_raw": "Mon, 21 Dec 2026 18:40:14 GMT",
       "snippet": "1,3 milhão de veículos devem circular em rodovias da região de Araraquara Araraquara Agora",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\" | \"SP-323\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\"",
+      "term": "\"Ecovias Noroeste\"",
       "category": "geral",
       "image_url": "",
       "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-21T22:20:36.312659+00:00"
+      "collected_at": "2026-12-22T04:44:13.935568+00:00"
     },
     {
       "id": "d730f3940301e53431dc1159f30abc6778c3f038c0c00d82d7f37e754eaf6b21",
@@ -88,13 +122,30 @@
       "published": "2026-12-21T18:39:51+00:00",
       "published_raw": "Mon, 21 Dec 2026 18:39:51 GMT",
       "snippet": "Mais de 208 mil veículos devem passar pela Washington Luís entre Natal e Ano Novo Gazeta do Interior",
-      "term": "\"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" trânsito",
-      "category": "obras/interdição",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\"",
+      "category": "geral",
       "image_url": "",
       "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20obras%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-21T22:20:46.893236+00:00"
+      "collected_at": "2026-12-22T04:44:12.182805+00:00"
+    },
+    {
+      "id": "a9a53f1c74bbb594b9da19ec0e253f284494fbc698718d2d0ed7b74f509e6f53",
+      "title": "Natal e Ano Novo devem levar cerca de 1,3 milhão de veículos para as rodovias - Portal SCDN - Porque a informação não para!",
+      "source": "Portal SCDN - Porque a informação não para!",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYnJzbDVSWVNQbFo0bF9WaVFhaElPazVxSGpCSHNONV9NR2JMSExieWJWYk0zbmRzc3pSUElFSGlLeVJsVk1MZEpIOTBVenpub0xTdWRKX3l5Y1hyZ3hWMWZUNU5FUGdhUl8yTjFVeFdmTWVtZTVNOUVCVGV5WDl4UG5QMXZkZExsRkdXNXF6U2xuSTU5bmlqcUtKdlc5TWl2TDYtaWNoVDhkZGNjMUdNalF4Q1RrZw?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-21T18:36:27+00:00",
+      "published_raw": "Mon, 21 Dec 2026 18:36:27 GMT",
+      "snippet": "Natal e Ano Novo devem levar cerca de 1,3 milhão de veículos para as rodovias Portal SCDN - Porque a informação não para!",
+      "term": "\"Ecovias Noroeste\" acidente",
+      "category": "acidente/risco",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20acidente%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-22T04:44:24.681762+00:00"
     },
     {
       "id": "dae594c279cd09993c75c02ec1c59f64170aafcbff4d02608917f2f68a7f39a1",
@@ -111,7 +162,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20tr%C3%A2nsito%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-21T22:20:48.780833+00:00"
+      "collected_at": "2026-12-22T04:44:25.303853+00:00"
     },
     {
       "id": "043e52441f40975381cea3c1ec294101b7d53277addb23d6f97a48c4b269a734",
@@ -128,7 +179,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-21T22:20:36.312610+00:00"
+      "collected_at": "2026-12-22T04:44:12.182709+00:00"
     },
     {
       "id": "bd0eb7112e9eb9bac32e294ea633691df9ece3911474475879f3a7ac40506b46",
@@ -139,13 +190,30 @@
       "published": "2026-12-21T15:31:21+00:00",
       "published_raw": "Mon, 21 Dec 2026 15:31:21 GMT",
       "snippet": "Carros elétricos ficam sem carga na rodovia e condutor pode ser multado Estradas",
-      "term": "\"EcoRodovias\" \"Ecovias Noroeste\" | \"Ecovias Noroeste Paulista\" \"Free Flow\" | \"Ecovias Noroeste\" multa | \"Ecovias Noroeste\" trânsito | \"Free Flow\" \"Ecovias Noroeste\"",
-      "category": "free flow",
+      "term": "\"EcoRodovias\" \"Ecovias Noroeste\" | \"Ecovias Noroeste\" multa | \"Ecovias Noroeste\" trânsito",
+      "category": "pedágio",
       "image_url": "",
       "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20%22Free%20Flow%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20multa%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-21T22:20:38.510325+00:00"
+      "collected_at": "2026-12-22T04:44:21.160980+00:00"
+    },
+    {
+      "id": "583dcff013bf076ac2c0b650cbcc1707cc6359547d5fb437e90c0e75c033f540",
+      "title": "Carros elétricos ficam sem carga na rodovia e condutor ser multado - Estradas",
+      "source": "Estradas",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSzExQ3E1ZlgxTDNIdml5QjY4N0x6UHozbFNBdTVlODU2MDZGUG1VWndIN2NQd1p2ajRtUE9fNFNRd3VSLTVjWFdOVWVCY0owNUx5SElUcy1ZaDM4NVFjYUlWb2F2NUJvU1hzX0pQczUwVVpzN2JuS0llallCNTBVd1BkamxTZ0lwUElGU3d0Wk1zeWpycnc?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-21T15:31:21+00:00",
+      "published_raw": "Mon, 21 Dec 2026 15:31:21 GMT",
+      "snippet": "Carros elétricos ficam sem carga na rodovia e condutor ser multado Estradas",
+      "term": "\"Ecovias Noroeste\" obras",
+      "category": "pedágio",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20obras%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-22T04:44:23.462064+00:00"
     },
     {
       "id": "e9d888a753093ed94fc1258d8f31b024e1a4c9a21a2cd7ea0b4c2baabeb24b91",
@@ -156,13 +224,13 @@
       "published": "2026-12-21T14:57:59+00:00",
       "published_raw": "Mon, 21 Dec 2026 14:57:59 GMT",
       "snippet": "Rodovias da Ecovias Noroeste Paulista têm esquema especial de obras no Natal Estradas",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste Paulista\" \"Free Flow\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" interdição | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" reajuste | \"Ecovias Noroeste\" trânsito | \"Free Flow\" \"Ecovias Noroeste\" | \"SP-310\" \"Ecovias Noroeste\" | \"SP-323\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\"",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" interdição | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" reajuste | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\" | \"SP-323\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\"",
       "category": "obras/interdição",
       "image_url": "",
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-21T22:20:36.312400+00:00"
+      "collected_at": "2026-12-22T04:44:12.182478+00:00"
     },
     {
       "id": "87dff9e109bc2913327b5f25d559b67c5f7f0b48e246d2e22ee56ac8ed1db753",
@@ -173,13 +241,13 @@
       "published": "2026-12-21T13:58:21+00:00",
       "published_raw": "Mon, 21 Dec 2026 13:58:21 GMT",
       "snippet": "Washington Luís terá obras e interdições em São Carlos na semana do Natal; veja os dias de suspensão dos São Carlos em Rede",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" obras | \"SP-310\" \"Ecovias Noroeste\" | \"SP-323\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\"",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\" | \"SP-323\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\"",
       "category": "obras/interdição",
       "image_url": "",
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-21T22:20:36.312712+00:00"
+      "collected_at": "2026-12-22T04:44:12.182859+00:00"
     },
     {
       "id": "b07395dd8b32f787dbcb0ad11c02c197ca9dca8a1c6e9b8a39586762407312ca",
@@ -190,13 +258,13 @@
       "published": "2026-12-21T13:57:01+00:00",
       "published_raw": "Mon, 21 Dec 2026 13:57:01 GMT",
       "snippet": "Ecovias Noroeste Paulista informa cronograma de obras de 21/12 a 27/12/2026 Portal SCDN - Porque a informação não para!",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" obras | \"SP-310\" \"Ecovias Noroeste\" | \"SP-323\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\"",
-      "category": "obras/interdição",
+      "term": "\"Ecovias Noroeste\" acidente | \"SP-326\" \"Ecovias Noroeste\"",
+      "category": "acidente/risco",
       "image_url": "",
       "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20acidente%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-21T22:20:36.312336+00:00"
+      "collected_at": "2026-12-22T04:44:24.681678+00:00"
     },
     {
       "id": "e4bddade5bda3002f0060a60b2f2fcd3c0b993370967ec33e471fae421e954b9",
@@ -213,7 +281,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-21T22:20:36.312566+00:00"
+      "collected_at": "2026-12-22T04:44:12.182668+00:00"
     },
     {
       "id": "86c1e51ee333745d0568685248777cbd37e3bab6d40ef79452c6e81a182d4f42",
@@ -224,13 +292,13 @@
       "published": "2026-12-21T13:25:47+00:00",
       "published_raw": "Mon, 21 Dec 2026 13:25:47 GMT",
       "snippet": "Manutenções na MG-050 têm ‘Pare-e-Siga’ e interdição de faixa, nesta semana Estradas",
-      "term": "\"Ecovias Noroeste Paulista\" \"Free Flow\" | \"Ecovias Noroeste\" interdição | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" trânsito | \"Free Flow\" \"Ecovias Noroeste\"",
-      "category": "free flow",
+      "term": "\"Ecovias Noroeste\" interdição | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" trânsito",
+      "category": "obras/interdição",
       "image_url": "",
       "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20%22Free%20Flow%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20obras%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-21T22:20:38.510374+00:00"
+      "collected_at": "2026-12-22T04:44:23.462030+00:00"
     },
     {
       "id": "ae3091c21f2719c3d810a74437fe8f9075a75bfd8ad7ecb8ce35d2d1f586dd8c",
@@ -247,7 +315,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20acidente%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-21T22:20:48.204318+00:00"
+      "collected_at": "2026-12-22T04:44:24.681713+00:00"
     },
     {
       "id": "fcbbecc6a71b16a79b74ccf1560cc9928e4261f64724c9d97ccb00bffd3e41d0",
@@ -258,13 +326,13 @@
       "published": "2026-12-21T13:07:12+00:00",
       "published_raw": "Mon, 21 Dec 2026 13:07:12 GMT",
       "snippet": "Ecovias Noroeste Paulista informa cronograma de obras de 21/12 a 27/12/2026 Jornal Primeira Página",
-      "term": "\"Ecovias Noroeste\" interdição | \"Ecovias Noroeste\" reajuste | \"Ecovias Noroeste\" trânsito",
-      "category": "pedágio",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" interdição | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" reajuste | \"SP-310\" \"Ecovias Noroeste\" | \"SP-323\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\"",
+      "category": "obras/interdição",
       "image_url": "",
       "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20reajuste%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-21T22:20:46.307757+00:00"
+      "collected_at": "2026-12-22T04:44:12.182548+00:00"
     },
     {
       "id": "0530b0ce10e0c7ffbdb2c1cc28489524f2f50d514e61d1bf841539e16fc97e3c",
@@ -281,7 +349,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20acidente%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-21T22:20:48.204209+00:00"
+      "collected_at": "2026-12-22T04:44:24.681623+00:00"
     },
     {
       "id": "ae6ef824a67e8b06aafd6f2cc99174778c1df4b0b8977b5982b8c5deedea5efd",
@@ -292,13 +360,13 @@
       "published": "2026-12-21T09:42:01+00:00",
       "published_raw": "Mon, 21 Dec 2026 09:42:01 GMT",
       "snippet": "Domingo trágico na Washington Luís: acidentes, mortos e feridos - São Carlos em Rede São Carlos em Rede",
-      "term": "\"Ecovias Noroeste\" acidente",
+      "term": "\"Ecovias Noroeste\" acidente | \"SP-310\" \"Ecovias Noroeste\"",
       "category": "acidente/risco",
       "image_url": "",
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20acidente%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-21T22:20:48.204558+00:00"
+      "collected_at": "2026-12-22T04:44:24.681891+00:00"
     },
     {
       "id": "6af6515ac220bb351dc2a669f38df2aca541ee69b95288b1e766e4b53cc0b76a",
@@ -315,7 +383,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20acidente%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-21T22:20:48.204416+00:00"
+      "collected_at": "2026-12-22T04:44:24.681852+00:00"
     },
     {
       "id": "d7d37ee9fe993142bdac721932b5fe79377e08078549940d3113ec193d6e07b3",
@@ -326,30 +394,13 @@
       "published": "2026-12-21T07:20:11+00:00",
       "published_raw": "Mon, 21 Dec 2026 07:20:11 GMT",
       "snippet": "Hyundai Azera capota na Washington Luís em São Carlos - São Carlos no Toque São Carlos no Toque",
-      "term": "\"Ecovias Noroeste\" acidente",
+      "term": "\"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" trânsito",
       "category": "acidente/risco",
       "image_url": "",
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20acidente%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-21T22:20:48.204368+00:00"
-    },
-    {
-      "id": "4ba17079532b6fb02ebb4fcef7e179b8a8e8f467b9f01a51f9790bf4cfb6501d",
-      "title": "Batida entre Gol e Polo mata uma pessoa na Washington Luís em Araraquara - Araraquara Agora",
-      "source": "Araraquara Agora",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcUQtakpjZ3Y0aXh2X2dNTmlmRlBnMFRPb01TREFGRlQ4TzJvbWtfTFR3V3ZIVG1LdXBGcHctdXJ5eFVJcm5wRkdpbFNRTVFQZzBDcldic05YNUJQR1NVSTVmd0N2eEhDeFhuZFZQbGp1RWVFSDItdHF5V0hTXzI1UEM2R20yZ0RaSE5FazMtal95Q1pfSGhwNGdsMTZfT1FIQXRQUnZVRzlEM2hGdzU5VnZERkY?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-21T02:36:37+00:00",
-      "published_raw": "Mon, 21 Dec 2026 02:36:37 GMT",
-      "snippet": "Batida entre Gol e Polo mata uma pessoa na Washington Luís em Araraquara Araraquara Agora",
-      "term": "\"Ecovias Noroeste\" ARTESP | \"Ecovias Noroeste\" acidente | \"SP-310\" \"Ecovias Noroeste\"",
-      "category": "acidente/risco",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20acidente%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-21T22:20:48.204602+00:00"
+      "collected_at": "2026-12-22T04:44:24.681809+00:00"
     }
   ]
 }
