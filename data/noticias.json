@@ -1,132 +1,11 @@
 {
-  "updated_at": "2026-12-23T09:23:20.135148+00:00",
+  "updated_at": "2026-12-23T09:29:33.021349+00:00",
   "period": "24h",
   "period_hours": 24,
-  "total": 0,
+  "total": 10,
   "total_images": 0,
-  "new_items": 0,
-  "errors": [
-    {
-      "termo": "\"Ecovias Noroeste Paulista\"",
-      "erro": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "termo": "\"EcoNoroeste\"",
-      "erro": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "termo": "\"Econoroeste\"",
-      "erro": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "termo": "\"Ecovias Noroeste\"",
-      "erro": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "termo": "\"Ecovias Noroeste Paulista\" \"Free Flow\"",
-      "erro": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "termo": "\"Free Flow\" \"Ecovias Noroeste\"",
-      "erro": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "termo": "\"freeflow\" \"Ecovias Noroeste\"",
-      "erro": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "termo": "\"pedágio inteligente\" \"Ecovias Noroeste\"",
-      "erro": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "termo": "\"pedágio digital\" \"Ecovias Noroeste\"",
-      "erro": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "termo": "\"pedágio eletrônico\" \"Ecovias Noroeste\"",
-      "erro": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "termo": "\"pedágio sem cancela\" \"Ecovias Noroeste\"",
-      "erro": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "termo": "\"pórtico\" \"Ecovias Noroeste\"",
-      "erro": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "termo": "\"cobrança por placa\" \"Ecovias Noroeste\"",
-      "erro": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "termo": "\"Ecovias Noroeste\" TAG",
-      "erro": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "termo": "\"Ecovias Noroeste\" DUF",
-      "erro": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "termo": "\"Ecovias Noroeste\" multa",
-      "erro": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "termo": "\"Ecovias Noroeste\" reclamação",
-      "erro": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "termo": "\"Ecovias Noroeste\" tarifa",
-      "erro": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "termo": "\"Ecovias Noroeste\" reajuste",
-      "erro": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "termo": "\"Ecovias Noroeste\" obras",
-      "erro": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "termo": "\"Ecovias Noroeste\" interdição",
-      "erro": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "termo": "\"Ecovias Noroeste\" acidente",
-      "erro": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "termo": "\"Ecovias Noroeste\" trânsito",
-      "erro": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "termo": "\"Ecovias Noroeste\" ARTESP",
-      "erro": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "termo": "\"EcoRodovias\" \"Ecovias Noroeste\"",
-      "erro": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "termo": "\"SP-310\" \"Ecovias Noroeste\"",
-      "erro": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "termo": "\"SP-323\" \"Ecovias Noroeste\"",
-      "erro": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "termo": "\"SP-326\" \"Ecovias Noroeste\"",
-      "erro": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "termo": "\"SP-333\" \"Ecovias Noroeste\"",
-      "erro": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "termo": "\"SP-351\" \"Ecovias Noroeste\"",
-      "erro": "HTTP Error 503: Service Unavailable"
-    }
-  ],
+  "new_items": 10,
+  "errors": [],
   "terms": [
     "\"Ecovias Noroeste Paulista\"",
     "\"EcoNoroeste\"",
@@ -165,5 +44,176 @@
     "Imagens dependem de metadados disponíveis nas fontes.",
     "Revisão humana obrigatória antes de publicar."
   ],
-  "items": []
+  "items": [
+    {
+      "id": "e7521d4edbc32ab40dafa68f6567022aa98a94b62e7d7c9ea7c4b9cf1f4caa98",
+      "title": "Destinos mais procurados para o Natal têm São Paulo em destaque - Mobilidade Sampa",
+      "source": "Mobilidade Sampa",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRnRaOFhwUlNWdnhybWtxb2Z0Skc1TGNhLUpFa2dSemN6Vk1PbkY0YmplbTdESG5HWnp5OWN1dEFuejNvTEJtQ0N6eTJVaGxPTXVkVWNZQzd1VS1TY2VJY1FoY0Y2SVNQTVl2X3JXVXBPTTJrOWxQUXpmOXJVOG50OGs3aFFMbDg?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-22T20:09:17+00:00",
+      "published_raw": "Tue, 22 Dec 2026 20:09:17 GMT",
+      "snippet": "Destinos mais procurados para o Natal têm São Paulo em destaque Mobilidade Sampa",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" obras",
+      "category": "geral",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-23T09:29:17.441872+00:00"
+    },
+    {
+      "id": "d730f3940301e53431dc1159f30abc6778c3f038c0c00d82d7f37e754eaf6b21",
+      "title": "Mais de 208 mil veículos devem passar pela Washington Luís entre Natal e Ano Novo - Gazeta do Interior",
+      "source": "Gazeta do Interior",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZThTd3BaZjNqZlQycFNLSTJ4RzZkNVBlb1AzWU1wWWJFLWN4ZTVSMFJpOFdKdUJKNDU5cmE3bHBSTFNiRUZ1TDhVRU9TWUZxWkdOMXVDTzk1cl95MjlIZE5Za0NnMDhvZ1Y5bXVOMWJpWXpNVkxPSWh0RFBjcTJVTXRKTGU4MldUSmRBbkxIUjNNZzZ4Mi1FVGJoSjM5VVZUV3dEMm91bjRQWVpQN0FHdkJXOFJFMEswZlc0WkNDX21NeFnSAcMBQVVfeXFMTmU4U3dwWmYzamZUMnBTS0kyeEc2ZDVQZW9QM1lNcFliRS1jeGU1UjBSaThXSnVCSjQ1OXJhN2xwUkxTYkVGdUw4VUVPU1lGcVpHTjF1Q085NXJfeTI5SGROWWtDZzA4b2dWOW11TjFiaVl6TVZMT0lodERQY3EyVU10SkxlODJXVEpkQW5MSFIzTWc2eDItRVRiaEozOVVWVFd3RDJvdW40UFlaUDdBR3ZCVzhSRTBLMGZXNFpDQ19tTXhZ?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-22T19:18:32+00:00",
+      "published_raw": "Tue, 22 Dec 2026 19:18:32 GMT",
+      "snippet": "Mais de 208 mil veículos devem passar pela Washington Luís entre Natal e Ano Novo Gazeta do Interior",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"SP-310\" \"Ecovias Noroeste\"",
+      "category": "geral",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-23T09:29:17.441826+00:00"
+    },
+    {
+      "id": "0a2cb5b41311995910e3476c94b46440939c71bd75cb7a0bc629672c43ab87df",
+      "title": "Natal e Ano Novo devem levar 1,3 milhão de veículos às rodovias da região - Rio Preto Indica",
+      "source": "Rio Preto Indica",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNa3pJNWtVTENINnZjQ3VPSmtXcGRfY0poclRHTmtiSHVsd0VhLWh0UC1Ed0FkUDBtZ0p6R2lIem5iTVFwVjZRMEpNdFdQZjVVTlJfaTRFVkswVlZ6cEVUQkJFOUdTcm9QRzVpY3dTSHlTUGZUTVY1QWpJMnBOaGtMVGVDOWxHZw?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-22T17:56:00+00:00",
+      "published_raw": "Tue, 22 Dec 2026 17:56:00 GMT",
+      "snippet": "Natal e Ano Novo devem levar 1,3 milhão de veículos às rodovias da região Rio Preto Indica",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" obras | \"SP-310\" \"Ecovias Noroeste\" | \"SP-323\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\"",
+      "category": "geral",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-23T09:29:17.441316+00:00"
+    },
+    {
+      "id": "62ba8db3c9e910997942f47970f1752f53d7205a1c4298ed147c2a66e0d8d952",
+      "title": "Obras nas rodovias da Ecovias Noroeste Paulista terão mudanças no Natal - Mobilidade Sampa",
+      "source": "Mobilidade Sampa",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ3F2dkpmRnhhY09td0pWS05way1zSmVNN2g0b3c3MV9XellOSWE3bnF6dzJPN3VxNlBBbzB2dEVvcDJZWndGUjcwUUpqSEJDZUhnQlllckRSbHRmeklaRVJaQmluQWlqZ09WZERwckIyNkxJWWxZWTUwbEpNNldBeXZTTzk?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-22T17:16:41+00:00",
+      "published_raw": "Tue, 22 Dec 2026 17:16:41 GMT",
+      "snippet": "Obras nas rodovias da Ecovias Noroeste Paulista terão mudanças no Natal Mobilidade Sampa",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" interdição | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" reajuste | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\" | \"SP-323\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\"",
+      "category": "obras/interdição",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-23T09:29:17.441556+00:00"
+    },
+    {
+      "id": "9a40d342a553db364ef3cf81ab9e0ecda0be6eca82ca3fc1724e4a9ce9e64619",
+      "title": "Movimento nas rodovias no Natal e Ano Novo - Mobilidade Sampa",
+      "source": "Mobilidade Sampa",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBSd2NJU19ZLUFGVzJQUUJvTm9yMTZwclJveW9lTmlRLXBHWncwV0ZEZDA4dWM2WmZkOVVJblN3cEwwbWVnc3ZkMUZPMF90U0plOWQwaDh6d1ZSNGN6RWZLNlFYcmVfaE1WRGlzbGJ2U1JTMDRuVFdIdVNGaGQ3dw?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-22T17:13:48+00:00",
+      "published_raw": "Tue, 22 Dec 2026 17:13:48 GMT",
+      "snippet": "Movimento nas rodovias no Natal e Ano Novo Mobilidade Sampa",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" reajuste | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\" | \"SP-323\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\" | \"pórtico\" \"Ecovias Noroeste\"",
+      "category": "geral",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-23T09:29:17.441590+00:00"
+    },
+    {
+      "id": "7ca3d9c5bb2efdf8e7356910601dca37179b21edd187288b0acc6fef935842ad",
+      "title": "Operação Verão 2027 prepara linhas 4-Amarela e 5-Lilás para chuvas e calor - Mobilidade Sampa",
+      "source": "Mobilidade Sampa",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdHdvODNsWTNqQnQ3ck5Fa0pQNTA0SkpvVU9qTWRnZVZINnpoRzJXSUU0Sk1CS1Y2QXhWZEhOZzJ2NVFtVE41V293Nm5lRmhZMHFHTEFTbTdESFVPWTR4OFNpaWtjMk5SbGpib2x2UnZWdjNJZkpSZmppUmExalA0dnRPN3NpeWV6R0NmOQ?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-22T17:10:28+00:00",
+      "published_raw": "Tue, 22 Dec 2026 17:10:28 GMT",
+      "snippet": "Operação Verão 2027 prepara linhas 4-Amarela e 5-Lilás para chuvas e calor Mobilidade Sampa",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\"",
+      "category": "geral",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-23T09:29:17.441925+00:00"
+    },
+    {
+      "id": "77a603532af82365dc6cee08d43b25ceca0471bba0ffd484b5524ed233b7f67a",
+      "title": "Obras na Washington Luís têm esquema especial de Natal entre Cedral, Rio Preto e Mirassol - Portal da Cidade - Mirassol / SP",
+      "source": "Portal da Cidade - Mirassol / SP",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPR2Z6UWpwX3BIMTQ0bG5YX3RaSFJyT2lobEhFOS1oSVBGZUlycW95UjBqYllDX3ZfampzY2VWTzRGZlg5eEh6cEk0eXVMRldxbGFsYUNKckV6cEljd1NWNnBKOVY0NXh2V3owb01vemcyaUw0cnJRbTJWSnIxX0JkSjNtR0Z4emRqX3RTWk05ME1lbmtGNUE4UmJtU3pRYnJ3dzRDbkhkTnJLSmcyMG5aRjlfSWU0bVBDZWFMUGQybzdFSXM5MS1PSHQybHZTcVdZUlZqMG90UDNEa2MzeGc?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-22T15:13:00+00:00",
+      "published_raw": "Tue, 22 Dec 2026 15:13:00 GMT",
+      "snippet": "Obras na Washington Luís têm esquema especial de Natal entre Cedral, Rio Preto e Mirassol Portal da Cidade - Mirassol / SP",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\"",
+      "category": "obras/interdição",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-23T09:29:17.441633+00:00"
+    },
+    {
+      "id": "492cbc0293df12db18c1ef65793c7bd80a49474a8d3b1988c35942f7c2a11682",
+      "title": "Rodovias da região de Araraquara devem ter cerca de 2,9 milhões de veículos - Araraquara Agora",
+      "source": "Araraquara Agora",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMjJkQk41Ull3NDh1VTdtcnp3TjlGWkd1UUpjZGRITnM3bjdSX0xFYlBfaV92MWVySlRQVllidEVCTERwOHBMTUktUGRTNk11LU8wbmxUcW9XUWFRSWlyUWlRajNlbXVxd3d4TkNXTHhUd0xsM1BoMUdMdTRGN3dvdzdHZFpqM1lVOHpLRXVsYjAxemxkSWo0S1lFUHJpdHk1T3JXRjd5WTBKSmNvVkVQT2tSUmJQMVlI?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-22T12:00:00+00:00",
+      "published_raw": "Tue, 22 Dec 2026 12:00:00 GMT",
+      "snippet": "Rodovias da região de Araraquara devem ter cerca de 2,9 milhões de veículos Araraquara Agora",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\" | \"SP-323\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\"",
+      "category": "geral",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-23T09:29:17.441669+00:00"
+    },
+    {
+      "id": "d6b63b412c31ac4620758b17927f3ecfda26f7796530043d28dbd2c04daf38d8",
+      "title": "Operação Natal-Ano Novo nas estradas da região de São Carlos e Rio Preto tem previsão de 1,29 milhão de veículos - Estradas",
+      "source": "Estradas",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOalZfc19PTC1ST3pkYl8wZ0NETmZnOWg3ZVR1a1JKUjNNSlNKZ3hhY28xM0lvNi1DUkktVmpDUFpxaW9GWVNaQkY4eDhaQ29iZHN5MDZjSV9pVkNrQ19FNXd5Ul9GaDVMYlZWWUs4MmEwV2JaV0FieUVMSFV3Y2lUM1hLU1hsVERGUnR6bzVUaGdYdWMta1B2S29nM0hkX2k2TkU5TTh6bUxjWDAwNzFkdGx5NEtPai00X243N2c5OGRway1qZHhEQ0tNZXF1bWxjU1E?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-22T11:44:42+00:00",
+      "published_raw": "Tue, 22 Dec 2026 11:44:42 GMT",
+      "snippet": "Operação Natal-Ano Novo nas estradas da região de São Carlos e Rio Preto tem previsão de 1,29 milhão de veículos Estradas",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste Paulista\" \"Free Flow\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" trânsito | \"Free Flow\" \"Ecovias Noroeste\" | \"SP-310\" \"Ecovias Noroeste\" | \"SP-323\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\" | \"pedágio eletrônico\" \"Ecovias Noroeste\"",
+      "category": "geral",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-23T09:29:17.441259+00:00"
+    },
+    {
+      "id": "37af4e05badd8b0d72d9f3d5d76c3c277fb3768f267f071b1aaa3fdaab3d419e",
+      "title": "Natal na estrada: quinta e domingo terão pico nas rodovias - Diário de Olímpia",
+      "source": "Diário de Olímpia",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVlBCdlBLU2dmOUozQy1SRWdHQzFXLXJvUnA2U2hFVm5QcXBrd2dyQzR4WmxpdklRcWdRc2JYUFdJQjNOMHhtS3B0akllTEprcXJUcW55TXdaVUI3bmV6eVozLTRiU0FtUHozTE9KSldkTWUyMlR2MmY4RURlZnhfSjZXYnBBUQ?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-22T10:40:48+00:00",
+      "published_raw": "Tue, 22 Dec 2026 10:40:48 GMT",
+      "snippet": "Natal na estrada: quinta e domingo terão pico nas rodovias Diário de Olímpia",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\" | \"SP-323\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\"",
+      "category": "geral",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-23T09:29:17.441488+00:00"
+    }
+  ]
 }
