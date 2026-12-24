@@ -1,11 +1,48 @@
 {
-  "updated_at": "2026-12-24T09:46:21.161089+00:00",
+  "updated_at": "2026-12-24T18:01:17.039206+00:00",
   "period": "24h",
   "period_hours": 24,
-  "total": 6,
+  "total": 4,
   "total_images": 0,
-  "new_items": 6,
-  "errors": [],
+  "new_items": 4,
+  "errors": [
+    {
+      "termo": "\"Ecovias Noroeste Paulista\"",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"Econoroeste\"",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"Ecovias Noroeste\"",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"freeflow\" \"Ecovias Noroeste\"",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"cobrança por placa\" \"Ecovias Noroeste\"",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"Ecovias Noroeste\" DUF",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"Ecovias Noroeste\" acidente",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"SP-310\" \"Ecovias Noroeste\"",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"SP-333\" \"Ecovias Noroeste\"",
+      "erro": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "terms": [
     "\"Ecovias Noroeste Paulista\"",
     "\"EcoNoroeste\"",
@@ -46,6 +83,40 @@
   ],
   "items": [
     {
+      "id": "47bf78cc6000eaf9be05f461ee35a24edcb6ff9fbbc059b2350d55dbf564de8f",
+      "title": "Caminhão bate na traseira de carreta e motorista fica ferido na Washington Luís, em Mirassol - Jornal CidadãoNET",
+      "source": "Jornal CidadãoNET",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVFhDMnFQRGNFb2lsMzZYOWh1WnZpQTMyZC10RE1sdXgwckZoLS1ETzhaX1lrQUc0bTQ4NlZObjFDeDBpZE5iN2xVN3lUM2JoYlF0Qzl5a0FIak9ZcnZvcUUyUGF0Y3UzamtoYTJ6VlU4T0tZOTlwdEtVaExCLWhYVWVzT05fVS1lZmNsTG9WMU9qRDRjQm9US25vR1BxVmtjU3E4X244R0w2eTdua3FkQ0RSaTlRMTExbVB2bTVDcVVDSk9LazhyRGtScw?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-24T12:56:10+00:00",
+      "published_raw": "Thu, 24 Dec 2026 12:56:10 GMT",
+      "snippet": "Caminhão bate na traseira de carreta e motorista fica ferido na Washington Luís, em Mirassol Jornal CidadãoNET",
+      "term": "\"Ecovias Noroeste\" trânsito",
+      "category": "acidente/risco",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20tr%C3%A2nsito%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-24T18:01:13.197208+00:00"
+    },
+    {
+      "id": "aebc225c936ef4bf0d4f4df8df4442a0b72e538181f287c25b306febb4b66741",
+      "title": "Vai pegar a estrada? App do pedágio sem cancela ganha Botão SOS para emergências - EpicGeek",
+      "source": "EpicGeek",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1TbkstOHVfM24zNmp4VzVxWkxtc2tNTWk5dzAyLThNbjlHVWVoTC1wdTNyRkVTOGpjbmdBTjhCRE9XejNYcklxRHNZcEVBQVd1a3ItcXRfRGt1eC1EZE1EQnhiOG03TEpQZjhWWmJDMDllbzh1bkt2VA?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-24T12:00:00+00:00",
+      "published_raw": "Thu, 24 Dec 2026 12:00:00 GMT",
+      "snippet": "Vai pegar a estrada? App do pedágio sem cancela ganha Botão SOS para emergências EpicGeek",
+      "term": "\"Ecovias Noroeste Paulista\" \"Free Flow\" | \"Free Flow\" \"Ecovias Noroeste\" | \"pedágio digital\" \"Ecovias Noroeste\" | \"pedágio sem cancela\" \"Ecovias Noroeste\"",
+      "category": "free flow",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20%22Free%20Flow%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-24T18:01:04.008009+00:00"
+    },
+    {
       "id": "1fb7e11a2a823f838586cad51515702111e9fd375d4070d8a5701da15df5b093",
       "title": "Washington Luís deve receber quase meio milhão de veículos entre São Carlos e região nas festas de fim de - São Carlos no Toque",
       "source": "São Carlos no Toque",
@@ -54,13 +125,13 @@
       "published": "2026-12-23T21:51:48+00:00",
       "published_raw": "Wed, 23 Dec 2026 21:51:48 GMT",
       "snippet": "Washington Luís deve receber quase meio milhão de veículos entre São Carlos e região nas festas de fim de São Carlos no Toque",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\"",
+      "term": "\"Ecovias Noroeste\" trânsito",
       "category": "geral",
       "image_url": "",
       "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20tr%C3%A2nsito%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-24T09:46:05.103733+00:00"
+      "collected_at": "2026-12-24T18:01:13.197303+00:00"
     },
     {
       "id": "60d4eceb8d4a3076424cf64bd658a9ad11c4d9dbb8a7f5631d83df936b919654",
@@ -71,81 +142,13 @@
       "published": "2026-12-23T20:07:26+00:00",
       "published_raw": "Wed, 23 Dec 2026 20:07:26 GMT",
       "snippet": "Notícias Jornal de Barretos",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\"",
+      "term": "\"SP-326\" \"Ecovias Noroeste\"",
       "category": "geral",
       "image_url": "",
       "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "search_url": "https://news.google.com/rss/search?q=%22SP-326%22%20%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-24T09:46:05.103623+00:00"
-    },
-    {
-      "id": "f62b5fae3a2109931d367fec1947b800ed94f82d58c9d15f19d65271288b8e95",
-      "title": "Botão SOS conecta motorista ao atendimento da rodovia; conheça - Vrum",
-      "source": "Vrum",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVmd6QVFpZEFsckV4LTV2Z1dtS0xZUldCb09zY1NJbl9GT05TS2xmZS14SUhhZkJWVlMyM1p0YV94RkdrNm1WYmVIWDc0Umhhdkw1MEJtekozMEQyVlJvRWZjc3E3R1lrZGRKQ2tUM1pVOVZpaDBaenZTZnBwcHJrbDNfajF0ampta2tZQVNsbEczZTZYVzVJZ3VSbW90QnJZVkVBcEg4WW5UYzJfdnB2QTk4ZkRKSC1f?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-23T17:52:00+00:00",
-      "published_raw": "Wed, 23 Dec 2026 17:52:00 GMT",
-      "snippet": "Botão SOS conecta motorista ao atendimento da rodovia; conheça Vrum",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"pedágio digital\" \"Ecovias Noroeste\"",
-      "category": "geral",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-24T09:46:05.103804+00:00"
-    },
-    {
-      "id": "f5bd1568124bb580ad19d3c09d1df198326e76400e66288b9ccb26f053a27d99",
-      "title": "Movimento nas rodovias aumenta a partir desta quarta; veja horários de pico - ACidade ON",
-      "source": "ACidade ON",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMk1XaFdjNl9HU2JYTHk5d0o0ZDJlUzlzQ1Z0a0hMWGJIMHNaRUNFZGtSY2lNV29rM1VNVTVONl85bFd6Ty1Eak5RUkQzV3FyWFZ3d3hXVFhUREJBeHZuNFJaV2d6TWRETUZDQ00xajhkYjJWd09YV01xQ1pXVjhmOFUwb3hRd2FLRGl2TFpyeEwtWnp0NmxmTGRQMGhBZVNaWHhwOHlvcWRJYUNrZnd0bk15azNOR0publ9yR0MwNnhzVEE?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-23T15:29:30+00:00",
-      "published_raw": "Wed, 23 Dec 2026 15:29:30 GMT",
-      "snippet": "Movimento nas rodovias aumenta a partir desta quarta; veja horários de pico ACidade ON",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\"",
-      "category": "geral",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-24T09:46:05.103877+00:00"
-    },
-    {
-      "id": "7542849ca3c3d96ce3dafeac0d2bf1884676a28f8840296401b3bb876f1a3609",
-      "title": "EcoNoroeste abre vaga de operador de pedágio em Matão - Araraquara News",
-      "source": "Araraquara News",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPU3RaMWtfTmNCRE4xdVZvOWFqZThaaVllWUFtM05FRHRCZTVjYU1HcjhORDVuZ3hxRjlQY3FRa0c3Vnh3cFVub2ZtU0Fqb1kwbEZtckp6Y2xsX2tkNWg1SGVyTWhzWkpNR1c1Y3dfendjMFV1T09uSGhjeGhNZXJBWUF3YU1LOGVvZXhxMDZGR3huZENUVHlndklMNA?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-23T12:51:00+00:00",
-      "published_raw": "Wed, 23 Dec 2026 12:51:00 GMT",
-      "snippet": "EcoNoroeste abre vaga de operador de pedágio em Matão Araraquara News",
-      "term": "\"EcoNoroeste\" | \"Econoroeste\"",
-      "category": "pedágio",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22EcoNoroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-24T09:46:05.653893+00:00"
-    },
-    {
-      "id": "911f4babb07011e301416ca38faac36218c81872f5eb241b759fbcd82de4a671",
-      "title": "EcoNoroeste abre vaga de operador de pedágio em Matão - Araraquara Agora",
-      "source": "Araraquara Agora",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY3hmRS1ZczZaV2ZJeXlzRm5vSkFZMzllMkRqVk96RkhRRFRZam02OTQzRENsX0ZKdDgzLWsxQWdsS1ViOC1kc0duYUZxNllDZmxIZkM4eHpCek5PLS1nazRjdU12MzlRWU1xV3FpMnFfTnBxcmluZFp1RTY0dmJrOWs2N0c2NjNFVVFqM3RzTktDSndxcWdYck9wQQ?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-23T12:45:05+00:00",
-      "published_raw": "Wed, 23 Dec 2026 12:45:05 GMT",
-      "snippet": "EcoNoroeste abre vaga de operador de pedágio em Matão Araraquara Agora",
-      "term": "\"EcoNoroeste\" | \"Econoroeste\"",
-      "category": "pedágio",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22EcoNoroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-24T09:46:05.654023+00:00"
+      "collected_at": "2026-12-24T18:01:15.710563+00:00"
     }
   ]
 }
