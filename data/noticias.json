@@ -1,11 +1,24 @@
 {
-  "updated_at": "2026-12-24T01:05:50.883689+00:00",
+  "updated_at": "2026-12-24T09:36:03.718846+00:00",
   "period": "24h",
   "period_hours": 24,
   "total": 6,
   "total_images": 0,
   "new_items": 6,
-  "errors": [],
+  "errors": [
+    {
+      "termo": "\"pórtico\" \"Ecovias Noroeste\"",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"Ecovias Noroeste\" DUF",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"Ecovias Noroeste\" obras",
+      "erro": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "terms": [
     "\"Ecovias Noroeste Paulista\"",
     "\"EcoNoroeste\"",
@@ -60,7 +73,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-24T01:05:34.353623+00:00"
+      "collected_at": "2026-12-24T09:35:49.079667+00:00"
     },
     {
       "id": "60d4eceb8d4a3076424cf64bd658a9ad11c4d9dbb8a7f5631d83df936b919654",
@@ -77,7 +90,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-24T01:05:34.353515+00:00"
+      "collected_at": "2026-12-24T09:35:49.079562+00:00"
     },
     {
       "id": "f62b5fae3a2109931d367fec1947b800ed94f82d58c9d15f19d65271288b8e95",
@@ -94,7 +107,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-24T01:05:34.353693+00:00"
+      "collected_at": "2026-12-24T09:35:49.079737+00:00"
     },
     {
       "id": "f5bd1568124bb580ad19d3c09d1df198326e76400e66288b9ccb26f053a27d99",
@@ -105,13 +118,13 @@
       "published": "2026-12-23T15:29:30+00:00",
       "published_raw": "Wed, 23 Dec 2026 15:29:30 GMT",
       "snippet": "Movimento nas rodovias aumenta a partir desta quarta; veja horários de pico ACidade ON",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\"",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\"",
       "category": "geral",
       "image_url": "",
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-24T01:05:34.353812+00:00"
+      "collected_at": "2026-12-24T09:35:49.079808+00:00"
     },
     {
       "id": "7542849ca3c3d96ce3dafeac0d2bf1884676a28f8840296401b3bb876f1a3609",
@@ -128,7 +141,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22EcoNoroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-24T01:05:34.905970+00:00"
+      "collected_at": "2026-12-24T09:35:49.619035+00:00"
     },
     {
       "id": "911f4babb07011e301416ca38faac36218c81872f5eb241b759fbcd82de4a671",
@@ -145,7 +158,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22EcoNoroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-24T01:05:34.906041+00:00"
+      "collected_at": "2026-12-24T09:35:49.619116+00:00"
     }
   ]
 }
