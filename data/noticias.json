@@ -1,48 +1,11 @@
 {
-  "updated_at": "2026-12-24T18:01:17.039206+00:00",
+  "updated_at": "2026-12-24T18:13:34.115351+00:00",
   "period": "24h",
   "period_hours": 24,
-  "total": 4,
+  "total": 6,
   "total_images": 0,
-  "new_items": 4,
-  "errors": [
-    {
-      "termo": "\"Ecovias Noroeste Paulista\"",
-      "erro": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "termo": "\"Econoroeste\"",
-      "erro": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "termo": "\"Ecovias Noroeste\"",
-      "erro": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "termo": "\"freeflow\" \"Ecovias Noroeste\"",
-      "erro": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "termo": "\"cobrança por placa\" \"Ecovias Noroeste\"",
-      "erro": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "termo": "\"Ecovias Noroeste\" DUF",
-      "erro": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "termo": "\"Ecovias Noroeste\" acidente",
-      "erro": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "termo": "\"SP-310\" \"Ecovias Noroeste\"",
-      "erro": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "termo": "\"SP-333\" \"Ecovias Noroeste\"",
-      "erro": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "new_items": 6,
+  "errors": [],
   "terms": [
     "\"Ecovias Noroeste Paulista\"",
     "\"EcoNoroeste\"",
@@ -91,13 +54,30 @@
       "published": "2026-12-24T12:56:10+00:00",
       "published_raw": "Thu, 24 Dec 2026 12:56:10 GMT",
       "snippet": "Caminhão bate na traseira de carreta e motorista fica ferido na Washington Luís, em Mirassol Jornal CidadãoNET",
-      "term": "\"Ecovias Noroeste\" trânsito",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\"",
       "category": "acidente/risco",
       "image_url": "",
       "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20tr%C3%A2nsito%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-24T18:01:13.197208+00:00"
+      "collected_at": "2026-12-24T18:13:17.004174+00:00"
+    },
+    {
+      "id": "0a8a06b37406991c3cb3c9b004954e5746e8375781eb96b769721a4416ce2e22",
+      "title": "Rodovias da região devem receber mais de 2,9 milhões de veículos durante festas de fim de ano - CBN Ribeirão",
+      "source": "CBN Ribeirão",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYjl0SnBkRHJYNXktcFFCWTVqMGd3aDNNTmgwRDB4anBFZGFLcXNtV200cUdCUkNrcGhyZUNZVV9TLVJMczNuS3A3SDhUMWYwS2FRdUVNSEtOR0dVbWJSYy0xYUhOWU1iWnZuWE1EQ1N1WVVYaEZmRk9ZOTl0TldtSERJVFJsWUxwNS00Q1ViS0lCWlRaV3lpWWc5NHItcnZ2dVhIbGg2X1F3Z0xsSUFIWU5velVOTDVxbi1xMQ?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-24T12:37:08+00:00",
+      "published_raw": "Thu, 24 Dec 2026 12:37:08 GMT",
+      "snippet": "Rodovias da região devem receber mais de 2,9 milhões de veículos durante festas de fim de ano CBN Ribeirão",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\"",
+      "category": "geral",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-24T18:13:17.004088+00:00"
     },
     {
       "id": "aebc225c936ef4bf0d4f4df8df4442a0b72e538181f287c25b306febb4b66741",
@@ -108,13 +88,13 @@
       "published": "2026-12-24T12:00:00+00:00",
       "published_raw": "Thu, 24 Dec 2026 12:00:00 GMT",
       "snippet": "Vai pegar a estrada? App do pedágio sem cancela ganha Botão SOS para emergências EpicGeek",
-      "term": "\"Ecovias Noroeste Paulista\" \"Free Flow\" | \"Free Flow\" \"Ecovias Noroeste\" | \"pedágio digital\" \"Ecovias Noroeste\" | \"pedágio sem cancela\" \"Ecovias Noroeste\"",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste Paulista\" \"Free Flow\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"Free Flow\" \"Ecovias Noroeste\" | \"pedágio digital\" \"Ecovias Noroeste\" | \"pedágio sem cancela\" \"Ecovias Noroeste\"",
       "category": "free flow",
       "image_url": "",
       "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20%22Free%20Flow%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-24T18:01:04.008009+00:00"
+      "collected_at": "2026-12-24T18:13:17.004205+00:00"
     },
     {
       "id": "1fb7e11a2a823f838586cad51515702111e9fd375d4070d8a5701da15df5b093",
@@ -125,13 +105,13 @@
       "published": "2026-12-23T21:51:48+00:00",
       "published_raw": "Wed, 23 Dec 2026 21:51:48 GMT",
       "snippet": "Washington Luís deve receber quase meio milhão de veículos entre São Carlos e região nas festas de fim de São Carlos no Toque",
-      "term": "\"Ecovias Noroeste\" trânsito",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\"",
       "category": "geral",
       "image_url": "",
       "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20tr%C3%A2nsito%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-24T18:01:13.197303+00:00"
+      "collected_at": "2026-12-24T18:13:17.004135+00:00"
     },
     {
       "id": "60d4eceb8d4a3076424cf64bd658a9ad11c4d9dbb8a7f5631d83df936b919654",
@@ -142,13 +122,30 @@
       "published": "2026-12-23T20:07:26+00:00",
       "published_raw": "Wed, 23 Dec 2026 20:07:26 GMT",
       "snippet": "Notícias Jornal de Barretos",
-      "term": "\"SP-326\" \"Ecovias Noroeste\"",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\"",
       "category": "geral",
       "image_url": "",
       "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22SP-326%22%20%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-24T18:01:15.710563+00:00"
+      "collected_at": "2026-12-24T18:13:17.004032+00:00"
+    },
+    {
+      "id": "c8bb175677f9fb37b1764e7bbbfa4ea92364a52b09fda4b646e467c9e2764fbc",
+      "title": "Fiscalização Municipal, GCM e Polícia Militar realizam ação contra linhas cortantes e fogos com estampido em Ibaté - Portal SCDN - Porque a informação não para!",
+      "source": "Portal SCDN - Porque a informação não para!",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOTZhVGJOcjlqcWNGU3cyamhKTDNlUXczSEIzMlgzb19hWjNpMzhjSE5EelI1RmFTMnZSd3VTMWRLeWRpMEYyRDRsUC1obU5wVlk2eURPQmlOQzhTN1YtRW1zY1BDb0FHV2xkbmVlSmxZNXpQZDZ4Snc4YjREejEzSFlSNGpBbGwxUWFnYy1nWDVRaW4yeDM0WGltOVI5V0U3OVFLZ3J3emprNVRwVE9sUFBINEx6SGUtc3NqNGpNcEswbHVvXzRQbkZncGM?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-23T18:37:58+00:00",
+      "published_raw": "Wed, 23 Dec 2026 18:37:58 GMT",
+      "snippet": "Fiscalização Municipal, GCM e Polícia Militar realizam ação contra linhas cortantes e fogos com estampido em Ibaté Portal SCDN - Porque a informação não para!",
+      "term": "\"Ecovias Noroeste\"",
+      "category": "geral",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-24T18:13:18.709660+00:00"
     }
   ]
 }
