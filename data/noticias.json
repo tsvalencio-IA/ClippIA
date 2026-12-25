@@ -1,11 +1,36 @@
 {
-  "updated_at": "2026-12-25T00:56:58.657377+00:00",
+  "updated_at": "2026-12-25T01:01:17.899068+00:00",
   "period": "24h",
   "period_hours": 24,
   "total": 5,
   "total_images": 0,
   "new_items": 5,
-  "errors": [],
+  "errors": [
+    {
+      "termo": "\"EcoNoroeste\"",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"pedágio inteligente\" \"Ecovias Noroeste\"",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"pedágio digital\" \"Ecovias Noroeste\"",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"Ecovias Noroeste\" TAG",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"Ecovias Noroeste\" interdição",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"SP-351\" \"Ecovias Noroeste\"",
+      "erro": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "terms": [
     "\"Ecovias Noroeste Paulista\"",
     "\"EcoNoroeste\"",
@@ -60,7 +85,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-25T00:56:41.301424+00:00"
+      "collected_at": "2026-12-25T01:01:03.185964+00:00"
     },
     {
       "id": "055285895b1936a2682290f3ba859cb20c5dc5b31d91b8b6fa53a621dd870cc4",
@@ -71,13 +96,13 @@
       "published": "2026-12-24T13:42:00+00:00",
       "published_raw": "Thu, 24 Dec 2026 13:42:00 GMT",
       "snippet": "Mais de 220 mil veículos devem cruzar rodovias da região no feriado Dhoje Interior",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\"",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\"",
       "category": "geral",
       "image_url": "",
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-25T00:56:41.301250+00:00"
+      "collected_at": "2026-12-25T01:01:03.185688+00:00"
     },
     {
       "id": "47bf78cc6000eaf9be05f461ee35a24edcb6ff9fbbc059b2350d55dbf564de8f",
@@ -94,7 +119,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-25T00:56:41.301353+00:00"
+      "collected_at": "2026-12-25T01:01:03.185850+00:00"
     },
     {
       "id": "0a8a06b37406991c3cb3c9b004954e5746e8375781eb96b769721a4416ce2e22",
@@ -111,7 +136,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-25T00:56:41.301309+00:00"
+      "collected_at": "2026-12-25T01:01:03.185779+00:00"
     },
     {
       "id": "aebc225c936ef4bf0d4f4df8df4442a0b72e538181f287c25b306febb4b66741",
@@ -122,13 +147,13 @@
       "published": "2026-12-24T12:00:00+00:00",
       "published_raw": "Thu, 24 Dec 2026 12:00:00 GMT",
       "snippet": "Vai pegar a estrada? App do pedágio sem cancela ganha Botão SOS para emergências EpicGeek",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste Paulista\" \"Free Flow\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"Free Flow\" \"Ecovias Noroeste\" | \"pedágio digital\" \"Ecovias Noroeste\" | \"pedágio sem cancela\" \"Ecovias Noroeste\"",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste Paulista\" \"Free Flow\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"Free Flow\" \"Ecovias Noroeste\" | \"pedágio sem cancela\" \"Ecovias Noroeste\"",
       "category": "free flow",
       "image_url": "",
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-25T00:56:41.301386+00:00"
+      "collected_at": "2026-12-25T01:01:03.185903+00:00"
     }
   ]
 }
