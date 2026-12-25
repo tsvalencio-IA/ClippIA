@@ -1,11 +1,68 @@
 {
-  "updated_at": "2026-12-25T09:49:11.199080+00:00",
+  "updated_at": "2026-12-25T18:01:24.000248+00:00",
   "period": "24h",
   "period_hours": 24,
-  "total": 4,
+  "total": 1,
   "total_images": 0,
-  "new_items": 4,
-  "errors": [],
+  "new_items": 1,
+  "errors": [
+    {
+      "termo": "\"Ecovias Noroeste Paulista\"",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"EcoNoroeste\"",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"Ecovias Noroeste\"",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"pedágio inteligente\" \"Ecovias Noroeste\"",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"pedágio eletrônico\" \"Ecovias Noroeste\"",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"pedágio sem cancela\" \"Ecovias Noroeste\"",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"cobrança por placa\" \"Ecovias Noroeste\"",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"Ecovias Noroeste\" multa",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"Ecovias Noroeste\" tarifa",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"Ecovias Noroeste\" obras",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"Ecovias Noroeste\" interdição",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"Ecovias Noroeste\" acidente",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"Ecovias Noroeste\" trânsito",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"SP-351\" \"Ecovias Noroeste\"",
+      "erro": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "terms": [
     "\"Ecovias Noroeste Paulista\"",
     "\"EcoNoroeste\"",
@@ -46,72 +103,21 @@
   ],
   "items": [
     {
-      "id": "055285895b1936a2682290f3ba859cb20c5dc5b31d91b8b6fa53a621dd870cc4",
-      "title": "Mais de 220 mil veículos devem cruzar rodovias da região no feriado - Dhoje Interior",
+      "id": "bccad1b9475870b3d6933236da96b115fd35e0bd19cad5448473b8863a9929bb",
+      "title": "Rodovias da região devem receber 1,3 milhão de veículos no fim de ano - Dhoje Interior",
       "source": "Dhoje Interior",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbWZ1R3FpWE9FUHctVUducWlocVFHbWphN21hbXdwekhtaUpWQUZoRUR4VGkyN0w3NEJQcExHYXdhUUJCcnhiQ0txa0htd0tZdDFfdXpUMm5XVEt4TEFCRlJ2cDBEV2hDczR6cjdDeHphb2dBa0xQQmp3ZXBHZHBESXAtd2NCWTlQZ25ieTc2dDZobkhkZ3FHSHNvVy1JRUFsTWxIckFvblJfZWRwbE1DSWFoVQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVzlLT0FHd29QbGFGSVpxMjBWcjE5NlMtWEc5VzRFRjA0cUQ2bG01OHgyZFp6RWpBVGpOdEhFU052TEtoVHoteXdtTkxxVHlfTjl2ZjFBcDV3RXFnZXU2YThaTnlWSGVQN0swSGFxQ3VUblc2ZWY1NTZaeWNUeTdPUTFpTGlsRXlBcVRydWhNOENycUpHT0pkNlpnbTRzVFlyYkl5akl3MEJ5ME12WDV6Mmh6M280U0JjVHc?oc=5",
       "resolved_link": "",
-      "published": "2026-12-24T13:42:00+00:00",
-      "published_raw": "Thu, 24 Dec 2026 13:42:00 GMT",
-      "snippet": "Mais de 220 mil veículos devem cruzar rodovias da região no feriado Dhoje Interior",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\"",
-      "category": "geral",
+      "published": "2026-12-25T13:30:00+00:00",
+      "published_raw": "Fri, 25 Dec 2026 13:30:00 GMT",
+      "snippet": "Rodovias da região devem receber 1,3 milhão de veículos no fim de ano Dhoje Interior",
+      "term": "\"Ecovias Noroeste\" reajuste | \"SP-310\" \"Ecovias Noroeste\"",
+      "category": "pedágio",
       "image_url": "",
       "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20reajuste%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-25T09:48:55.130275+00:00"
-    },
-    {
-      "id": "47bf78cc6000eaf9be05f461ee35a24edcb6ff9fbbc059b2350d55dbf564de8f",
-      "title": "Caminhão bate na traseira de carreta e motorista fica ferido na Washington Luís, em Mirassol - Jornal CidadãoNET",
-      "source": "Jornal CidadãoNET",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVFhDMnFQRGNFb2lsMzZYOWh1WnZpQTMyZC10RE1sdXgwckZoLS1ETzhaX1lrQUc0bTQ4NlZObjFDeDBpZE5iN2xVN3lUM2JoYlF0Qzl5a0FIak9ZcnZvcUUyUGF0Y3UzamtoYTJ6VlU4T0tZOTlwdEtVaExCLWhYVWVzT05fVS1lZmNsTG9WMU9qRDRjQm9US25vR1BxVmtjU3E4X244R0w2eTdua3FkQ0RSaTlRMTExbVB2bTVDcVVDSk9LazhyRGtScw?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-24T12:55:55+00:00",
-      "published_raw": "Thu, 24 Dec 2026 12:55:55 GMT",
-      "snippet": "Caminhão bate na traseira de carreta e motorista fica ferido na Washington Luís, em Mirassol Jornal CidadãoNET",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\"",
-      "category": "acidente/risco",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-25T09:48:55.130434+00:00"
-    },
-    {
-      "id": "0a8a06b37406991c3cb3c9b004954e5746e8375781eb96b769721a4416ce2e22",
-      "title": "Rodovias da região devem receber mais de 2,9 milhões de veículos durante festas de fim de ano - CBN Ribeirão",
-      "source": "CBN Ribeirão",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYjl0SnBkRHJYNXktcFFCWTVqMGd3aDNNTmgwRDB4anBFZGFLcXNtV200cUdCUkNrcGhyZUNZVV9TLVJMczNuS3A3SDhUMWYwS2FRdUVNSEtOR0dVbWJSYy0xYUhOWU1iWnZuWE1EQ1N1WVVYaEZmRk9ZOTl0TldtSERJVFJsWUxwNS00Q1ViS0lCWlRaV3lpWWc5NHItcnZ2dVhIbGg2X1F3Z0xsSUFIWU5velVOTDVxbi1xMQ?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-24T12:37:08+00:00",
-      "published_raw": "Thu, 24 Dec 2026 12:37:08 GMT",
-      "snippet": "Rodovias da região devem receber mais de 2,9 milhões de veículos durante festas de fim de ano CBN Ribeirão",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\"",
-      "category": "geral",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-25T09:48:55.130365+00:00"
-    },
-    {
-      "id": "aebc225c936ef4bf0d4f4df8df4442a0b72e538181f287c25b306febb4b66741",
-      "title": "Vai pegar a estrada? App do pedágio sem cancela ganha Botão SOS para emergências - EpicGeek",
-      "source": "EpicGeek",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1TbkstOHVfM24zNmp4VzVxWkxtc2tNTWk5dzAyLThNbjlHVWVoTC1wdTNyRkVTOGpjbmdBTjhCRE9XejNYcklxRHNZcEVBQVd1a3ItcXRfRGt1eC1EZE1EQnhiOG03TEpQZjhWWmJDMDllbzh1bkt2VA?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-24T12:00:00+00:00",
-      "published_raw": "Thu, 24 Dec 2026 12:00:00 GMT",
-      "snippet": "Vai pegar a estrada? App do pedágio sem cancela ganha Botão SOS para emergências EpicGeek",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste Paulista\" \"Free Flow\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"Free Flow\" \"Ecovias Noroeste\" | \"pedágio digital\" \"Ecovias Noroeste\" | \"pedágio sem cancela\" \"Ecovias Noroeste\"",
-      "category": "free flow",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-25T09:48:55.130488+00:00"
+      "collected_at": "2026-12-25T18:01:17.872535+00:00"
     }
   ]
 }
