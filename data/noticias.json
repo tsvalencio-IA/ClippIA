@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-24T18:13:34.115351+00:00",
+  "updated_at": "2026-12-25T00:56:58.657377+00:00",
   "period": "24h",
   "period_hours": 24,
-  "total": 6,
+  "total": 5,
   "total_images": 0,
-  "new_items": 6,
+  "new_items": 5,
   "errors": [],
   "terms": [
     "\"Ecovias Noroeste Paulista\"",
@@ -46,13 +46,47 @@
   ],
   "items": [
     {
+      "id": "4289765ba79e31c72a0c8f303cfb74b971ef20478bfbc1f61fd7ac2632562d2b",
+      "title": "Defesa Civil emite alerta severo para chuva forte, ventania e granizo em Votuporanga e região - Votunews",
+      "source": "Votunews",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWHZzUThOaEZlOU12eWViQmNSU2trYzA0dDkzTldIN0JYVWxkdzZVdWtXbHR4RXNiaFBJbG5neXZvc3NMZE92R1B6RUN3eUhrZ0NnOE5YZFpCbUE3cHJkdWNsTXJPOU9fSkFSek9VMV85UEJDb3k0Q2FJb01TaHJ0SllOWDFlYWFoRlNoemJTNTFMS2lCN0QzenZPVENqM3ZpdnJKLWZucTV0U3U0c3dJR3N2Y3lhMEk5X0F5a0dR?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-24T23:01:54+00:00",
+      "published_raw": "Thu, 24 Dec 2026 23:01:54 GMT",
+      "snippet": "Defesa Civil emite alerta severo para chuva forte, ventania e granizo em Votuporanga e região Votunews",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" trânsito",
+      "category": "geral",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-25T00:56:41.301424+00:00"
+    },
+    {
+      "id": "055285895b1936a2682290f3ba859cb20c5dc5b31d91b8b6fa53a621dd870cc4",
+      "title": "Mais de 220 mil veículos devem cruzar rodovias da região no feriado - Dhoje Interior",
+      "source": "Dhoje Interior",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbWZ1R3FpWE9FUHctVUducWlocVFHbWphN21hbXdwekhtaUpWQUZoRUR4VGkyN0w3NEJQcExHYXdhUUJCcnhiQ0txa0htd0tZdDFfdXpUMm5XVEt4TEFCRlJ2cDBEV2hDczR6cjdDeHphb2dBa0xQQmp3ZXBHZHBESXAtd2NCWTlQZ25ieTc2dDZobkhkZ3FHSHNvVy1JRUFsTWxIckFvblJfZWRwbE1DSWFoVQ?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-24T13:42:00+00:00",
+      "published_raw": "Thu, 24 Dec 2026 13:42:00 GMT",
+      "snippet": "Mais de 220 mil veículos devem cruzar rodovias da região no feriado Dhoje Interior",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\"",
+      "category": "geral",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-25T00:56:41.301250+00:00"
+    },
+    {
       "id": "47bf78cc6000eaf9be05f461ee35a24edcb6ff9fbbc059b2350d55dbf564de8f",
       "title": "Caminhão bate na traseira de carreta e motorista fica ferido na Washington Luís, em Mirassol - Jornal CidadãoNET",
       "source": "Jornal CidadãoNET",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVFhDMnFQRGNFb2lsMzZYOWh1WnZpQTMyZC10RE1sdXgwckZoLS1ETzhaX1lrQUc0bTQ4NlZObjFDeDBpZE5iN2xVN3lUM2JoYlF0Qzl5a0FIak9ZcnZvcUUyUGF0Y3UzamtoYTJ6VlU4T0tZOTlwdEtVaExCLWhYVWVzT05fVS1lZmNsTG9WMU9qRDRjQm9US25vR1BxVmtjU3E4X244R0w2eTdua3FkQ0RSaTlRMTExbVB2bTVDcVVDSk9LazhyRGtScw?oc=5",
       "resolved_link": "",
-      "published": "2026-12-24T12:56:10+00:00",
-      "published_raw": "Thu, 24 Dec 2026 12:56:10 GMT",
+      "published": "2026-12-24T12:55:55+00:00",
+      "published_raw": "Thu, 24 Dec 2026 12:55:55 GMT",
       "snippet": "Caminhão bate na traseira de carreta e motorista fica ferido na Washington Luís, em Mirassol Jornal CidadãoNET",
       "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\"",
       "category": "acidente/risco",
@@ -60,7 +94,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-24T18:13:17.004174+00:00"
+      "collected_at": "2026-12-25T00:56:41.301353+00:00"
     },
     {
       "id": "0a8a06b37406991c3cb3c9b004954e5746e8375781eb96b769721a4416ce2e22",
@@ -77,7 +111,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-24T18:13:17.004088+00:00"
+      "collected_at": "2026-12-25T00:56:41.301309+00:00"
     },
     {
       "id": "aebc225c936ef4bf0d4f4df8df4442a0b72e538181f287c25b306febb4b66741",
@@ -94,58 +128,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-24T18:13:17.004205+00:00"
-    },
-    {
-      "id": "1fb7e11a2a823f838586cad51515702111e9fd375d4070d8a5701da15df5b093",
-      "title": "Washington Luís deve receber quase meio milhão de veículos entre São Carlos e região nas festas de fim de - São Carlos no Toque",
-      "source": "São Carlos no Toque",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWWVpR1Y1R2ZTRlFiR2RJOUFEQ1lYUUJBOURoOUU3RWhmWmdNaTV3U1FXTHlFeDBPZi1rTFRxbmc1VU1zYndpM3RGUWlxV2ttWU1jZkhHcmI5aVQxOV9kRTVnMjNZWGtOeWh4RnZSSTUxVjBSdmR3ek5pTk9vNFZkMV9TZHQwcm01dHl3SEdETnY1MnpxSjk0eEg5VjFLOVhsOU43aUhONURob1QtOWNwR2tPX0VvamhIWnJMVXN4a0J4WXlxSlk1TVZJV2h6RFRjNGxXZlFn0gHbAUFVX3lxTE0tLUJFZVU4dWpxc2dHTDZZQTVSRWxVZU1VZTI4eXdneXR3bDN4STJsOGZpbDJFUEYzbXNGcjlHWF9LaUhidkMwU3JKdy1CdlNpU0l6MkIwYVB0M2dlR2NqX200SXdJTDIwNFJON2xTMmdnX3NLSmJvc2N2U2JBVnNFX0J4WWg1YU9vblFPMWxxcUpqOFBONnhyb0JPZkVQZFgycE91b1F2T01MdGRvdGhxWHRMUUN5OUJlZV80WXlTdVZrblRDRThDamRvWEVLcmZEQ2wtLTEzb1dPMA?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-23T21:51:48+00:00",
-      "published_raw": "Wed, 23 Dec 2026 21:51:48 GMT",
-      "snippet": "Washington Luís deve receber quase meio milhão de veículos entre São Carlos e região nas festas de fim de São Carlos no Toque",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\"",
-      "category": "geral",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-24T18:13:17.004135+00:00"
-    },
-    {
-      "id": "60d4eceb8d4a3076424cf64bd658a9ad11c4d9dbb8a7f5631d83df936b919654",
-      "title": "Notícias - Jornal de Barretos",
-      "source": "Jornal de Barretos",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNeEo4N1Zmc3RzOFVHV1JfMlRDWmlsblNBSmw4TnFCbmlJUTBYcVd5Yk9JZ29wRGxmVVFMcXpYR3ozSGFyOG1JUnNhc1FueVBERWRtQXZDZVNSc0hqM2VTNG12NXMwOUFKOHFxSW5DaG9oMFE4SXhjVlFaNk8waVRUbDRKN1gtRm5lZElSUk5uYkdyc0RuRU5vUi1lTFp4Q2R2Z2JtNHNOSld5NFRocDJMVHJ0Nm5HT3NFMGtpVEw3dGVfTzJJdnNUS1Fqd2JRNklXZTV1NjVRYWN2ekxY?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-23T20:07:26+00:00",
-      "published_raw": "Wed, 23 Dec 2026 20:07:26 GMT",
-      "snippet": "Notícias Jornal de Barretos",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\"",
-      "category": "geral",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-24T18:13:17.004032+00:00"
-    },
-    {
-      "id": "c8bb175677f9fb37b1764e7bbbfa4ea92364a52b09fda4b646e467c9e2764fbc",
-      "title": "Fiscalização Municipal, GCM e Polícia Militar realizam ação contra linhas cortantes e fogos com estampido em Ibaté - Portal SCDN - Porque a informação não para!",
-      "source": "Portal SCDN - Porque a informação não para!",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOTZhVGJOcjlqcWNGU3cyamhKTDNlUXczSEIzMlgzb19hWjNpMzhjSE5EelI1RmFTMnZSd3VTMWRLeWRpMEYyRDRsUC1obU5wVlk2eURPQmlOQzhTN1YtRW1zY1BDb0FHV2xkbmVlSmxZNXpQZDZ4Snc4YjREejEzSFlSNGpBbGwxUWFnYy1nWDVRaW4yeDM0WGltOVI5V0U3OVFLZ3J3emprNVRwVE9sUFBINEx6SGUtc3NqNGpNcEswbHVvXzRQbkZncGM?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-23T18:37:58+00:00",
-      "published_raw": "Wed, 23 Dec 2026 18:37:58 GMT",
-      "snippet": "Fiscalização Municipal, GCM e Polícia Militar realizam ação contra linhas cortantes e fogos com estampido em Ibaté Portal SCDN - Porque a informação não para!",
-      "term": "\"Ecovias Noroeste\"",
-      "category": "geral",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-24T18:13:18.709660+00:00"
+      "collected_at": "2026-12-25T00:56:41.301386+00:00"
     }
   ]
 }
