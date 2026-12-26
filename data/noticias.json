@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-26T21:11:13.604207+00:00",
+  "updated_at": "2026-12-26T21:19:03.877963+00:00",
   "period": "24h",
   "period_hours": 24,
-  "total": 3,
+  "total": 4,
   "total_images": 0,
-  "new_items": 3,
+  "new_items": 4,
   "errors": [],
   "terms": [
     "\"Ecovias Noroeste Paulista\"",
@@ -46,6 +46,23 @@
   ],
   "items": [
     {
+      "id": "6130059c0e2ed4e51cb047eea25dbc71f89eb4be24bd260c3158150b8db2da3b",
+      "title": "Jovem de 24 anos morre após grave acidente de moto - Votunews",
+      "source": "Votunews",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOY0QyWllnTTdMMW1uS0dCTUZhb1Q4QnRGZWIwbm40X1Qta0NQc0JNMHFRMWlKVmJLSFBaVXNHVjFUS21RODFfTHQtZ0hnSDhxaXdXU1Y0VHF4eXlhcGwzTGhGS3FDMEE5WW1jOUdUZ1YxLVdadVNwTTRwX1E3NDhlemZRdC15Zw?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-26T15:09:24+00:00",
+      "published_raw": "Sat, 26 Dec 2026 15:09:24 GMT",
+      "snippet": "Jovem de 24 anos morre após grave acidente de moto Votunews",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" trânsito",
+      "category": "acidente/risco",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-26T21:18:47.524832+00:00"
+    },
+    {
       "id": "1987638e1bd0326b2c40f3057ba811f1c1a60987ff88b5be6e4eeaeede3782b5",
       "title": "Pedágio sem cabine: veja onde pagar na viagem de Ano Novo - Diário de Olímpia",
       "source": "Diário de Olímpia",
@@ -60,7 +77,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-26T21:10:57.046404+00:00"
+      "collected_at": "2026-12-26T21:18:47.524793+00:00"
     },
     {
       "id": "19210ebb3d2330db0e3e5a213cbfab6999982d1c12c625fc9d452ab20b96ae65",
@@ -77,7 +94,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20tarifa%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-26T21:11:06.571130+00:00"
+      "collected_at": "2026-12-26T21:18:56.836649+00:00"
     },
     {
       "id": "7933f31e13b41c47be746ff1c2cfe6adab40bb5812d34c4db7eb6f52cd2eee35",
@@ -94,7 +111,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-26T21:10:57.046307+00:00"
+      "collected_at": "2026-12-26T21:18:47.524741+00:00"
     }
   ]
 }
