@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-26T00:50:09.311422+00:00",
+  "updated_at": "2026-12-26T09:12:55.142954+00:00",
   "period": "24h",
   "period_hours": 24,
-  "total": 1,
+  "total": 2,
   "total_images": 0,
-  "new_items": 1,
+  "new_items": 2,
   "errors": [],
   "terms": [
     "\"Ecovias Noroeste Paulista\"",
@@ -46,21 +46,38 @@
   ],
   "items": [
     {
-      "id": "bccad1b9475870b3d6933236da96b115fd35e0bd19cad5448473b8863a9929bb",
-      "title": "Rodovias da região devem receber 1,3 milhão de veículos no fim de ano - Dhoje Interior",
-      "source": "Dhoje Interior",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVzlLT0FHd29QbGFGSVpxMjBWcjE5NlMtWEc5VzRFRjA0cUQ2bG01OHgyZFp6RWpBVGpOdEhFU052TEtoVHoteXdtTkxxVHlfTjl2ZjFBcDV3RXFnZXU2YThaTnlWSGVQN0swSGFxQ3VUblc2ZWY1NTZaeWNUeTdPUTFpTGlsRXlBcVRydWhNOENycUpHT0pkNlpnbTRzVFlyYkl5akl3MEJ5ME12WDV6Mmh6M280U0JjVHc?oc=5",
+      "id": "19210ebb3d2330db0e3e5a213cbfab6999982d1c12c625fc9d452ab20b96ae65",
+      "title": "Vai viajar no fim do ano? Veja quais estradas de SP já têm pedágio free flow - Terra",
+      "source": "Terra",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOMEFadURSdF9LRWw0TXh5a2hjUVFDOG02akI1OVlsWWhvdFROQ2o2a3dFaFZ5NDlGMjFOZHl3SXNrOEdnbVhIOWRCalFqdEdGdjFFMWVxZXhCY1F0NS1IcGpLNFMyVGZ3TkU4R2ZZbjY1TlFHNWZuMVdDblJzTjNKLUZSWmhiYVpoOE9wR3o0dVF6d0ZNbXdNSUF5bGZ3OEdueVpfdXdjcFFRLXRiQW1YOGFyejlVNGNXNG83aHBxcUJidlh5U2NuM0QzX2NOZXpvSjIyaGY5cWQ2UGx0MUVMbWNfb0syb3Q0S1ZkTU1aajk0TDBmNVFWTDFlbTBGYVE?oc=5",
       "resolved_link": "",
-      "published": "2026-12-25T13:30:00+00:00",
-      "published_raw": "Fri, 25 Dec 2026 13:30:00 GMT",
-      "snippet": "Rodovias da região devem receber 1,3 milhão de veículos no fim de ano Dhoje Interior",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" reajuste | \"SP-310\" \"Ecovias Noroeste\"",
-      "category": "geral",
+      "published": "2026-12-26T08:41:00+00:00",
+      "published_raw": "Sat, 26 Dec 2026 08:41:00 GMT",
+      "snippet": "Vai viajar no fim do ano? Veja quais estradas de SP já têm pedágio free flow Terra",
+      "term": "\"Ecovias Noroeste\" tarifa",
+      "category": "free flow",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20tarifa%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-26T09:12:48.491405+00:00"
+    },
+    {
+      "id": "7933f31e13b41c47be746ff1c2cfe6adab40bb5812d34c4db7eb6f52cd2eee35",
+      "title": "Vai viajar no fim do ano? Veja quais estradas de SP já têm pedágio free flow - Estadão",
+      "source": "Estadão",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPX3M0SlhmYm0wU3RfUE1GTHVRc3NfclJual9sWHpZMzc0el9CR292N29jYWFoOEtzNFpYejMtUmVNd09sVFBBdVRRMHNVdllLdzM1eHg3bnowMFJYaVh0SnZOLVZxMGwwdlFyQkF1WXZqOTRJMUc4LUZodjVJalNDZW1mYkVQY3lzLVUtbWUyaXRBTlBRektyb3M5SWg2Y2ZvS0cxOUl2VVFpX0ww0gGyAUFVX3lxTE1FZ0lNd21NSGdwcmdNbDJBa2RNdUpESDRqYlNOY2hUbl9OdVhDZXBmM3h1cDk4MTYwWHZqbEF6N3Jkem11V1NhTEstQnRRcVR5dnBWSnJMdjRKWGo1aU1OcHdkWTNrSE41ZDh6ZnQ3TWtLTjFmbjNBMURrN2RiTU9HbHhad3ZrRWRyT0hod2xnWnRyalJmb3gwSFl2SVl1emhwVmNoMW01SDYyajhPX0dBYmc?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-26T08:30:00+00:00",
+      "published_raw": "Sat, 26 Dec 2026 08:30:00 GMT",
+      "snippet": "Vai viajar no fim do ano? Veja quais estradas de SP já têm pedágio free flow Estadão",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste Paulista\" \"Free Flow\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" trânsito | \"Free Flow\" \"Ecovias Noroeste\" | \"SP-323\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\" | \"pedágio eletrônico\" \"Ecovias Noroeste\"",
+      "category": "free flow",
       "image_url": "",
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-26T00:49:53.707120+00:00"
+      "collected_at": "2026-12-26T09:12:39.555740+00:00"
     }
   ]
 }
