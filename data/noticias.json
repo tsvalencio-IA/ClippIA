@@ -1,11 +1,44 @@
 {
-  "updated_at": "2026-12-26T21:19:03.877963+00:00",
+  "updated_at": "2026-12-27T03:16:08.391858+00:00",
   "period": "24h",
   "period_hours": 24,
-  "total": 4,
+  "total": 3,
   "total_images": 0,
-  "new_items": 4,
-  "errors": [],
+  "new_items": 3,
+  "errors": [
+    {
+      "termo": "\"pedágio eletrônico\" \"Ecovias Noroeste\"",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"Ecovias Noroeste\" tarifa",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"Ecovias Noroeste\" obras",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"Ecovias Noroeste\" interdição",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"Ecovias Noroeste\" acidente",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"Ecovias Noroeste\" trânsito",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"SP-323\" \"Ecovias Noroeste\"",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"SP-326\" \"Ecovias Noroeste\"",
+      "erro": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "terms": [
     "\"Ecovias Noroeste Paulista\"",
     "\"EcoNoroeste\"",
@@ -46,23 +79,6 @@
   ],
   "items": [
     {
-      "id": "6130059c0e2ed4e51cb047eea25dbc71f89eb4be24bd260c3158150b8db2da3b",
-      "title": "Jovem de 24 anos morre após grave acidente de moto - Votunews",
-      "source": "Votunews",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOY0QyWllnTTdMMW1uS0dCTUZhb1Q4QnRGZWIwbm40X1Qta0NQc0JNMHFRMWlKVmJLSFBaVXNHVjFUS21RODFfTHQtZ0hnSDhxaXdXU1Y0VHF4eXlhcGwzTGhGS3FDMEE5WW1jOUdUZ1YxLVdadVNwTTRwX1E3NDhlemZRdC15Zw?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-26T15:09:24+00:00",
-      "published_raw": "Sat, 26 Dec 2026 15:09:24 GMT",
-      "snippet": "Jovem de 24 anos morre após grave acidente de moto Votunews",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" trânsito",
-      "category": "acidente/risco",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-26T21:18:47.524832+00:00"
-    },
-    {
       "id": "1987638e1bd0326b2c40f3057ba811f1c1a60987ff88b5be6e4eeaeede3782b5",
       "title": "Pedágio sem cabine: veja onde pagar na viagem de Ano Novo - Diário de Olímpia",
       "source": "Diário de Olímpia",
@@ -71,13 +87,13 @@
       "published": "2026-12-26T13:37:40+00:00",
       "published_raw": "Sat, 26 Dec 2026 13:37:40 GMT",
       "snippet": "Pedágio sem cabine: veja onde pagar na viagem de Ano Novo Diário de Olímpia",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste Paulista\" \"Free Flow\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" TAG | \"Ecovias Noroeste\" multa | \"Ecovias Noroeste\" tarifa | \"Ecovias Noroeste\" trânsito | \"Free Flow\" \"Ecovias Noroeste\" | \"SP-310\" \"Ecovias Noroeste\" | \"SP-323\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\" | \"pedágio digital\" \"Ecovias Noroeste\" | \"pedágio eletrônico\" \"Ecovias Noroeste\" | \"pórtico\" \"Ecovias Noroeste\"",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste Paulista\" \"Free Flow\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" TAG | \"Ecovias Noroeste\" multa | \"Free Flow\" \"Ecovias Noroeste\" | \"SP-310\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\" | \"pedágio digital\" \"Ecovias Noroeste\" | \"pórtico\" \"Ecovias Noroeste\"",
       "category": "pedágio",
       "image_url": "",
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-26T21:18:47.524793+00:00"
+      "collected_at": "2026-12-27T03:15:53.927837+00:00"
     },
     {
       "id": "19210ebb3d2330db0e3e5a213cbfab6999982d1c12c625fc9d452ab20b96ae65",
@@ -88,13 +104,13 @@
       "published": "2026-12-26T08:41:00+00:00",
       "published_raw": "Sat, 26 Dec 2026 08:41:00 GMT",
       "snippet": "Vai viajar no fim do ano? Veja quais estradas de SP já têm pedágio free flow Terra",
-      "term": "\"Ecovias Noroeste\" tarifa",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste Paulista\" \"Free Flow\" | \"Ecovias Noroeste\" | \"Free Flow\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\"",
       "category": "free flow",
       "image_url": "",
       "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20tarifa%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-26T21:18:56.836649+00:00"
+      "collected_at": "2026-12-27T03:15:53.927924+00:00"
     },
     {
       "id": "7933f31e13b41c47be746ff1c2cfe6adab40bb5812d34c4db7eb6f52cd2eee35",
@@ -105,13 +121,13 @@
       "published": "2026-12-26T08:30:00+00:00",
       "published_raw": "Sat, 26 Dec 2026 08:30:00 GMT",
       "snippet": "Vai viajar no fim do ano? Veja quais estradas de SP já têm pedágio free flow Estadão",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste Paulista\" \"Free Flow\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" trânsito | \"Free Flow\" \"Ecovias Noroeste\" | \"SP-323\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\" | \"pedágio eletrônico\" \"Ecovias Noroeste\"",
+      "term": "\"SP-351\" \"Ecovias Noroeste\"",
       "category": "free flow",
       "image_url": "",
       "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "search_url": "https://news.google.com/rss/search?q=%22SP-351%22%20%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-26T21:18:47.524741+00:00"
+      "collected_at": "2026-12-27T03:16:08.041695+00:00"
     }
   ]
 }
