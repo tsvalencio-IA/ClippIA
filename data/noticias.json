@@ -1,17 +1,13 @@
 {
-  "updated_at": "2026-12-27T12:34:01.051542+00:00",
+  "updated_at": "2026-12-27T19:17:07.205067+00:00",
   "period": "24h",
   "period_hours": 24,
-  "total": 1,
+  "total": 2,
   "total_images": 0,
-  "new_items": 1,
+  "new_items": 2,
   "errors": [
     {
-      "termo": "\"Ecovias Noroeste\" acidente",
-      "erro": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "termo": "\"SP-333\" \"Ecovias Noroeste\"",
+      "termo": "\"Econoroeste\"",
       "erro": "HTTP Error 429: Too Many Requests"
     }
   ],
@@ -55,21 +51,38 @@
   ],
   "items": [
     {
-      "id": "1987638e1bd0326b2c40f3057ba811f1c1a60987ff88b5be6e4eeaeede3782b5",
-      "title": "Pedágio sem cabine: veja onde pagar na viagem de Ano Novo - Diário de Olímpia",
-      "source": "Diário de Olímpia",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYzVkRG1KbEtTcFd3WGxPcmtuRUtJeUM4cW5KNkFhWjdWSm1EaU1GQjJUSlhQYkdZZXZobmYxanVUOS1URU1KRWRLNVVuTlozZDBmcHBZWTNxUDVsM1pNb29VWV91NDN0T3ZMRFU1N1lDOXI0MWFRRGRzbDVnREV6RlB3VGx4cFBjSFlnSFRB?oc=5",
+      "id": "e481813d70098b7c59e7cdb623505a070e52f2af1347be996b690191acf831dd",
+      "title": "Operação Ano Novo: 629 mil veículos nas rodovias da região - GuairaNews",
+      "source": "GuairaNews",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcFJmRm9xdU8wNXFjQURrSC0wd1J1SmU1RDVHel9vQ05IaTZqZjVidlRfS3d3OFhZQmhHYjdremtWWXVTd2hsNGI3bVRNQWdnTXJQU0o5M3FpQ2VSUktTNnN1SWFtaTNVSlVlRDJuYUhBS3M4bC1vUmVvdG9mcHBEMmxBSHpoOGVOTmF3bTlJMFRUelpUd2d1R3ZrYWk?oc=5",
       "resolved_link": "",
-      "published": "2026-12-26T13:37:40+00:00",
-      "published_raw": "Sat, 26 Dec 2026 13:37:40 GMT",
-      "snippet": "Pedágio sem cabine: veja onde pagar na viagem de Ano Novo Diário de Olímpia",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste Paulista\" \"Free Flow\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" TAG | \"Ecovias Noroeste\" multa | \"Ecovias Noroeste\" tarifa | \"Ecovias Noroeste\" trânsito | \"Free Flow\" \"Ecovias Noroeste\" | \"SP-310\" \"Ecovias Noroeste\" | \"SP-323\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\" | \"pedágio digital\" \"Ecovias Noroeste\" | \"pedágio eletrônico\" \"Ecovias Noroeste\" | \"pórtico\" \"Ecovias Noroeste\"",
-      "category": "pedágio",
+      "published": "2026-12-27T15:31:48+00:00",
+      "published_raw": "Sun, 27 Dec 2026 15:31:48 GMT",
+      "snippet": "Operação Ano Novo: 629 mil veículos nas rodovias da região GuairaNews",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" reajuste | \"SP-310\" \"Ecovias Noroeste\" | \"SP-323\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\" | \"pedágio eletrônico\" \"Ecovias Noroeste\" | \"pórtico\" \"Ecovias Noroeste\"",
+      "category": "geral",
       "image_url": "",
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-27T12:33:46.026508+00:00"
+      "collected_at": "2026-12-27T19:16:51.301406+00:00"
+    },
+    {
+      "id": "26e31d318c1157f857e03f89eeb811f8e288e8b88d38fe83f12117470f112dad",
+      "title": "Motociclista fica ferido após colisão com caminhonete na Rodovia Washington Luís - São Carlos no Toque - São Carlos no Toque",
+      "source": "São Carlos no Toque",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVlQ1dVlZb0Z1TUdISDVWRVItRDFrLU4ySWVWZUlpSk41Sl8wTWFPUG9aREpFaUJDWnY2aEVuTmZGSG52Z3pOSE9KMW95YTlOVnFIMkZoOEVnS01TN0NiTlU3OXhoN2RGYk9KN3pmRDFPOU1UQUJjQW1UckVsNmtuaWFybUxnSExrT2lBckIzUlRhVzllS1ZVbXpLTHlzLVpRSks1aXNLWkw3VThCYmNB0gG0AUFVX3lxTFBGQVEtakFOOVQwcFVJSDZ6RGhvN3BmdmtkSkdacVVhb3NYbHRPYUxRNlk2X2hYcTRjS21hSXpKUjJqbXFuS2MtMlE2WTFGMDV6Mk5TTzdiMGNFOU1xSy1QM0VfeDFaZzFnYXJNakpVMnpTT0tUS1RVeW9zeTc3YjJMSzJpcHR0VlNDd1o0anFvS012bFMxZWZtRVdaS3dUcDA3Y0l0a2lPUEhXOFo5bmkwTXdVYg?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-27T12:43:49+00:00",
+      "published_raw": "Sun, 27 Dec 2026 12:43:49 GMT",
+      "snippet": "Motociclista fica ferido após colisão com caminhonete na Rodovia Washington Luís - São Carlos no Toque São Carlos no Toque",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"SP-310\" \"Ecovias Noroeste\"",
+      "category": "acidente/risco",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-27T19:16:51.301551+00:00"
     }
   ]
 }
