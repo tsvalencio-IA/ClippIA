@@ -1,11 +1,20 @@
 {
-  "updated_at": "2026-12-28T10:33:50.635724+00:00",
+  "updated_at": "2026-12-28T10:46:05.778391+00:00",
   "period": "24h",
   "period_hours": 24,
   "total": 2,
   "total_images": 0,
   "new_items": 2,
-  "errors": [],
+  "errors": [
+    {
+      "termo": "\"pedágio digital\" \"Ecovias Noroeste\"",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"Ecovias Noroeste\" reclamação",
+      "erro": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "terms": [
     "\"Ecovias Noroeste Paulista\"",
     "\"EcoNoroeste\"",
@@ -60,7 +69,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-28T10:33:35.119805+00:00"
+      "collected_at": "2026-12-28T10:45:49.695177+00:00"
     },
     {
       "id": "26e31d318c1157f857e03f89eeb811f8e288e8b88d38fe83f12117470f112dad",
@@ -77,7 +86,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-28T10:33:35.119871+00:00"
+      "collected_at": "2026-12-28T10:45:49.695397+00:00"
     }
   ]
 }
