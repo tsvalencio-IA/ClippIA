@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-29T05:43:14.102073+00:00",
+  "updated_at": "2026-12-29T14:09:48.583330+00:00",
   "period": "24h",
   "period_hours": 24,
-  "total": 19,
+  "total": 15,
   "total_images": 0,
-  "new_items": 19,
+  "new_items": 15,
   "errors": [],
   "terms": [
     "\"Ecovias Noroeste Paulista\"",
@@ -46,6 +46,57 @@
   ],
   "items": [
     {
+      "id": "9cab278088d9855eb62113707b4bef21a751f86bf5bae3cd50922c62ee341577",
+      "title": "Ecovias suspende obras na Rodovia Washington Luís durante feriado de Ano Novo - Região Noroeste",
+      "source": "Região Noroeste",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcFlaN2VicFdoaW1iQnpYeTFaVGRLZjJ3a3ZsUl92NF9QRUVJdmZXLXltMWQ2NFNjMVJ1bDczRGRmaFE1eUdOZU9iX0RaU3MwcDY0dGJBY0lHZ08yUl9LVFhUZHpEYzB6d0ZKbFNXQWIyX21FMVk2QjdBMFN4bkhDYmdLdnhGUzFUOS1tdHNiWkdpME51ZlhIRzhoUi0ycDVsaWZXanhPTTA?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-29T13:30:00+00:00",
+      "published_raw": "Tue, 29 Dec 2026 13:30:00 GMT",
+      "snippet": "Ecovias suspende obras na Rodovia Washington Luís durante feriado de Ano Novo Região Noroeste",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" interdição | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" reajuste | \"SP-310\" \"Ecovias Noroeste\"",
+      "category": "obras/interdição",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-29T14:09:32.897585+00:00"
+    },
+    {
+      "id": "cdf1fe726a0f434a5068eb40369ee6e7212a9d3b190c0d97930e5cf7563260f1",
+      "title": "Corpo em avançado estado de decomposição é encontrado em rodovia no interior de SP - G1",
+      "source": "G1",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOeWZHV0NYcUJLZjNub3JXQThyYUhTcVhHejBkRzdKRFVsbXk2Q2YxU04yRjV6Qml2TVVGVUo3LWJ5LXp1a29XYUZWaXp6UUtYcnhHTlVEb3ZJaVB2djN1UXBTc1ZqYU1HTHVaZEZ6Qnc5SjFJMmVTS3ppZVk0MS05WkRHU3dYTU82dlo5OHdHLVQtNVhRNmVJMTZNaDRuZFpDYk5Cck1HTHV5ckpTNHFtUmJLLUY2ZlUwREVTbzBOSkhqcVZYeUdWN1lwYzZ0VDdnSXhLa0xTeEgxTlNYQ3l2NXBIVdIB8gFBVV95cUxORzA2dlcwektXenl6SE5YZVUyTEVyYnZsbGk4THZwVTJwUHctYlZzYno5MGQxUG9QQWl5Mk5JQ2pEbzJzM1pFTjFqVG9qS3cxTWlLQ0VhcGZjUFE5OUNGYWtZZWpaUVZVR2U0R1lBM1UzTVpqUzhCNTc2Y0hXYW9Xdnc4YklPYm1DeUZOVjBONGFyYk1zYlI2WEVrRGtDUmlLOFVZbzBCalNTLVZ4UnlYWXhKa2JDTTRVWUpGcVNyVWJsbXJqcjk5b0I5Tlo4blRnLUtXb0ZieGVVVGtxSDNxY0ZoU1ZYZ2FCMHNvbC1tN0I0QQ?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-29T12:32:05+00:00",
+      "published_raw": "Tue, 29 Dec 2026 12:32:05 GMT",
+      "snippet": "Corpo em avançado estado de decomposição é encontrado em rodovia no interior de SP G1",
+      "term": "\"Ecovias Noroeste\" ARTESP",
+      "category": "regulatório",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20ARTESP%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-29T14:09:44.987029+00:00"
+    },
+    {
+      "id": "60a9d1b60473e355cd2cb43c3971b8ecc939e7ff33ebf402c18e93b8e9b7ceb7",
+      "title": "Corpo em decomposição é achado na Washington Luís em Araraquara - Araraquara Agora",
+      "source": "Araraquara Agora",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTVBMendKMy0tVFozQ0pYczV2dnBWbWxLdzVXc0Zkal85ZjJyU2NWTW94RWp0bm1feFVyd0hfTkJqcXNtNXV5cXRZVnZiT0wyZUMwcm1KUXRLODlfUm1PSWlMUENoRFRJMkx2c3NJN2JrdGwwRjExbnlTeXdkaGJ5OXVjQTRFVThFY25HaWFtcXJjaVBQc1F4OGhXaFdmNGgzQnBBTEJmeXE?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-29T11:25:00+00:00",
+      "published_raw": "Tue, 29 Dec 2026 11:25:00 GMT",
+      "snippet": "Corpo em decomposição é achado na Washington Luís em Araraquara Araraquara Agora",
+      "term": "\"SP-310\" \"Ecovias Noroeste\"",
+      "category": "geral",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22SP-310%22%20%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-29T14:09:46.057713+00:00"
+    },
+    {
       "id": "ba13825685b1d33d240e1215ab7fe79e337e31a52a33c6bc912400d352b54d57",
       "title": "Obras provocam alterações no trânsito de veículos nas rodovias da Ecovias Noroeste Paulista no interior de São Paulo até sábado (2) - Diário do Transporte",
       "source": "Diário do Transporte",
@@ -60,7 +111,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-29T05:42:57.471384+00:00"
+      "collected_at": "2026-12-29T14:09:32.897158+00:00"
     },
     {
       "id": "30a597a531102ddc59d5e96ef733f85014804252db5372766792fa2b42d927ac",
@@ -77,7 +128,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20%22Free%20Flow%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-29T05:42:59.704066+00:00"
+      "collected_at": "2026-12-29T14:09:34.967220+00:00"
     },
     {
       "id": "938e13249f6e8df8fa9a3328124209f28adb4406b22f0e27342d1df8cbcdbf22",
@@ -94,7 +145,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22EcoRodovias%22%20%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-29T05:43:10.917955+00:00"
+      "collected_at": "2026-12-29T14:09:45.514553+00:00"
     },
     {
       "id": "299fb60ea31ddb91a60af85abcb9b1e261886f25cf333c309902885580c6e487",
@@ -111,7 +162,24 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22SP-333%22%20%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-29T05:43:13.191041+00:00"
+      "collected_at": "2026-12-29T14:09:47.709760+00:00"
+    },
+    {
+      "id": "35ffc2c1c52d551659a40bbb72ba1435c8afb5c8ae359ba7a6d853941b803553",
+      "title": "Passagens no Free Flow sobem 232% com tags ConectCar em 2026 - MT de Fato",
+      "source": "MT de Fato",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOb2J0WHFCZzFoMzJNTndCaTVXd3oxWWRaTTN4STBuOWE1dXBpaldETlREMnB1YUtJaEw0bHVZaENod0oxOG56UTJ3eTRYeVlvT0RWUVRLZlNfTjNwd0dIMkVVZ1l5TUdQaWNRRDVZblBtVXJLLXVuRTdBT1BBR1lJS3c1RFZPNTl6enBnMmF5MHZoVS1VY2NhVg?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-28T18:24:56+00:00",
+      "published_raw": "Mon, 28 Dec 2026 18:24:56 GMT",
+      "snippet": "Passagens no Free Flow sobem 232% com tags ConectCar em 2026 MT de Fato",
+      "term": "\"Ecovias Noroeste Paulista\" \"Free Flow\" | \"Ecovias Noroeste\" TAG | \"Free Flow\" \"Ecovias Noroeste\" | \"pedágio eletrônico\" \"Ecovias Noroeste\"",
+      "category": "free flow",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20%22Free%20Flow%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-29T14:09:34.967259+00:00"
     },
     {
       "id": "c6b101174feebe8ad0ae9415d42d6fd2d9633fafc35611bca7e191b8300353c5",
@@ -128,7 +196,24 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20obras%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-29T05:43:08.071712+00:00"
+      "collected_at": "2026-12-29T14:09:42.855556+00:00"
+    },
+    {
+      "id": "73631d51098906adb51e0e0f64a76a4ec900632da7360b8e5804e7b8d5ac52f9",
+      "title": "Atenção redobrada nas rodovias no Ano-Novo - Jornal Imparcial",
+      "source": "Jornal Imparcial",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQlltMU9TNjktNi1hY2ExcjlDVG5zbS1MejBFWGxkbEZ4cVVpR0VLNTh6TlR6cGZic3o4UTRxQTBlaVBuZnBIbkhuUEFySmVVRml4SnQzMy1pM3pOcENvNGlyTWtQSXh6NHY2WW5JTVpqMTVEeDE5TURXdS16SnhkR0hrUDdfVlpoNTlwd2tR0gGOAUFVX3lxTFBCWW0xT1M2OS02LWFjYTFyOUNUbnNtLUx6MEVYbGRsRnhxVWlHRUs1OHpOVHpwZmJzejhRNHFBMGVpUG5mcEhuSG5QQXJKZVVGaXhKdDMzLWkzek5wQ280aXJNa1BJeHo0djZZbklNWmoxNUR4MTlNRFd1LXpKeGRHSGtQN19WWmg1OXB3a1E?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-28T18:05:41+00:00",
+      "published_raw": "Mon, 28 Dec 2026 18:05:41 GMT",
+      "snippet": "Atenção redobrada nas rodovias no Ano-Novo Jornal Imparcial",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\" | \"SP-323\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\"",
+      "category": "obras/interdição",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-29T14:09:32.897438+00:00"
     },
     {
       "id": "7c29a17833cba1b8e87eff38bec761990a82e8b3eac67f35e8c6e625e481ca24",
@@ -145,7 +230,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-29T05:42:57.471463+00:00"
+      "collected_at": "2026-12-29T14:09:32.897287+00:00"
     },
     {
       "id": "10c07482b937c5536cded3d2ac757fc4014884ca182dc3f838b7ae5473298d23",
@@ -162,7 +247,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22SP-326%22%20%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-29T05:43:12.630494+00:00"
+      "collected_at": "2026-12-29T14:09:47.134070+00:00"
     },
     {
       "id": "8337220f29d66e2a8338b7b9c6f9777395b59fb58606fe24dad1a15feda8c67e",
@@ -173,13 +258,13 @@
       "published": "2026-12-28T16:04:51+00:00",
       "published_raw": "Mon, 28 Dec 2026 16:04:51 GMT",
       "snippet": "Obras na Washington Luís: confira o cronograma na semana de Ano Novo - São Carlos em Rede São Carlos em Rede",
-      "term": "\"Ecovias Noroeste\" obras",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" obras",
       "category": "obras/interdição",
       "image_url": "",
       "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20obras%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-29T05:43:08.071761+00:00"
+      "collected_at": "2026-12-29T14:09:32.897691+00:00"
     },
     {
       "id": "10ffedab9c082e459411b9c4917131b3124fd940a166c32eda0cb25386be3a8b",
@@ -190,13 +275,13 @@
       "published": "2026-12-28T15:29:36+00:00",
       "published_raw": "Mon, 28 Dec 2026 15:29:36 GMT",
       "snippet": "Dezembro fecha com onda de reajustes e novos pedágios Free Flow pelo país Estradas",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste Paulista\" \"Free Flow\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" reajuste | \"Ecovias Noroeste\" tarifa | \"Ecovias Noroeste\" trânsito | \"Free Flow\" \"Ecovias Noroeste\" | \"pedágio digital\" \"Ecovias Noroeste\" | \"pedágio sem cancela\" \"Ecovias Noroeste\"",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste Paulista\" \"Free Flow\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" reajuste | \"Ecovias Noroeste\" tarifa | \"Ecovias Noroeste\" trânsito | \"Free Flow\" \"Ecovias Noroeste\" | \"pedágio digital\" \"Ecovias Noroeste\" | \"pedágio sem cancela\" \"Ecovias Noroeste\"",
       "category": "free flow",
       "image_url": "",
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-29T05:42:57.471635+00:00"
+      "collected_at": "2026-12-29T14:09:32.897505+00:00"
     },
     {
       "id": "935b26f79e5495486185b442d1c8c2658149e1e44d5113eee20b07dac9d50cb4",
@@ -207,166 +292,13 @@
       "published": "2026-12-28T14:32:30+00:00",
       "published_raw": "Mon, 28 Dec 2026 14:32:30 GMT",
       "snippet": "Ecovias Noroeste Paulista suspende cronograma de obras no feriado de Ano Novo Estradas",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" interdição | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" reajuste | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\" | \"SP-323\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\"",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste Paulista\" \"Free Flow\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" interdição | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" reajuste | \"Ecovias Noroeste\" trânsito | \"Free Flow\" \"Ecovias Noroeste\" | \"SP-310\" \"Ecovias Noroeste\" | \"SP-323\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\"",
       "category": "obras/interdição",
       "image_url": "",
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-29T05:42:57.471511+00:00"
-    },
-    {
-      "id": "fb17f3d5c944ad76eca26d3114bf00aa75426009f1706dbb2d19b6d416bbe8b4",
-      "title": "Com MS-276 reaberta, estradas de MS ainda somam 34 interdições nesta segunda (28) - Estradas",
-      "source": "Estradas",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdGlsd19tancwWkNmaVpvaVVJYndVNFk2ZUl2cGkyTVRZeUdQaHFpa0FleHVmYnI1LUlTdVZaOGpwaDI3enBzazByVU50NGVWRzNyQk94WlFrT0hsWGdFMFZCLTQ4SXhSSDdyWHJodmtkVV9JcmNnQ1UwNTc5dFF4SHl3QmVQNkNfRmZfS1J4NEFMSlRFMk1xUG5jUnlHaGZvU1RrYmZn?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-28T14:07:12+00:00",
-      "published_raw": "Mon, 28 Dec 2026 14:07:12 GMT",
-      "snippet": "Com MS-276 reaberta, estradas de MS ainda somam 34 interdições nesta segunda (28) Estradas",
-      "term": "\"Ecovias Noroeste\" trânsito",
-      "category": "geral",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20tr%C3%A2nsito%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-29T05:43:09.780113+00:00"
-    },
-    {
-      "id": "9a18f57609bbeb272734746a2924e0a8d99f2de3d07568ed86981144b0da753a",
-      "title": "Passagens no Free Flow sobem 232% com tags ConectCar em 2026 - Fala Piauí",
-      "source": "Fala Piauí",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdTlxV3FLUWFNV0E4dWRPWFJSOWREX1M2QnJYaXUyNUlScVk4WW1LdktsU3NFcV9wcExTVEc0X20wcWxZX1BTOHBDblJvd2JBR2hHZ0JKLXRIcFlYMVhoWG83VTRFRlRYa29SY3gyY3Z2NC1iMXFxN1MxRENaUGN4aS05U0dGLS00TmRuOEhZTS16NmtiWDNyVFdNbzg3SHFM?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-28T12:37:18+00:00",
-      "published_raw": "Mon, 28 Dec 2026 12:37:18 GMT",
-      "snippet": "Passagens no Free Flow sobem 232% com tags ConectCar em 2026 Fala Piauí",
-      "term": "\"SP-310\" \"Ecovias Noroeste\"",
-      "category": "free flow",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22SP-310%22%20%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-29T05:43:11.504955+00:00"
-    },
-    {
-      "id": "d34a6f5b7af47b2148456176317db40f2c97c721e683c023249803a4b3232322",
-      "title": "Crescimento de 232% nas Passagens do Free Flow em 2026 - Portal Hortolândia",
-      "source": "Portal Hortolândia",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdzZzTUpvcXdZd3M3bkhfc3ctakdYVnJPdEVZTUdsMWtFVkFuTmRHczFfU1J1VGpzVkVoMkJXdm44dHJjS09EaVRQTGxlSFNaakRtY3A2VHQzOUFza3AyLWlNZmQ2SWJJMVpWWTlpcDFNTnlCa2ZQVFZYdGFTY1JYcEdqakRNWjhMdC1LVWVSWUtKZUt0VENvanJBaWY3R1pLVXhYSkE4bXZqWDQxbWpXVUZYVQ?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-28T12:36:23+00:00",
-      "published_raw": "Mon, 28 Dec 2026 12:36:23 GMT",
-      "snippet": "Crescimento de 232% nas Passagens do Free Flow em 2026 Portal Hortolândia",
-      "term": "\"pórtico\" \"Ecovias Noroeste\"",
-      "category": "free flow",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22p%C3%B3rtico%22%20%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-29T05:43:03.559518+00:00"
-    },
-    {
-      "id": "0ac30ddd222c2713af1188f83a150275affcb501624d645758ec7e99c3a790a1",
-      "title": "Passagens no Free Flow sobem 232% com tags ConectCar em 2026 - Jornal de Uberaba",
-      "source": "Jornal de Uberaba",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdVJPSlhMZGRHUWJRS29ReFNJSVh3U0Y5OXRWbzFpQWs1RHRJSlhEYnpnRjJURkt5SGN6N28wTlcwZ04zb0ZyV3FGVWlpWTZHVmJpYWhQRlh2QlVJY1ZtblhNNlNXRUtyenh4SVRVNVA1ejNqMzdLd1dLRmw3czg2SHl3QzBVcXlXdXlTVF9pdmFVdlZPZUNudnNBY2VtX3N4eGRVTXVxbFhQUjI4N3c?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-28T12:35:08+00:00",
-      "published_raw": "Mon, 28 Dec 2026 12:35:08 GMT",
-      "snippet": "Passagens no Free Flow sobem 232% com tags ConectCar em 2026 Jornal de Uberaba",
-      "term": "\"Ecovias Noroeste\" trânsito",
-      "category": "free flow",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20tr%C3%A2nsito%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-29T05:43:09.780031+00:00"
-    },
-    {
-      "id": "83513a2cc6ae69c5d0bb4bf3d804eaae5012ed66ede8e2ebbb36983fd5c2166d",
-      "title": "Passagens no Free Flow sobem 232% com tags ConectCar em 2026 - Tá No Site",
-      "source": "Tá No Site",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUDl3RXU0akF2aUlWc2t1YktRZExQVEYwUU9QVU5heTJxcXVrUE9EQ3VBN3NNYWVNWmxnWjhTMXhVNE95dG16dWF3ZTdiTmZ4Q3ZnSUlWZjVWUUFSNV83cVJyOTVqUWJseE9BUXdHNEowZ2FHODdvbFdyMnNKZzA2RjljZ2k5NlpnYUhLcHZDVVNsNnlYUXJjQ0ZnYzZHMnk3bWtKZnFWSjQ?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-28T12:34:36+00:00",
-      "published_raw": "Mon, 28 Dec 2026 12:34:36 GMT",
-      "snippet": "Passagens no Free Flow sobem 232% com tags ConectCar em 2026 Tá No Site",
-      "term": "\"Ecovias Noroeste\" acidente",
-      "category": "free flow",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20acidente%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-29T05:43:09.205896+00:00"
-    },
-    {
-      "id": "8e55afe1f89d5405d94385db8b6904bbc1bbf35169c0c36d7321f47c7bb19184",
-      "title": "Passagens no Free Flow sobem 232% com tags ConectCar em 2026 - Portal iG",
-      "source": "Portal iG",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdndEcE1CcktTSnFMWUlVYlBOQThzVEw1Y2pxOEVISUNSamxzR2hLVzFXaGJPd3plTUQ0Yk9faGFyenRTXzdsejh4M0d3UjFVblloMzFiTDV6LXU4akNKQzg1R0huRVZfc041THRNb1VFYUJBeVphTFpHSC1hOER0YXlwdkwxX2xLUF9FeG1RSWxJeWpSajdtVDVielBuTHhvUGNsdzdzcTZ0MlQ3bEhxZ3J3R254UkZGSzJQM3Vxc3M0cXlhSUtj?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-28T12:31:13+00:00",
-      "published_raw": "Mon, 28 Dec 2026 12:31:13 GMT",
-      "snippet": "Passagens no Free Flow sobem 232% com tags ConectCar em 2026 Portal iG",
-      "term": "\"Ecovias Noroeste Paulista\" \"Free Flow\" | \"Ecovias Noroeste\" TAG | \"Free Flow\" \"Ecovias Noroeste\" | \"pedágio eletrônico\" \"Ecovias Noroeste\"",
-      "category": "free flow",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20%22Free%20Flow%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-29T05:42:59.704104+00:00"
-    },
-    {
-      "id": "5547a44fbb85d4fbbcd5dae541fa8ce44308924bfa27e6c3c29ccdf4f875d867",
-      "title": "Passagens no Free Flow sobem 232% com tags ConectCar em 2026 - Portal UAI",
-      "source": "Portal UAI",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQRjlqZmRMWXo4ZFNkQlQyejJTUjBTRTRfc1RxR0xrRk5ZZHFtYUVULXhQLVJBZDU2R1dqbDQwSy1KSUFFMkZ3QVhtY01WajhwaUQ1WVJGNThUbUxuWUdPM2s0ZnJmYnZ5dExZSEgtV3NySVl3MjkyaUJoaUJ5U3h3Yy1uN24xNzdJT1ZkakFUZjJZYVBJTVhtMS15TnNzb1VGTWUtak9LOVo3YWVTLXlIM1c3enJOOTQ2Rk9CU2VMT1VHeFlTUTZndmpDYmdqMURrdmR6dERIUExPRmhGWUhmTGRPTkh6NkUzMVd2SWpJd3l1cE9S?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-28T12:30:00+00:00",
-      "published_raw": "Mon, 28 Dec 2026 12:30:00 GMT",
-      "snippet": "Passagens no Free Flow sobem 232% com tags ConectCar em 2026 Portal UAI",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\"",
-      "category": "free flow",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-29T05:42:57.471596+00:00"
-    },
-    {
-      "id": "484f049690f17904e0832c94675ebfd104aa7e34bd43686073b831381cfdeab6",
-      "title": "Operação de Ano Novo nas rodovias começa nesta terça-feira - Diário de Olímpia",
-      "source": "Diário de Olímpia",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUWt0Qmp1WkduNS1nMXpST3hod3FCVXc5X0tNcXZ4aVlmS1Z6bmVsa1ktbG84STd4dmNIZnVCVTRWQVRPMzl6V3pkTnl0UVgtalNvN0daRXlGSS1qTUpJQk5jOTVITl84ZTN5UTVfenpILWRjY3hNUzZNRDB6cHdsTzdGalNQU21NV09iN0N6d0dwTk5rSVRXWnpB?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-28T12:19:33+00:00",
-      "published_raw": "Mon, 28 Dec 2026 12:19:33 GMT",
-      "snippet": "Operação de Ano Novo nas rodovias começa nesta terça-feira Diário de Olímpia",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\"",
-      "category": "geral",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-29T05:42:57.471561+00:00"
-    },
-    {
-      "id": "89223d563ef2c655c3d3f0fcb63d301b1d42f176257556fffde8f32c97d4516c",
-      "title": "Celta capota na SP 351; acidente registra vítima fatal - São Carlos em Rede - São Carlos em Rede",
-      "source": "São Carlos em Rede",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVjFLVmY3aV9Uc3FMVDF1UlpMVVgyb2Z1MUFzT1d6X1J4SEd1aHBCaG11aTNhTHlNcGZLNmxybmFpTEZwUGNxODRoNFFqVXdhMEMzR0FrX0U4eVIzOWVZb2xaUnp6dkpjdWRjYjM0N1ZIQ1FRelZCQV9zclhTaHRIXzd4bFhnQkxJVE0yUzJB0gHvAkFVX3lxTE1JWFVKNkp6WkZzd2xxZDAxNjlNdGxtd040S09JRGVrRlM5NGdnQW1jQ1ZHM2IzRG9qU0hoanNURFl1cmU4aW9hS0haWEpLY1Z4S091aEJGYV9Zd2tLcVRXbVZJbkNkRTNURHV0X1ZOTjlGTmgyU1hiOTJNSDdvRzV2NGhSQlh2dk1GYkw2V3M1T3k2Z25sQkozTWxDSjRtVXNlM2xfNXVYYUdpMk9DejM5RGNIendBVFQ5TE5fS0VCalpBZTZLXzkyT0lkWXhDQXMxcldNclhzWUpDY3FRSl96Sk5rZkg0VVpEQXhTdEx1RkFjVXd1S2dNVmdyS2xBUzA3YXhDNllwQVhVQVFndVQ3RGNjZFpLSjF6ZUl0ZEx0Vmp2Q2RnN2Rnd1kwYmNYNzZ2TUF2NmtTQVhnaGlnY2piRGpqSW5VMzI1VEtBYmRUTGVMQjFKM3FHRi1OZ2pUUHJJb1labWVlWGU2SXF2QlU?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-28T09:40:54+00:00",
-      "published_raw": "Mon, 28 Dec 2026 09:40:54 GMT",
-      "snippet": "Celta capota na SP 351; acidente registra vítima fatal - São Carlos em Rede São Carlos em Rede",
-      "term": "\"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" interdição | \"Ecovias Noroeste\" trânsito | \"SP-351\" \"Ecovias Noroeste\"",
-      "category": "acidente/risco",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-29T05:42:59.118790+00:00"
+      "collected_at": "2026-12-29T14:09:32.897365+00:00"
     }
   ]
 }
