@@ -1,28 +1,11 @@
 {
-  "updated_at": "2026-12-30T13:34:26.711560+00:00",
+  "updated_at": "2026-12-30T20:57:58.074562+00:00",
   "period": "24h",
   "period_hours": 24,
-  "total": 11,
+  "total": 5,
   "total_images": 0,
-  "new_items": 11,
-  "errors": [
-    {
-      "termo": "\"Free Flow\" \"Ecovias Noroeste\"",
-      "erro": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "termo": "\"pedágio digital\" \"Ecovias Noroeste\"",
-      "erro": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "termo": "\"pedágio eletrônico\" \"Ecovias Noroeste\"",
-      "erro": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "termo": "\"Ecovias Noroeste\" ARTESP",
-      "erro": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "new_items": 5,
+  "errors": [],
   "terms": [
     "\"Ecovias Noroeste Paulista\"",
     "\"EcoNoroeste\"",
@@ -63,13 +46,47 @@
   ],
   "items": [
     {
+      "id": "b5b029bf289c23bf2cc95ad3c752e98a398aceddf208f087cf0e04917f525dac",
+      "title": "Mega da Virada: como identificar golpes e falsas premiações - GuairaNews",
+      "source": "GuairaNews",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSFdKc1YzVFEwaVdmRUxFMGZCMUg5SDhUT2tEME53SHVTZWVMRXZCSDJPZkp6THB1SVdYZHNPZVlKYVRVMXdJbnRBY0FMOWplZFhFTVZnRFBKaU1xcW9sMnJDOTk2QmlIVXNUcFR3RWc3aDFhTnNQV2xmUWstenNST21ib2gxckRhZkZ3eC0xMWVkUjFfX1U0?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-30T13:41:58+00:00",
+      "published_raw": "Wed, 30 Dec 2026 13:41:58 GMT",
+      "snippet": "Mega da Virada: como identificar golpes e falsas premiações GuairaNews",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\"",
+      "category": "geral",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-30T20:57:40.731375+00:00"
+    },
+    {
+      "id": "35d2acf6520f36358ce01e876cfec2a4e78ee48d45c71d24758a63f759605f3b",
+      "title": "Delegação de Ibaté com 20 atletas disputa a 101ª Corrida de São Silvestre - Portal SCDN - Porque a informação não para!",
+      "source": "Portal SCDN - Porque a informação não para!",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdjNoN3NQMmhPRDUwS0RzVHBlVmxnQ3BBeXU4UlJheFphZ1lIWFlhbE50a0xsQjdiMkI0Q2JIMnE0SGg4djNBVlZlZE9Rd0R0dU1UQk5wdEViMVdvRFdoZTVpY3U0a3JGOHBGLUtSX0h5VjZ1TzRLMjk4N09FVE9IUEdDS3dWNTlhWkZqcHdnWURsOUstNUdzVFpJb1cxQ255ZVFad2ZfZ04xbEliaHVzZHpR?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-30T12:45:39+00:00",
+      "published_raw": "Wed, 30 Dec 2026 12:45:39 GMT",
+      "snippet": "Delegação de Ibaté com 20 atletas disputa a 101ª Corrida de São Silvestre Portal SCDN - Porque a informação não para!",
+      "term": "\"Ecovias Noroeste\"",
+      "category": "geral",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-30T20:57:42.478686+00:00"
+    },
+    {
       "id": "7ee8d33c11ffb9565be6939e81856d0756a4c7a715ec34d20b2717f7d8c76881",
       "title": "Confira o que abre e fecha no feriado de ano novo - Gazeta de Rio Preto",
       "source": "Gazeta de Rio Preto",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTjI5aEpzNUltM3ZqRnZ1UUZtVk5IX2NBR1dZNWt6MlZyR1owX2EyMmVPaU9DS0xSRTdaVjNfRFVRNWlEak9YLUlhSVA2ZlBHd2J0N1lKajJXSWRCangzbklUTV9qZVFaYWFWM0Q4c3ZwVTdvYUNRa1ZjU0p5STNMZnNfN2RodkpEWDFpSG0wOA?oc=5",
       "resolved_link": "",
-      "published": "2026-12-30T11:15:12+00:00",
-      "published_raw": "Wed, 30 Dec 2026 11:15:12 GMT",
+      "published": "2026-12-30T11:18:20+00:00",
+      "published_raw": "Wed, 30 Dec 2026 11:18:20 GMT",
       "snippet": "Confira o que abre e fecha no feriado de ano novo Gazeta de Rio Preto",
       "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\"",
       "category": "geral",
@@ -77,41 +94,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-30T13:34:11.422883+00:00"
-    },
-    {
-      "id": "5c324a55d1d0004600cce14d1deb4961bf69517d249b64681c98778e540c9196",
-      "title": "Polícia Civil prende suspeito de matar comerciante durante assalto - Votunews",
-      "source": "Votunews",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSHRJTmtQN3p6NGdyWG9HX1ZPbThqcWZaVTd2cHhrQWYzS19tdHYyYnJWUF81Z3hUUWRFRGVuQzJvVkc1SFQ0Sy02T0ZodnMtLU9Lb1hvSjVJSV96WTNEcTR3d2s5aHBhYTF1dmdoU0M0QTh6UTNYR3AzZUpLQnJiRDZ4dHdPTUVVMjdYNmhwSW5RQ1otRFNhb2hKcw?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-30T04:14:05+00:00",
-      "published_raw": "Wed, 30 Dec 2026 04:14:05 GMT",
-      "snippet": "Polícia Civil prende suspeito de matar comerciante durante assalto Votunews",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" interdição | \"Ecovias Noroeste\" trânsito",
-      "category": "geral",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-30T13:34:11.423035+00:00"
-    },
-    {
-      "id": "3acc0f315caf778adaf8173b0b788fb6c3c0786a5c48de9ba591262229e17d30",
-      "title": "Governo de SP alerta motoristas sobre canais oficiais do Siga Fácil e prazos de pagamento - Votunews",
-      "source": "Votunews",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONGhNdnFHRXVCVnlrNmlmc08xZVNjWXEwZjJmcGVxRXF4TGc5MGRkS3ZTWlE1QUViNzA2cXJXY1ZBUWt4NHRhSmFSUHJlRDFRc1huUHdrMloxS2Nob2t6RWtFUXN2RUJJTnNERkRjalpBczZPNXh2YXlqMzFORHBFSTF4dWNNN0llNTcxNm5tZEJfNUF1NzVKcndNNUVRajUxU2VrbkZXTkcwekxTSDJIUTBhQVQ1ak0tbHc?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-30T04:04:42+00:00",
-      "published_raw": "Wed, 30 Dec 2026 04:04:42 GMT",
-      "snippet": "Governo de SP alerta motoristas sobre canais oficiais do Siga Fácil e prazos de pagamento Votunews",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" TAG | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" tarifa | \"Ecovias Noroeste\" trânsito",
-      "category": "geral",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-30T13:34:11.422964+00:00"
+      "collected_at": "2026-12-30T20:57:40.731286+00:00"
     },
     {
       "id": "b57e14969963eb4b3fd0e391f5d81e8c3b4239264159660f5d883d347114756b",
@@ -122,13 +105,13 @@
       "published": "2026-12-30T01:48:15+00:00",
       "published_raw": "Wed, 30 Dec 2026 01:48:15 GMT",
       "snippet": "Bombeiros confirmam morte de filho, babá e mãe do goleiro Diógenes; atleta continua desaparecido Votunews",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" obras",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" trânsito",
       "category": "acidente/risco",
       "image_url": "",
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-30T13:34:11.423105+00:00"
+      "collected_at": "2026-12-30T20:57:40.731452+00:00"
     },
     {
       "id": "7cb29f07dbe0ec87ecdf800dc4efec179adeacbec72aebd7aa581df1e8396fa9",
@@ -145,109 +128,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-30T13:34:13.090112+00:00"
-    },
-    {
-      "id": "a7c27bcf484eae251ab6b2f87888829a31af5a751f06152ba809b8a91a0f9673",
-      "title": "Acidente com caminhão de cimento interdita trecho da Washington Luís - Diário do Grande ABC",
-      "source": "Diário do Grande ABC",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQXJURms1WjZUUkF1RE9Cb0ZyQ21uVnVCT2NhdTV6NUpKWG9aRjBfZjlmTzA0OU1HTWV3X0xzTjYxWmJXQXZfRnVhU2lxbF81Q0RBSDBOMVhWT2Y1cS1IaDZiQVVDZ1hiOEFld2ZxNmZGaDVyWDliVzV1X0ZEemQ2S2RualN2TXZpbDBwaTJ0cGtSZE5uajBNdVBYSFBDdFNmdE9ESEdWTEc1TkRza2c?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-29T19:21:00+00:00",
-      "published_raw": "Tue, 29 Dec 2026 19:21:00 GMT",
-      "snippet": "Acidente com caminhão de cimento interdita trecho da Washington Luís Diário do Grande ABC",
-      "term": "\"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\"",
-      "category": "acidente/risco",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-30T13:34:13.090025+00:00"
-    },
-    {
-      "id": "bd8ab7c1cd9e16591ac279235c0371281fcbb22d98bede2d4f61c5f743a9717e",
-      "title": "URGENTE: Colisão traseira entre caminhões interdita Rodovia Washington Luís - Araraquara Agora",
-      "source": "Araraquara Agora",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORjdnX1ZBYXlpWGVBNndCR1NEa1dRdDB2MzE0MDVaX0lXSk52OXg1eUVhZk0yR0NkbnVxTTF5bzFnME9KY21iNGc3OVpINkpyeTBCcnVUUjltLXIxWW1RTWdRRTRxMUs4XzZoNC04VjA3VVVLaVlVSzlpWktMLWlWMHd6bzhiZ3RaRnVJYVVuZw?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-29T19:12:50+00:00",
-      "published_raw": "Tue, 29 Dec 2026 19:12:50 GMT",
-      "snippet": "URGENTE: Colisão traseira entre caminhões interdita Rodovia Washington Luís Araraquara Agora",
-      "term": "\"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" interdição | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\"",
-      "category": "geral",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-30T13:34:13.090250+00:00"
-    },
-    {
-      "id": "8994b585dd887f80998eda6f151d14aa67a3e309d0e75fcc13d0172efca252b5",
-      "title": "Acidente entre duas carretas interdita Washington Luís e provoca congestionamento de 2,5 km em Ibaté - São - São Carlos em Rede",
-      "source": "São Carlos em Rede",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBFT1A2WTJVVDhtd3R3XzBHemZOUUxOOXBEd2xoX3JVMXdCTW84Wk1sbi1aQlVsOUMwSVJFbW1DYV9GY3RpM2ZWbnZ2dEduN1ctMV9tQi1kUzB4Qk9kb0FMY1gxZ2V3eWQ5VGRCd0tkMmZwYWRjZTk3RTZFTdIBgAFBVV95cUxQN0phOFJuZVRta29DY08tN3V4LWpYV3ZvVlB3TzI1ZHdlZW1VY3liWUZpa01NMWtiREE2Qmw3VkJwQ3dTaHFOWnhVU0ZMR3pTaUhmdFpIeW1mejU0czB1VnZWX0daZ1E4RWthRHlkSkIyYmVJQWl1bWltOHhCaWQzbA?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-29T17:48:27+00:00",
-      "published_raw": "Tue, 29 Dec 2026 17:48:27 GMT",
-      "snippet": "Acidente entre duas carretas interdita Washington Luís e provoca congestionamento de 2,5 km em Ibaté - São São Carlos em Rede",
-      "term": "\"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" interdição | \"SP-310\" \"Ecovias Noroeste\"",
-      "category": "acidente/risco",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-30T13:34:13.090472+00:00"
-    },
-    {
-      "id": "4515da09c344c46f810f554d210f99d6d15764b7945b97409e161b9ce8d0bdd2",
-      "title": "Corpo em avançado estado de decomposição é encontrado na rodovia Washington Luís - São Carlos em Rede - São Carlos em Rede",
-      "source": "São Carlos em Rede",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBnUnFGd2lYVHRpS1RHR2ZLYnhRSmgwWGh3RGhGTjVIOVJwakZTUXJtLUN2ZWZYOEZVNUdienBaeG5aMHcxUjNiWnVpdHZMWjB2M2NSQWI1M0ZrSmF2aXY5cVNBNHhMYzFjRXBJNGVVRXE5d9IBd0FVX3lxTE9vTXUwUGRNY0JiT1BrT1BqM0U1WkpvVDdNX2F5X2M2S0dEVVA3cFE2UFc5elpYNlNqRGdWTUh1d21FaF9FMkZ3Y1Yybk1zVHVkaW04ZmVaUXRwWjZya1JuVVY4X1dJeXZqQjNEYkgzUVVFUm5PZ2hN?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-29T14:51:41+00:00",
-      "published_raw": "Tue, 29 Dec 2026 14:51:41 GMT",
-      "snippet": "Corpo em avançado estado de decomposição é encontrado na rodovia Washington Luís - São Carlos em Rede São Carlos em Rede",
-      "term": "\"Ecovias Noroeste\" | \"SP-310\" \"Ecovias Noroeste\"",
-      "category": "geral",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-30T13:34:13.090330+00:00"
-    },
-    {
-      "id": "ebf5103f6bda340eeb5939d7c15aaabd2334023b59782c66522d69f987c4a2cf",
-      "title": "Washington Luís terá obras e interrupções de serviços na semana do Ano Novo - Gazeta de Rio Preto",
-      "source": "Gazeta de Rio Preto",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQjd2QXM2a05pbjZuYkc4OHloRjFFSmJWZHRiUmpHWFYxb0JhR3BkQUM0dXpHWVlRdlFheHpMZG1nRDR0X0tuc1plUXlDNDE0UHdNVE5Vdm1zaGRpazhHZElzMFZMUVJsQkY2U1RHUWR0VVl0U2p2Q3BWX1QwNTlIemZjMVhHdVdZeUt2RHZUcmZ1bEdPbk5vdlBRMEFOY3hEU3BrekhURUhDbVRnUXlrVWVn?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-29T14:03:14+00:00",
-      "published_raw": "Tue, 29 Dec 2026 14:03:14 GMT",
-      "snippet": "Washington Luís terá obras e interrupções de serviços na semana do Ano Novo Gazeta de Rio Preto",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" obras | \"SP-310\" \"Ecovias Noroeste\"",
-      "category": "obras/interdição",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-30T13:34:11.422789+00:00"
-    },
-    {
-      "id": "bb4b4ac2744d55ea301d0df1b04ad957c260961450663088f55590995b40f0c9",
-      "title": "Ibaté decreta alerta de desabastecimento e fixa multa de até R$ 801,40 por desperdício - Portal SCDN - Porque a informação não para!",
-      "source": "Portal SCDN - Porque a informação não para!",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTURuZXlMc281MFh2dTAxZnFHblVmdHF0b3o5SGFabHI0bDFIUjBlNWpvcWtIR0w2UE5peERiODFJMXotQmxlZllPWDRxYzdwVlBhanQya1ptcVlNa1pnNU1kbk5uN1A0OXBVMENvTWd1NV9XMHdqUl93QmlSdHJXa2lfS3lxV1pQaHVVMGlURzdVM2J2MllLOUtGOXRvM1V3ZEpLVjZTUm1IenFVdTNoenliVjNaZGJiRGhZR0ZrcDM?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-29T13:44:07+00:00",
-      "published_raw": "Tue, 29 Dec 2026 13:44:07 GMT",
-      "snippet": "Ibaté decreta alerta de desabastecimento e fixa multa de até R$ 801,40 por desperdício Portal SCDN - Porque a informação não para!",
-      "term": "\"Ecovias Noroeste\" multa",
-      "category": "pedágio",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20multa%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-30T13:34:19.009112+00:00"
+      "collected_at": "2026-12-30T20:57:42.478883+00:00"
     }
   ]
 }
