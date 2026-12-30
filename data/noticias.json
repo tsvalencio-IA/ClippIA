@@ -1,16 +1,11 @@
 {
-  "updated_at": "2026-12-29T21:41:45.871422+00:00",
+  "updated_at": "2026-12-30T04:00:44.982050+00:00",
   "period": "24h",
   "period_hours": 24,
-  "total": 11,
+  "total": 10,
   "total_images": 0,
-  "new_items": 11,
-  "errors": [
-    {
-      "termo": "\"Ecovias Noroeste Paulista\"",
-      "erro": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "new_items": 10,
+  "errors": [],
   "terms": [
     "\"Ecovias Noroeste Paulista\"",
     "\"EcoNoroeste\"",
@@ -59,13 +54,13 @@
       "published": "2026-12-29T19:21:00+00:00",
       "published_raw": "Tue, 29 Dec 2026 19:21:00 GMT",
       "snippet": "Acidente com caminhão de cimento interdita trecho da Washington Luís Diário do Grande ABC",
-      "term": "\"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" trânsito",
+      "term": "\"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\"",
       "category": "acidente/risco",
       "image_url": "",
       "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20acidente%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-29T21:41:29.680687+00:00"
+      "collected_at": "2026-12-30T04:00:40.325960+00:00"
     },
     {
       "id": "bd8ab7c1cd9e16591ac279235c0371281fcbb22d98bede2d4f61c5f743a9717e",
@@ -76,13 +71,13 @@
       "published": "2026-12-29T19:12:50+00:00",
       "published_raw": "Tue, 29 Dec 2026 19:12:50 GMT",
       "snippet": "URGENTE: Colisão traseira entre caminhões interdita Rodovia Washington Luís Araraquara Agora",
-      "term": "\"Ecovias Noroeste\" | \"Ecovias Noroeste\" ARTESP | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\"",
-      "category": "geral",
+      "term": "\"Ecovias Noroeste\" ARTESP | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" interdição | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\"",
+      "category": "obras/interdição",
       "image_url": "",
       "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20interdi%C3%A7%C3%A3o%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-29T21:41:29.680916+00:00"
+      "collected_at": "2026-12-30T04:00:39.784479+00:00"
     },
     {
       "id": "8994b585dd887f80998eda6f151d14aa67a3e309d0e75fcc13d0172efca252b5",
@@ -93,13 +88,13 @@
       "published": "2026-12-29T17:48:27+00:00",
       "published_raw": "Tue, 29 Dec 2026 17:48:27 GMT",
       "snippet": "Acidente entre duas carretas interdita Washington Luís e provoca congestionamento de 2,5 km em Ibaté - São São Carlos em Rede",
-      "term": "\"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" interdição | \"SP-310\" \"Ecovias Noroeste\"",
+      "term": "\"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" interdição | \"SP-310\" \"Ecovias Noroeste\"",
       "category": "acidente/risco",
       "image_url": "",
       "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20interdi%C3%A7%C3%A3o%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-29T21:41:29.680979+00:00"
+      "collected_at": "2026-12-30T04:00:39.784436+00:00"
     },
     {
       "id": "4515da09c344c46f810f554d210f99d6d15764b7945b97409e161b9ce8d0bdd2",
@@ -110,13 +105,13 @@
       "published": "2026-12-29T14:51:41+00:00",
       "published_raw": "Tue, 29 Dec 2026 14:51:41 GMT",
       "snippet": "Corpo em avançado estado de decomposição é encontrado na rodovia Washington Luís - São Carlos em Rede São Carlos em Rede",
-      "term": "\"Ecovias Noroeste\" | \"SP-310\" \"Ecovias Noroeste\"",
+      "term": "\"SP-310\" \"Ecovias Noroeste\"",
       "category": "geral",
       "image_url": "",
       "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "search_url": "https://news.google.com/rss/search?q=%22SP-310%22%20%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-29T21:41:29.681045+00:00"
+      "collected_at": "2026-12-30T04:00:42.475492+00:00"
     },
     {
       "id": "ebf5103f6bda340eeb5939d7c15aaabd2334023b59782c66522d69f987c4a2cf",
@@ -127,13 +122,13 @@
       "published": "2026-12-29T14:03:14+00:00",
       "published_raw": "Tue, 29 Dec 2026 14:03:14 GMT",
       "snippet": "Washington Luís terá obras e interrupções de serviços na semana do Ano Novo Gazeta de Rio Preto",
-      "term": "\"Ecovias Noroeste\" | \"Ecovias Noroeste\" obras | \"SP-310\" \"Ecovias Noroeste\"",
+      "term": "\"Ecovias Noroeste Paulista\" | \"SP-310\" \"Ecovias Noroeste\"",
       "category": "obras/interdição",
       "image_url": "",
       "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-29T21:41:29.680753+00:00"
+      "collected_at": "2026-12-30T04:00:27.320501+00:00"
     },
     {
       "id": "9cab278088d9855eb62113707b4bef21a751f86bf5bae3cd50922c62ee341577",
@@ -144,13 +139,30 @@
       "published": "2026-12-29T13:30:00+00:00",
       "published_raw": "Tue, 29 Dec 2026 13:30:00 GMT",
       "snippet": "Ecovias suspende obras na Rodovia Washington Luís durante feriado de Ano Novo Região Noroeste",
-      "term": "\"Ecovias Noroeste\" | \"Ecovias Noroeste\" interdição | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" reajuste | \"SP-310\" \"Ecovias Noroeste\"",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" interdição | \"SP-310\" \"Ecovias Noroeste\"",
       "category": "obras/interdição",
       "image_url": "",
       "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-29T21:41:29.680860+00:00"
+      "collected_at": "2026-12-30T04:00:27.320563+00:00"
+    },
+    {
+      "id": "f7d7a8847903a60ad7cfb54a02a455a1ff974c1a656015daffec83a9c574e7a2",
+      "title": "Corpo em avançado estado de decomposição é encontrado em rodovia no interior de SP - redeutv.com.br",
+      "source": "redeutv.com.br",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYW10TVNsSFFOQUFnSUIzNEFNQVdYaDNLYzlrZlc3WDgyVHBiVGRLRVEtc28yTURzSklRdHZrdnlyeXpfUnFTVXlTUmJVUndfVXhpUHJ2emxuWFRwcHpGMS12SW4xWVNIOE8ybVZQdm4zbzAyRE40TTZESFFkbXM2eDlTVHA0TllzWmZpWllpN3h4dHQ5Y1lrTjZ1dldDaVJNel82V0dWc0w?oc=5",
+      "resolved_link": "",
+      "published": "2026-12-29T12:40:00+00:00",
+      "published_raw": "Tue, 29 Dec 2026 12:40:00 GMT",
+      "snippet": "Corpo em avançado estado de decomposição é encontrado em rodovia no interior de SP redeutv.com.br",
+      "term": "\"SP-310\" \"Ecovias Noroeste\"",
+      "category": "geral",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22SP-310%22%20%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2026-12-30T04:00:42.475320+00:00"
     },
     {
       "id": "cdf1fe726a0f434a5068eb40369ee6e7212a9d3b190c0d97930e5cf7563260f1",
@@ -161,13 +173,13 @@
       "published": "2026-12-29T12:32:05+00:00",
       "published_raw": "Tue, 29 Dec 2026 12:32:05 GMT",
       "snippet": "Corpo em avançado estado de decomposição é encontrado em rodovia no interior de SP G1",
-      "term": "\"Ecovias Noroeste\" | \"Ecovias Noroeste\" ARTESP | \"SP-310\" \"Ecovias Noroeste\"",
-      "category": "geral",
+      "term": "\"Ecovias Noroeste\" ARTESP | \"SP-310\" \"Ecovias Noroeste\"",
+      "category": "regulatório",
       "image_url": "",
       "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20ARTESP%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-29T21:41:29.680615+00:00"
+      "collected_at": "2026-12-30T04:00:41.381307+00:00"
     },
     {
       "id": "60a9d1b60473e355cd2cb43c3971b8ecc939e7ff33ebf402c18e93b8e9b7ceb7",
@@ -178,13 +190,13 @@
       "published": "2026-12-29T11:25:00+00:00",
       "published_raw": "Tue, 29 Dec 2026 11:25:00 GMT",
       "snippet": "Corpo em decomposição é achado na Washington Luís em Araraquara Araraquara Agora",
-      "term": "\"Ecovias Noroeste\" | \"SP-310\" \"Ecovias Noroeste\"",
+      "term": "\"SP-310\" \"Ecovias Noroeste\"",
       "category": "geral",
       "image_url": "",
       "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "search_url": "https://news.google.com/rss/search?q=%22SP-310%22%20%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-29T21:41:29.681099+00:00"
+      "collected_at": "2026-12-30T04:00:42.475531+00:00"
     },
     {
       "id": "c641b4f96dd6049b809c566ef79610df983cc5b3f9021a489307d8cefb48503e",
@@ -201,41 +213,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22SP-310%22%20%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-29T21:41:43.031948+00:00"
-    },
-    {
-      "id": "ba13825685b1d33d240e1215ab7fe79e337e31a52a33c6bc912400d352b54d57",
-      "title": "Obras provocam alterações no trânsito de veículos nas rodovias da Ecovias Noroeste Paulista no interior de São Paulo até sábado (2) - Diário do Transporte",
-      "source": "Diário do Transporte",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPaUZFWlptdUpkSkdBM2FEaEpMaG9RbGVWVlh0amE4cjZyNlZORW1ERmgxM3Y5bk5jTU1fclRSN3JzY28xRTlEWGhMZWZkSWU1d2hFcUZ4WlVZRkk5anBDa0UtcFNBa0ZpSnFtM2RjeFZJT2I5R3Y1YWJpbjBzY0t4Zms0aWljOF84WGhtZkdyVWtmcTRETG4tMEItZG9kM1duYTl4TDVZVVlSMUdSZldWOHpocG1CUk9CdTB1b1p2ckVHR0JuSmdVcUQwTTdnVG0temdqMDFUd3dPaVJtZXBaRi1KUWtZZi0tRkg1VWRHNGhVdVRGZWhnMjIyQnFZSWN5eUJ0V0dn0gGLAkFVX3lxTE1DUzNQUV90N1BFSTRXRlRFbVJBdzNTQXdzMFE3cFluX21sUU1EeklDWXpmTHJEU1lDRWY4d1lZcHlNb2E3TllrUXpGVThjTGFXYUREenpya0gxNnpsVkV5ZmQ5T2Uzem9UQXRpVVUwZFJDTTVvZ3dzcjZLNEtXcmtYeFEwLTFoNjMyQkwzbU0tU3J5YjU1ZnI0YlJTNU1IQ0tsV2k4U3BoNC1fVm5BU3NBdWFyVnVyS1dzcVBfcWpJbURMNlFacGI5S0V6d05BaFg5WmpveXlsaS1IRU9RME1rcVpfQU5pVmNfQ0FzbXJkNXZzUFJmR21QNDVUY1FGV21EQ0hzR0VIVEFTMA?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-29T01:03:47+00:00",
-      "published_raw": "Tue, 29 Dec 2026 01:03:47 GMT",
-      "snippet": "Obras provocam alterações no trânsito de veículos nas rodovias da Ecovias Noroeste Paulista no interior de São Paulo até sábado (2) Diário do Transporte",
-      "term": "\"Ecovias Noroeste\" | \"Ecovias Noroeste\" interdição | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\" | \"SP-323\" \"Ecovias Noroeste\" | \"SP-326\" \"Ecovias Noroeste\" | \"SP-333\" \"Ecovias Noroeste\" | \"SP-351\" \"Ecovias Noroeste\"",
-      "category": "obras/interdição",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-29T21:41:29.680496+00:00"
-    },
-    {
-      "id": "30a597a531102ddc59d5e96ef733f85014804252db5372766792fa2b42d927ac",
-      "title": "Passagens no Free Flow da ConectCar crescem 232% em 2026 - Acia Araçatuba",
-      "source": "Acia Araçatuba",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMHZnNVhnTExOQUV2cUpEV2hSVHl4dGJOTE5tb3d6eXJhdjRYcDhnam5WcVcxVVBUQmY3ME15aFpaWEliRkQ1RFZiNFpKWUpVQlRGbENwRFA4Nm9kOXlOdG1lWFo1QzdZams4aUFrc3BKd0lnY1JIRXNkTUE2dzJHcWE3VDI?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-29T00:41:37+00:00",
-      "published_raw": "Tue, 29 Dec 2026 00:41:37 GMT",
-      "snippet": "Passagens no Free Flow da ConectCar crescem 232% em 2026 Acia Araçatuba",
-      "term": "\"Ecovias Noroeste Paulista\" \"Free Flow\" | \"Ecovias Noroeste\" | \"Free Flow\" \"Ecovias Noroeste\" | \"SP-310\" \"Ecovias Noroeste\"",
-      "category": "free flow",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-29T21:41:29.680802+00:00"
+      "collected_at": "2026-12-30T04:00:42.475445+00:00"
     }
   ]
 }
