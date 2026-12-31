@@ -1,21 +1,13 @@
 {
-  "updated_at": "2026-12-31T09:57:10.025271+00:00",
+  "updated_at": "2026-12-31T13:49:12.459390+00:00",
   "period": "24h",
   "period_hours": 24,
-  "total": 4,
+  "total": 2,
   "total_images": 0,
-  "new_items": 4,
+  "new_items": 2,
   "errors": [
     {
-      "termo": "\"pedágio inteligente\" \"Ecovias Noroeste\"",
-      "erro": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "termo": "\"cobrança por placa\" \"Ecovias Noroeste\"",
-      "erro": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "termo": "\"Ecovias Noroeste\" tarifa",
+      "termo": "\"Ecovias Noroeste\" reclamação",
       "erro": "HTTP Error 429: Too Many Requests"
     }
   ],
@@ -73,7 +65,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-31T09:56:55.088644+00:00"
+      "collected_at": "2026-12-31T13:48:55.988313+00:00"
     },
     {
       "id": "3c0e2743c53f759bda6aeafab587980f69bbc9c385b0f425708ce62c72b22eda",
@@ -90,41 +82,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-31T09:56:55.088698+00:00"
-    },
-    {
-      "id": "35d2acf6520f36358ce01e876cfec2a4e78ee48d45c71d24758a63f759605f3b",
-      "title": "Delegação de Ibaté com 20 atletas disputa a 101ª Corrida de São Silvestre - Portal SCDN - Porque a informação não para!",
-      "source": "Portal SCDN - Porque a informação não para!",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdjNoN3NQMmhPRDUwS0RzVHBlVmxnQ3BBeXU4UlJheFphZ1lIWFlhbE50a0xsQjdiMkI0Q2JIMnE0SGg4djNBVlZlZE9Rd0R0dU1UQk5wdEViMVdvRFdoZTVpY3U0a3JGOHBGLUtSX0h5VjZ1TzRLMjk4N09FVE9IUEdDS3dWNTlhWkZqcHdnWURsOUstNUdzVFpJb1cxQ255ZVFad2ZfZ04xbEliaHVzZHpR?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-30T12:45:39+00:00",
-      "published_raw": "Wed, 30 Dec 2026 12:45:39 GMT",
-      "snippet": "Delegação de Ibaté com 20 atletas disputa a 101ª Corrida de São Silvestre Portal SCDN - Porque a informação não para!",
-      "term": "\"Ecovias Noroeste\"",
-      "category": "geral",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-31T09:56:56.620736+00:00"
-    },
-    {
-      "id": "7ee8d33c11ffb9565be6939e81856d0756a4c7a715ec34d20b2717f7d8c76881",
-      "title": "Confira o que abre e fecha no feriado de ano novo - Gazeta de Rio Preto",
-      "source": "Gazeta de Rio Preto",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTjI5aEpzNUltM3ZqRnZ1UUZtVk5IX2NBR1dZNWt6MlZyR1owX2EyMmVPaU9DS0xSRTdaVjNfRFVRNWlEak9YLUlhSVA2ZlBHd2J0N1lKajJXSWRCangzbklUTV9qZVFaYWFWM0Q4c3ZwVTdvYUNRa1ZjU0p5STNMZnNfN2RodkpEWDFpSG0wOA?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-30T11:18:20+00:00",
-      "published_raw": "Wed, 30 Dec 2026 11:18:20 GMT",
-      "snippet": "Confira o que abre e fecha no feriado de ano novo Gazeta de Rio Preto",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\"",
-      "category": "geral",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-31T09:56:55.088562+00:00"
+      "collected_at": "2026-12-31T13:48:55.988384+00:00"
     }
   ]
 }
