@@ -1,13 +1,17 @@
 {
-  "updated_at": "2026-12-31T13:49:12.459390+00:00",
+  "updated_at": "2026-12-31T19:12:26.332987+00:00",
   "period": "24h",
   "period_hours": 24,
-  "total": 2,
+  "total": 0,
   "total_images": 0,
-  "new_items": 2,
+  "new_items": 0,
   "errors": [
     {
-      "termo": "\"Ecovias Noroeste\" reclamação",
+      "termo": "\"pórtico\" \"Ecovias Noroeste\"",
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "termo": "\"SP-323\" \"Ecovias Noroeste\"",
       "erro": "HTTP Error 429: Too Many Requests"
     }
   ],
@@ -49,40 +53,5 @@
     "Imagens dependem de metadados disponíveis nas fontes.",
     "Revisão humana obrigatória antes de publicar."
   ],
-  "items": [
-    {
-      "id": "58562a636ec2a1921a444126d44bd05d434c935f60ca778446e69271262838d2",
-      "title": "Calor intenso em Macedônia faz moradora fritar ovo ao sol; temperaturas devem chegar a 39°C na região - Votunews",
-      "source": "Votunews",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcGNwRVBoWXRkOEw4U2trNHcwWDNuS0NkYzdJeVg3VnR0STNKcFNhTmVmQmZZWWRVZkxyQkFVQlBuUmRleWFrS3NsU2w5a1VoTHJpd2pFWm8tWlpzcnREdE9QTW1QYjg4UTdGVzdReWhxcThUdHdoLWhrNVZ5c01JWjNvOFRfSVBlUHVRQ09HT3loTXUyV1c2dC1jQk5aR0dZTzJlQVpUZkw3a1IwWVF5ZHZtazgxYU5ITThjc2ZaSmNyOXp6TFhJ?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-30T20:16:02+00:00",
-      "published_raw": "Wed, 30 Dec 2026 20:16:02 GMT",
-      "snippet": "Calor intenso em Macedônia faz moradora fritar ovo ao sol; temperaturas devem chegar a 39°C na região Votunews",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" trânsito",
-      "category": "geral",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-31T13:48:55.988313+00:00"
-    },
-    {
-      "id": "3c0e2743c53f759bda6aeafab587980f69bbc9c385b0f425708ce62c72b22eda",
-      "title": "Babá foi a primeira a pular no mar para salvar bebê e goleiro Diógenes não sabia nadar, diz empresário - Votunews",
-      "source": "Votunews",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUGNob2loXzQ4QmFMVlRfd2xWZVdERVZ4aGdjSVRCTjBNUTJMc0EzOGs5c1dhalFBcUxlX3ROOGVQYU4zb1FzUFB3VERPTUpRbHRJX1V3a1NUcU9XOENkYVd5dURRamJqZDhZZkV5SUVjVDFMWGFWZ1pSUFMtdFc0M0ZteGlFbmRWblYyalFwd3VlZGdwa05nRzR1eHE1VlYxZlNHdENEMFBYbWFoUHQ3alptQ05rWkExMGFzXzBSaENoVkFVVjRacmJB?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-30T19:17:33+00:00",
-      "published_raw": "Wed, 30 Dec 2026 19:17:33 GMT",
-      "snippet": "Babá foi a primeira a pular no mar para salvar bebê e goleiro Diógenes não sabia nadar, diz empresário Votunews",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" trânsito",
-      "category": "geral",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-31T13:48:55.988384+00:00"
-    }
-  ]
+  "items": []
 }
