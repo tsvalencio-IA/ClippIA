@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-31T01:29:03.197382+00:00",
+  "updated_at": "2026-12-31T04:49:18.646246+00:00",
   "period": "24h",
   "period_hours": 24,
-  "total": 3,
+  "total": 2,
   "total_images": 0,
-  "new_items": 3,
+  "new_items": 2,
   "errors": [],
   "terms": [
     "\"Ecovias Noroeste Paulista\"",
@@ -60,7 +60,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-31T01:28:47.643779+00:00"
+      "collected_at": "2026-12-31T04:49:04.679662+00:00"
     },
     {
       "id": "7ee8d33c11ffb9565be6939e81856d0756a4c7a715ec34d20b2717f7d8c76881",
@@ -77,24 +77,7 @@
       "image_source": "",
       "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "period": "24h",
-      "collected_at": "2026-12-31T01:28:45.969382+00:00"
-    },
-    {
-      "id": "b57e14969963eb4b3fd0e391f5d81e8c3b4239264159660f5d883d347114756b",
-      "title": "Bombeiros confirmam morte de filho, babá e mãe do goleiro Diógenes; atleta continua desaparecido - Votunews",
-      "source": "Votunews",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNGJ3cjBxdzZxaXVweTFwemZJMmYybTVyaFRGNnF3eWtTQm5FTWVxYXVUd19oRkRjZ011eUEtaU9KZ2pyclBxUDhUc2J4VVVBX0tmY01jN3hvR3lMa001dVlaNE1xSW5VeE92bTJ1VkhaQkZHclZuUEEyWTQyT1BHXzVJTTZiejFYdjhVOVNvaVEyeDhfeHB5b3Z3M2ZMM193enpYYzdZZVVlWHIwRWNTNDhPRC1zdDJHNUM2RjhidVU?oc=5",
-      "resolved_link": "",
-      "published": "2026-12-30T01:48:15+00:00",
-      "published_raw": "Wed, 30 Dec 2026 01:48:15 GMT",
-      "snippet": "Bombeiros confirmam morte de filho, babá e mãe do goleiro Diógenes; atleta continua desaparecido Votunews",
-      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" acidente | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" trânsito",
-      "category": "acidente/risco",
-      "image_url": "",
-      "image_source": "",
-      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "period": "24h",
-      "collected_at": "2026-12-31T01:28:45.969495+00:00"
+      "collected_at": "2026-12-31T04:49:03.118988+00:00"
     }
   ]
 }
