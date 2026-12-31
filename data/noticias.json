@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T19:12:26.332987+00:00",
+  "updated_at": "2026-12-31T21:10:17.462680+00:00",
   "period": "24h",
   "period_hours": 24,
   "total": 0,
@@ -7,11 +7,7 @@
   "new_items": 0,
   "errors": [
     {
-      "termo": "\"pórtico\" \"Ecovias Noroeste\"",
-      "erro": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "termo": "\"SP-323\" \"Ecovias Noroeste\"",
+      "termo": "\"Ecovias Noroeste\" DUF",
       "erro": "HTTP Error 429: Too Many Requests"
     }
   ],
