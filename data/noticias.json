@@ -1,10 +1,10 @@
 {
-  "updated_at": "2027-01-02T04:38:34.293481+00:00",
+  "updated_at": "2027-01-02T09:43:47.449391+00:00",
   "period": "24h",
   "period_hours": 24,
-  "total": 0,
+  "total": 1,
   "total_images": 0,
-  "new_items": 0,
+  "new_items": 1,
   "errors": [],
   "terms": [
     "\"Ecovias Noroeste Paulista\"",
@@ -44,5 +44,23 @@
     "Imagens dependem de metadados disponíveis nas fontes.",
     "Revisão humana obrigatória antes de publicar."
   ],
-  "items": []
+  "items": [
+    {
+      "id": "68898e3aa123e206757d9327ff20ae627831091398a78818e03ba6eb71aaa413",
+      "title": "Rodovias da região têm previsão de pico de trânsito neste sábado - Região em Destake",
+      "source": "Região em Destake",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE13ZF9UOEhXS1preml5c292MlFjU2xSaFpxRlhpNS1HMFUxdzlIR2VRNXpBVzRGRk04TFplN01nX1hfYUI1SmtSTGQ1QXI2RUJ2cndkZlgyVzNvT3VhcUR4cElDYm5FR1ZMQXVVeDQtdTFBTjFDc3NqajhLOA?oc=5",
+      "resolved_link": "",
+      "published": "2027-01-02T09:21:15+00:00",
+      "published_raw": "Sat, 02 Jan 2027 09:21:15 GMT",
+      "snippet": "Rodovias da região têm previsão de pico de trânsito neste sábado Região em Destake",
+      "term": "\"Ecovias Noroeste Paulista\" | \"Ecovias Noroeste\" | \"Ecovias Noroeste\" obras | \"Ecovias Noroeste\" trânsito | \"SP-310\" \"Ecovias Noroeste\"",
+      "category": "geral",
+      "image_url": "",
+      "image_source": "",
+      "search_url": "https://news.google.com/rss/search?q=%22Ecovias%20Noroeste%20Paulista%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "period": "24h",
+      "collected_at": "2027-01-02T09:43:31.687161+00:00"
+    }
+  ]
 }
